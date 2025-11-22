@@ -2,10 +2,11 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import { getDestinationBySlug } from '@/lib/destinations';
-import { Button } from '@/components/ui/button';
+import { Button, buttonVariants } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { MapPin, Hotel, CalendarDays, DollarSign } from 'lucide-react';
+import { cn } from '@/lib/utils';
 
 interface DestinationPageProps {
   params: {
@@ -103,8 +104,11 @@ export default function DestinationPage({ params }: DestinationPageProps) {
                       <p className="font-bold text-2xl">{formattedPrice}</p>
                    </div>
                 </div>
-                <Link href={`/destinations/${destination.slug}/book`} className="block w-full mt-4">
-                  <Button size="lg" className="w-full">Book Now</Button>
+                <Link 
+                  href={`/destinations/${destination.slug}/book`} 
+                  className={cn(buttonVariants({ size: 'lg' }), "w-full mt-4")}
+                >
+                  Book Now
                 </Link>
               </CardContent>
             </Card>
