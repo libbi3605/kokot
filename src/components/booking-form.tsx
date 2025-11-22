@@ -12,8 +12,8 @@ import { Input } from '@/components/ui/input';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Calendar } from '@/components/ui/calendar';
 import { cn } from '@/lib/utils';
-import { useFormStatus } from 'react-dom';
 import { Separator } from './ui/separator';
+import { useState } from 'react';
 
 const bookingFormSchema = z.object({
   name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
@@ -33,28 +33,30 @@ const defaultValues: Partial<BookingFormValues> = {
   travelers: 1,
 };
 
-function SubmitButton() {
-    const { pending } = useFormStatus();
-  
-    return (
-      <Button type="submit" className="w-full" disabled={pending}>
-        {pending ? 'Reserving...' : 'Confirm & Pay'}
-      </Button>
-    );
+interface BookingFormProps {
+  onFormSubmit: () => void;
 }
 
-export function BookingForm() {
+export function BookingForm({ onFormSubmit }: BookingFormProps) {
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const form = useForm<BookingFormValues>({
     resolver: zodResolver(bookingFormSchema),
     defaultValues,
   });
 
-  // The onSubmit function is not needed when using a form with a server action.
-  // The <form action={...}> handles the submission.
+  const onSubmit = (data: BookingFormValues) => {
+    setIsSubmitting(true);
+    console.log('Form data:', data);
+    // Simulate API call
+    setTimeout(() => {
+      onFormSubmit();
+      setIsSubmitting(false);
+    }, 1000);
+  };
   
   return (
     <Form {...form}>
-      <div className="space-y-6">
+       <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
         <div className="space-y-4">
             <FormField
             control={form.control}
@@ -187,9 +189,10 @@ export function BookingForm() {
             </div>
         </div>
 
-
-        <SubmitButton />
-      </div>
+        <Button type="submit" className="w-full" disabled={isSubmitting}>
+          {isSubmitting ? 'Reserving...' : 'Confirm & Pay'}
+        </Button>
+      </form>
     </Form>
   );
 }

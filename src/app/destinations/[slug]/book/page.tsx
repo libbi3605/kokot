@@ -16,33 +16,33 @@ interface BookingPageProps {
 
 export default function BookingPage({ params }: BookingPageProps) {
   const router = useRouter();
-  const [destination, setDestination] = useState<Destination | undefined>(undefined);
+  const [destination, setDestination] = useState<Destination | null>(null);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const dest = getDestinationBySlug(params.slug);
     if (!dest) {
       notFound();
+    } else {
+      setDestination(dest);
     }
-    setDestination(dest);
+    setLoading(false);
   }, [params.slug]);
 
-  async function handleBooking(formData: FormData) {
-    // This is a client-side function now.
-    // For this app, we'll just log the data and redirect.
-    console.log('New Booking Submitted:');
-    console.log({
-      destination: destination?.name,
-      name: formData.get('name'),
-      email: formData.get('email'),
-      travelers: formData.get('travelers'),
-      date: formData.get('date'),
-    });
+  const handleBookingSubmit = () => {
+    // This is a client-side function for demonstration.
+    // In a real app, you would handle form data and API calls here.
+    console.log('Booking submitted for:', destination?.name);
     router.push(`/destinations/${params.slug}/book/confirmation`);
-  }
+  };
   
-  if (!destination) {
+  if (loading) {
     // You can add a loading skeleton here if you want
     return <div>Loading...</div>;
+  }
+
+  if (!destination) {
+    return notFound();
   }
 
   const formattedPrice = new Intl.NumberFormat('en-US', {
@@ -93,9 +93,7 @@ export default function BookingPage({ params }: BookingPageProps) {
                 </CardDescription>
               </CardHeader>
               <CardContent>
-                <form action={handleBooking}>
-                  <BookingForm />
-                </form>
+                <BookingForm onFormSubmit={handleBookingSubmit} />
               </CardContent>
             </Card>
           </div>
