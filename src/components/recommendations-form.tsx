@@ -1,41 +1,54 @@
 'use client';
 
-import { useState } from 'react';
 import { useFormState, useFormStatus } from 'react-dom';
 import { getPersonalizedRecommendations, PersonalizedRecommendationsOutput } from '@/ai/flows/personalized-recommendations';
+import { getDestinationsByIds, type Destination } from '@/lib/destinations';
 import { Button } from '@/components/ui/button';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Alert, AlertDescription, AlertTitle } from './ui/alert';
-import { Loader2, Hotel, Compass, Lightbulb } from 'lucide-react';
+import { Loader2, Wand2 } from 'lucide-react';
+import { DestinationCard } from './destination-card';
+import { useEffect, useState } from 'react';
 
-const initialState: { recommendations: PersonalizedRecommendationsOutput | null; error: string | null } = {
-  recommendations: null,
+type State = {
+  recommendationIds: string[] | null;
+  error: string | null;
+};
+
+const initialState: State = {
+  recommendationIds: null,
   error: null,
 };
 
 async function getRecommendationsAction(
-  _prevState: typeof initialState,
+  _prevState: State,
   formData: FormData
-): Promise<typeof initialState> {
+): Promise<State> {
   try {
     const userPreferences = formData.get('userPreferences') as string;
     const browsingHistory = formData.get('browsingHistory') as string;
 
     if (!userPreferences) {
-      return { recommendations: null, error: 'Please describe your travel preferences.' };
+      return { recommendationIds: null, error: 'Please describe your travel preferences.' };
     }
 
-    const recommendations = await getPersonalizedRecommendations({
+    const result = await getPersonalizedRecommendations({
       userPreferences,
       browsingHistory: browsingHistory || 'None',
     });
+
+    if (!result || !result.recommendations || result.recommendations.length === 0) {
+        throw new Error("Could not generate recommendations based on your input. Please try being more specific.");
+    }
     
-    return { recommendations, error: null };
-  } catch (error) {
+    const recommendationIds = result.recommendations.map(r => r.destinationId);
+
+    return { recommendationIds, error: null };
+  } catch (error: any) {
     console.error(error);
-    return { recommendations: null, error: 'An unexpected error occurred. Please try again.' };
+    return { recommendationIds: null, error: error.message || 'An unexpected error occurred. Please try again.' };
   }
 }
 
@@ -44,7 +57,7 @@ function SubmitButton() {
 
   return (
     <Button type="submit" size="lg" className="w-full" disabled={pending}>
-      {pending ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : null}
+      {pending ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Wand2 className="mr-2" />}
       {pending ? 'Generating...' : 'Get My Recommendations'}
     </Button>
   );
@@ -52,6 +65,14 @@ function SubmitButton() {
 
 export function RecommendationsForm() {
   const [state, formAction] = useFormState(getRecommendationsAction, initialState);
+  const [destinations, setDestinations] = useState<Destination[]>([]);
+
+  useEffect(() => {
+    if (state.recommendationIds) {
+      const recommendedDests = getDestinationsByIds(state.recommendationIds);
+      setDestinations(recommendedDests);
+    }
+  }, [state.recommendationIds]);
 
   return (
     <div>
@@ -93,34 +114,12 @@ export function RecommendationsForm() {
         </Alert>
       )}
 
-      {state.recommendations && (
+      {destinations.length > 0 && (
         <div className="mt-12">
           <h2 className="font-headline text-3xl font-bold text-center mb-8">Your Personalized Escapes</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {state.recommendations.recommendations.map((rec, index) => (
-              <Card key={index} className="flex flex-col">
-                <CardHeader>
-                  <CardTitle className="font-headline text-2xl flex items-start gap-2">
-                    <Compass className="w-6 h-6 mt-1 text-primary flex-shrink-0" />
-                    {rec.destination}
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4 flex-grow">
-                  <p className="text-muted-foreground">{rec.packageDescription}</p>
-                  <div className="flex items-start gap-3 text-sm">
-                    <Hotel className="w-4 h-4 mt-1 text-muted-foreground flex-shrink-0" />
-                    <div>
-                      <span className="font-semibold">Featured Hotel:</span> {rec.hotel}
-                    </div>
-                  </div>
-                   <div className="flex items-start gap-3 text-sm pt-2 border-t">
-                    <Lightbulb className="w-4 h-4 mt-1 text-primary flex-shrink-0" />
-                    <div>
-                      <span className="font-semibold text-primary">Why you'll love it:</span> {rec.reason}
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
+            {destinations.map((dest) => (
+              <DestinationCard key={dest.id} destination={dest} />
             ))}
           </div>
         </div>
