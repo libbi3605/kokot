@@ -3,31 +3,31 @@
     {
       "id": "bangkok-riverside",
       "description": "Luxury hotel pool overlooking the Chao Phraya River in Bangkok at dusk.",
-      "imageUrl": "https://images.unsplash.com/photo-1672555175230-b73fa126fbc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYW5na29rJTIwcml2ZXJzaWRlfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1672555321340-d205d12b7a06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYW5na29rJTIwcml2ZXJzaWRlfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bangkok riverside"
     },
     {
       "id": "bangkok-hotel",
       "description": "Elegant interior of a luxury hotel lobby in Bangkok with Thai design elements.",
-      "imageUrl": "https://images.unsplash.com/photo-1528276709110-5f08caacfb2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiYW5na29rJTIwaG90ZWx8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1639647564912-651e29b8e6ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5na29rJTIwaG90ZWx8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bangkok hotel"
     },
     {
       "id": "chao-phraya-cruise",
       "description": "A traditional rice barge cruising on the Chao Phraya River with Bangkok's skyline in the background.",
-      "imageUrl": "https://images.unsplash.com/photo-1651330480765-fa4b66709158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyaXZlciUyMGNydWlzZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1541491992134-8c208090ea97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cml2ZXIlMjBjcnVpc2V8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "river cruise"
     },
     {
       "id": "chiang-mai-riverfront",
       "description": "Serene view of a resort by the Ping River in Chiang Mai, Thailand.",
-      "imageUrl": "https://images.unsplash.com/photo-1759303313172-a868b2d1c809?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGlhbmdtYWklMjByaXZlcmZyb250fGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1725335743532-61e4864e6f7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGlhbmdtYWklMjByaXZlcmZyb250fGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "chiangmai riverfront"
     },
     {
       "id": "chiang-mai-suites",
       "description": "Modern and spacious living room of a serviced suite in Chiang Mai.",
-      "imageUrl": "https://images.unsplash.com/photo-1746730921337-085ec298ce3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsdXh1cnklMjBzdWl0ZXxlbnwwfHx8fDE3NjM3MzE4NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1746730921368-389e35ed1e4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsdXh1cnklMjBzdWl0ZXxlbnwwfHx8fDE3NjM3MzE4NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "luxury suite"
     },
     {
@@ -39,31 +39,31 @@
     {
       "id": "hua-hin-beach",
       "description": "A tranquil beach in Hua Hin, Thailand, with calm waters and a resort in the background.",
-      "imageUrl": "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWFjaCUyMHJlc29ydHxlbnwwfHx8fDE3NjM3MjI0MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1540541338287-41700207dee6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWFjaCUyMHJlc29ydHxlbnwwfHx8fDE3NjM3MjI0MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "beach resort"
     },
     {
       "id": "phuket-villas",
       "description": "A private infinity pool villa overlooking the Andaman Sea in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwb29sJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb29sJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "pool villa"
     },
     {
       "id": "phuket-cove",
       "description": "A secluded, romantic cove with turquoise water and white sand in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1759724926717-f80ee0e7a53c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2VjbHVkZWQlMjBjb3ZlfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759082105507-95d6cebbad87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZWNsdWRlZCUyMGNvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "secluded cove"
     },
     {
       "id": "phuket-residences",
       "description": "An ultra-luxurious residence with a panoramic infinity pool and ocean view in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1597285112431-115a1f48bde2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjByZXNpZGVuY2V8ZW58MHx8fHwxNzYzNzUzNTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1582762400139-74a4e056f5ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsdXh1cnklMjByZXNpZGVuY2V8ZW58MHx8fHwxNzYzNzUzNTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "luxury residence"
     },
     {
       "id": "phuket-vacation-club",
       "description": "A family enjoying the large lagoon pool at a vacation club in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1763402085235-51f7b9c7690f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmYW1pbHklMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1596404575621-5887511bf44c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYW1pbHklMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "family resort"
     },
     {
@@ -75,91 +75,91 @@
     {
       "id": "koh-samui-lawana",
       "description": "A private plunge pool in a village-inspired resort on Chaweng Beach, Koh Samui.",
-      "imageUrl": "https://images.unsplash.com/photo-1713270232684-b63930585172?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwbHVuZ2UlMjBwb29sfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1654482278660-14a8cfd5589d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbHVuZ2UlMjBwb29sfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "plunge pool"
     },
     {
       "id": "koh-phangan-villas",
       "description": "Luxury villa with an infinity pool overlooking a lush jungle and the sea in Koh Phangan.",
-      "imageUrl": "https://images.unsplash.com/photo-1669279261386-6be88fb8fc65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxqdW5nbGUlMjB2aWxsYXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1580566196231-539dc2375ab2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqdW5nbGUlMjB2aWxsYXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jungle villa"
     },
     {
       "id": "maldives-dhigu",
       "description": "A family walking on a wooden jetty towards their overwater villa in the Maldives.",
-      "imageUrl": "https://images.unsplash.com/photo-1759676055964-9d66e5a9aa8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYWxkaXZlcyUyMGZhbWlseXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1646641678792-3298f941d55c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYWxkaXZlcyUyMGZhbWlseXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "maldives family"
     },
     {
       "id": "maldives-kihavah",
       "description": "An overwater villa in a UNESCO Biosphere Reserve in the Maldives, with crystal-clear water.",
-      "imageUrl": "https://images.unsplash.com/photo-1589924049208-a12a71e1a8f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYWxkaXZlcyUyMHVuZXNjb3xlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1602572878641-973c1b8679e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYWxkaXZlcyUyMHVuZXNjb3xlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "maldives unesco"
     },
     {
       "id": "maldives-naladhu",
       "description": "An exclusive private villa with a pool opening directly onto a secluded white sand beach in the Maldives.",
-      "imageUrl": "https://images.unsplash.com/photo-1729708790927-d14be7384d10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJpdmF0ZSUyMGlzbGFuZHxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1585911735226-1c39d1df845b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcml2YXRlJTIwaXNsYW5kfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "private island"
     },
     {
       "id": "maldives-veli",
       "description": "A couple enjoying the sunset from the deck of their luxurious overwater villa in an adults-only resort.",
-      "imageUrl": "https://images.unsplash.com/photo-1623137285532-ec3df3e9abc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb21hbmNlJTIwbWFsZGl2ZXN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1616913272576-448eaa7e41fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyb21hbmNlJTIwbWFsZGl2ZXN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "romance maldives"
     },
     {
       "id": "vietnam-quy-nhon",
       "description": "A serene seaside villa with a private infinity pool overlooking the ocean in Quy Nhon, Vietnam.",
-      "imageUrl": "https://images.unsplash.com/photo-1651048735600-f0b1d75f6eca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx2aWV0bmFtJTIwc2Vhc2lkZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1610610822995-752bc72117dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWV0bmFtJTIwc2Vhc2lkZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "vietnam seaside"
     },
     {
       "id": "vietnam-hoi-an",
       "description": "Colorful lanterns lighting up the ancient town of Hoi An, Vietnam at night.",
-      "imageUrl": "https://images.unsplash.com/photo-1672859773401-c814c3e34ff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxob2lhbiUyMHJpdmVyc2lkZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1762236196189-21c965606ecb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxob2lhbiUyMHJpdmVyc2lkZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "hoian riverside"
     },
     {
       "id": "vietnam-mui-ne",
       "description": "Dramatic red sand dunes against a blue sky in Mui Ne, Vietnam.",
-      "imageUrl": "https://images.unsplash.com/photo-1559767180-47d8f4919e5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzYW5kJTIwZHVuZXN8ZW58MHx8fHwxNzYzNjkyODE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1650556443811-4f515ca1b1f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzYW5kJTIwZHVuZXN8ZW58MHx8fHwxNzYzNjkyODE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sand dunes"
     },
     {
       "id": "cambodia-angkor",
       "description": "The iconic Angkor Wat temple complex at sunrise in Siem Reap, Cambodia.",
-      "imageUrl": "https://images.unsplash.com/photo-1606231140504-b6ec6cbbbf6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbmdrb3IlMjB3YXR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbmdrb3IlMjB3YXR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "angkor wat"
     },
     {
       "id": "china-xishuangbanna",
       "description": "A traditional Dai-style pagoda surrounded by lush tropical rainforest in Xishuangbanna, China.",
-      "imageUrl": "https://images.unsplash.com/photo-1666621344628-772bcdeb701e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaGluYSUyMHJhaW5mb3Jlc3R8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1743094039463-e745823db1ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjaGluYSUyMHJhaW5mb3Jlc3R8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "china rainforest"
     },
     {
       "id": "china-guiyang",
       "description": "Jiaxiu Tower, a historic landmark in Guiyang, China, illuminated at night over the Nanming River.",
-      "imageUrl": "https://images.unsplash.com/photo-1691068013168-30e8fe11b5ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxndWl5YW5nJTIwY2l0eXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1648694657869-7f234d39bd5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxndWl5YW5nJTIwY2l0eXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "guiyang city"
     },
     {
       "id": "malaysia-desaru",
       "description": "A beautiful, sandy beach on the Desaru Coast of Malaysia with clear blue water.",
-      "imageUrl": "https://images.unsplash.com/photo-1749289225016-9d21f11821bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYWxheXNpYSUyMGNvYXN0fGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1670848030011-c6813c77bfd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWxheXNpYSUyMGNvYXN0fGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "malaysia coast"
     },
     {
       "id": "sri-lanka-tangalle",
       "description": "A clifftop view of the Indian Ocean from a luxury resort in Tangalle, Sri Lanka.",
-      "imageUrl": "https://images.unsplash.com/photo-1744943776101-0972d84ed6f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcmlsYW5rYSUyMGNsaWZmdG9wfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1762104197915-088ef89e3ecf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcmlsYW5rYSUyMGNsaWZmdG9wfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "srilanka clifftop"
     },
     {
       "id": "sri-lanka-kalutara",
       "description": "A view where the Kalu Ganga river meets the Indian Ocean in Kalutara, Sri Lanka.",
-      "imageUrl": "https://images.unsplash.com/photo-1697548532456-561b5f9a694d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcmlsYW5rYSUyMHJpdmVyfGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1709926474736-d11e0b3fbd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcmlsYW5rYSUyMHJpdmVyfGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "srilanka river"
     },
     {
@@ -171,25 +171,25 @@
     {
       "id": "indonesia-seminyak",
       "description": "A vibrant beach club scene on Seminyak Beach, Bali, at sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1646192473526-810618675cbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiYWxpJTIwYmVhY2hjbHVifGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1631204072284-103bb3b1de4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxpJTIwYmVhY2hjbHVifGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bali beachclub"
     },
     {
       "id": "india-jaipur",
       "description": "The Hawa Mahal (Palace of Winds) in the Pink City of Jaipur, India.",
-      "imageUrl": "https://images.unsplash.com/photo-1648466384249-ee84acdc323c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxqYWlwdXIlMjBjaXR5fGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1620563204920-ea65cb792533?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxqYWlwdXIlMjBjaXR5fGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jaipur city"
     },
     {
       "id": "uae-downtown-dubai",
       "description": "The stunning skyline of Downtown Dubai at night, featuring the Burj Khalifa.",
-      "imageUrl": "https://images.unsplash.com/photo-1579525612525-053cd3e8cbd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkdWJhaSUyMHNreWxpbmV8ZW58MHx8fHwxNzYzNzkwMjU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkdWJhaSUyMHNreWxpbmV8ZW58MHx8fHwxNzYzNzkwMjU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dubai skyline"
     },
     {
       "id": "uae-ras-al-khaimah",
       "description": "An overwater villa at a luxury resort in Ras Al Khaimah, UAE.",
-      "imageUrl": "https://images.unsplash.com/photo-1738382783079-c51ad00110e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx1YWUlMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1738382785483-cdc7c9cb850b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx1YWUlMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "uae resort"
     },
     {
@@ -201,13 +201,13 @@
     {
       "id": "uae-al-sahel",
       "description": "A herd of gazelles in the savannah of the wildlife reserve on Sir Bani Yas Island.",
-      "imageUrl": "https://images.unsplash.com/photo-1645264002072-03e50fac5e34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2FmYXJpJTIwd2lsZGxpZmV8ZW58MHx8fHwxNzYzNzk0Mjk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1731355776006-9567df865d94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzYWZhcmklMjB3aWxkbGlmZXxlbnwwfHx8fDE3NjM3OTQyOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "safari wildlife"
     },
     {
       "id": "uae-al-yamm",
       "description": "A beachfront villa overlooking a serene mangrove lagoon on Sir Bani Yas Island.",
-      "imageUrl": "https://images.unsplash.com/photo-1557607138-af66a2f64af6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiZWFjaGZyb250JTIwbWFuZ3JvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1745873321269-0745b39e122c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiZWFjaGZyb250JTIwbWFuZ3JvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "beachfront mangrove"
     },
     {
@@ -219,49 +219,49 @@
     {
       "id": "uae-world-islands",
       "description": "An aerial shot of the World Islands archipelago off the coast of Dubai.",
-      "imageUrl": "https://images.unsplash.com/photo-1721974301214-db29450c38c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZHViYWklMjBpc2xhbmRzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1721974302781-b9ee43c05552?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkdWJhaSUyMGlzbGFuZHN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dubai islands"
     },
     {
       "id": "uae-desert-islands",
       "description": "An Arabian Oryx in the desert landscape of Sir Bani Yas Island.",
-      "imageUrl": "https://images.unsplash.com/photo-1637336659506-4c9c734d9ea0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZXNlcnQlMjB3aWxkbGlmZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1546236634-dd9378379a39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZXNlcnQlMjB3aWxkbGlmZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "desert wildlife"
     },
     {
       "id": "uae-qasr-al-sarab",
       "description": "A luxury resort resembling a fortress in the middle of the vast Liwa Desert dunes.",
-      "imageUrl": "https://images.unsplash.com/photo-1597656303066-85eb659aeb29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkZXNlcnQlMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1641049950555-b379b0bb4f62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNlcnQlMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "desert resort"
     },
     {
       "id": "qatar-banana-island",
       "description": "Overwater villas on a pier at the Banana Island Resort in Doha, Qatar.",
-      "imageUrl": "https://images.unsplash.com/photo-1706197024342-4f3f556c9060?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkb2hhJTIwcmVzb3J0fGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1681069750216-a8e0860cfbc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkb2hhJTIwcmVzb3J0fGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "doha resort"
     },
     {
       "id": "oman-jabal-akhdar",
       "description": "A luxury resort perched on the edge of a dramatic canyon in Jabal Akhdar, Oman.",
-      "imageUrl": "https://images.unsplash.com/photo-1673246609279-00cb432ebbcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8b21hbiUyMGNhbnlvbnxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1702356740094-9ab385e04e48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxvbWFuJTIwY2FueW9ufGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "oman canyon"
     },
     {
       "id": "seychelles-maia",
       "description": "A private villa with an infinity pool nestled in the lush hillside of Mahé, Seychelles.",
-      "imageUrl": "https://images.unsplash.com/photo-1601701119533-fde20cecbf4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2V5Y2hlbGxlcyUyMHZpbGxhfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1570774942241-8faa08e179e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZXljaGVsbGVzJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "seychelles villa"
     },
     {
       "id": "mauritius-iko",
       "description": "A pristine white sand beach with turquoise water in Le Chaland, Mauritius.",
-      "imageUrl": "https://images.unsplash.com/photo-1690413994339-2b147e5129c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYXVyaXRpdXMlMjBiZWFjaHxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYXVyaXRpdXMlMjBiZWFjaHxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mauritius beach"
     },
     {
       "id": "mozambique-bazaruto",
       "description": "A traditional dhow boat sailing on the clear turquoise waters of the Bazaruto Archipelago.",
-      "imageUrl": "https://images.unsplash.com/photo-1761205930684-d8de865e6886?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb3phbWJpcXVlJTIwYm9hdHxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1694124087978-de0233d0ead7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3phbWJpcXVlJTIwYm9hdHxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mozambique boat"
     },
     {
@@ -273,7 +273,7 @@
     {
       "id": "zambia-victoria-falls",
       "description": "The immense and powerful Victoria Falls on the Zambezi River, seen from the Zambian side.",
-      "imageUrl": "https://images.unsplash.com/photo-1655981651688-fdc8cf1354df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dmljdG9yaWElMjBmYWxsc3xlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1696652697930-6c9b0a91174c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2aWN0b3JpYSUyMGZhbGxzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "victoria falls"
     },
     {
@@ -281,6 +281,12 @@
       "description": "A beautiful infinity pool overlooking a tropical ocean sunset.",
       "imageUrl": "https://images.unsplash.com/photo-1498503403619-e39e4ff390fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsdXh1cnklMjB0cmF2ZWx8ZW58MHx8fHwxNzYzNzg5NjY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "luxury travel"
+    },
+    {
+      "id": "ai-quiz-background",
+      "description": "A stylish collage of travel images including a map, passport, and exotic locations.",
+      "imageUrl": "https://images.unsplash.com/photo-1737251008549-326023f7aa3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBjb2xsYWdlfGVufDB8fHx8MTc2Mzc5NDczN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel collage"
     }
   ]
 }

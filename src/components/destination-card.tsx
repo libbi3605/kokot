@@ -3,6 +3,7 @@ import Link from 'next/link';
 import type { Destination } from '@/lib/destinations';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
 import { MapPin } from 'lucide-react';
 
 interface DestinationCardProps {
@@ -16,9 +17,23 @@ export function DestinationCard({ destination }: DestinationCardProps) {
     minimumFractionDigits: 0,
   }).format(destination.price);
 
+  const formattedOriginalPrice = new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: 'USD',
+    minimumFractionDigits: 0,
+  }).format(destination.originalPrice);
+
+  const savings = destination.originalPrice - destination.price;
+  const formattedSavings = new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: 'USD',
+    minimumFractionDigits: 0,
+  }).format(savings);
+
+
   return (
     <Card className="flex flex-col overflow-hidden group transition-all hover:shadow-xl">
-      <CardHeader className="p-0">
+      <CardHeader className="p-0 relative">
         <div className="relative h-60 w-full">
           {destination.image && (
             <Image
@@ -27,8 +42,12 @@ export function DestinationCard({ destination }: DestinationCardProps) {
               fill
               className="object-cover transition-transform duration-300 group-hover:scale-105"
               data-ai-hint={destination.image.imageHint}
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             />
           )}
+           <Badge variant="destructive" className="absolute top-4 right-4 text-sm">
+            SAVE {destination.discount}%
+          </Badge>
         </div>
       </CardHeader>
       <CardContent className="flex-grow p-6">
@@ -39,13 +58,16 @@ export function DestinationCard({ destination }: DestinationCardProps) {
         </div>
         <p className="text-sm text-muted-foreground line-clamp-3">{destination.description}</p>
       </CardContent>
-      <CardFooter className="p-6 pt-0 flex justify-between items-center">
+      <CardFooter className="p-6 pt-0 flex justify-between items-center bg-card">
         <div>
-          <span className="text-xs text-muted-foreground">From</span>
-          <p className="font-bold text-xl text-primary">{formattedPrice}</p>
+          <div className="flex items-baseline gap-2">
+            <p className="font-bold text-2xl text-primary">{formattedPrice}</p>
+            <p className="text-sm text-muted-foreground line-through">{formattedOriginalPrice}</p>
+          </div>
+          <p className="text-xs text-destructive font-semibold">You save {formattedSavings}!</p>
         </div>
         <Button asChild>
-          <Link href={`/destinations/${destination.slug}`}>View Details</Link>
+          <Link href={`/destinations/${destination.slug}`}>View Package</Link>
         </Button>
       </CardFooter>
     </Card>

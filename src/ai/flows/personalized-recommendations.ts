@@ -10,14 +10,15 @@
 
 import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
+import { getDestinations, Destination } from '@/lib/destinations';
 
 const PersonalizedRecommendationsInputSchema = z.object({
   userPreferences: z
     .string()
-    .describe('A description of the users travel preferences.'),
+    .describe('A description of the users travel preferences, gathered from a quiz.'),
   browsingHistory: z
     .string()
-    .describe('A description of the users past browsing history.'),
+    .describe('A description of the users past browsing history (optional).'),
 });
 export type PersonalizedRecommendationsInput =
   z.infer<typeof PersonalizedRecommendationsInputSchema>;
@@ -25,14 +26,10 @@ export type PersonalizedRecommendationsInput =
 const PersonalizedRecommendationsOutputSchema = z.object({
   recommendations: z.array(
     z.object({
-      destination: z.string().describe('The recommended destination.'),
-      packageDescription: z
-        .string()
-        .describe('A description of the travel package.'),
-      hotel: z.string().describe('The recommended hotel.'),
-      reason: z.string().describe('Why this package is recommended.'),
+      destinationId: z.string().describe('The unique ID of the recommended destination.'),
+      reason: z.string().describe('A short, compelling reason why this package is a great match for the user.'),
     })
-  ).describe('A list of personalized travel package recommendations.'),
+  ).describe('A list of exactly 3 personalized travel package recommendations.'),
 });
 export type PersonalizedRecommendationsOutput =
   z.infer<typeof PersonalizedRecommendationsOutputSchema>;
@@ -43,17 +40,37 @@ export async function getPersonalizedRecommendations(
   return personalizedRecommendationsFlow(input);
 }
 
+
+function getDestinationContext() {
+    const destinations = getDestinations();
+    return destinations.map(d => ({
+        id: d.id,
+        name: d.name,
+        location: d.location,
+        description: d.description,
+        tags: [d.hotel.description, d.location.split(',')[0]] // e.g., 'beachfront', 'maldives'
+    }));
+}
+
+
 const prompt = ai.definePrompt({
   name: 'personalizedRecommendationsPrompt',
   input: {schema: PersonalizedRecommendationsInputSchema},
   output: {schema: PersonalizedRecommendationsOutputSchema},
-  prompt: `You are a travel expert providing personalized travel package recommendations.
+  prompt: `You are an expert travel consultant for "Exotic Escapes," a luxury travel agency specializing in all-inclusive packages from Europe.
+Your goal is to recommend EXACTLY THREE ideal travel packages from the provided list based on a user's quiz answers.
 
-  Based on the user's preferences and browsing history, provide a list of travel package recommendations. Each recommendation should include the destination, a brief description of the travel package, and a brief description of the hotel.
-  Each recommendation also includes the reason why the package is recommended.
+Analyze the user's preferences carefully. Match their desires for vacation pace, scenery, company, and priorities with the descriptions of the destinations.
 
-  User Preferences: {{{userPreferences}}}
-  Browsing History: {{{browsingHistory}}}
+For each of the three recommendations, provide a short, exciting, one-sentence reason explaining WHY it's the perfect match for them. Be specific and tie it to their answers.
+
+User Preferences from Quiz:
+{{{userPreferences}}}
+
+Available Destinations (ID, Name, Description, Tags):
+{{{json a=availableDestinations}}}
+
+Generate your response in the specified JSON format, containing only the destinationId and the personalized reason.
   `,
 });
 
@@ -64,7 +81,8 @@ const personalizedRecommendationsFlow = ai.defineFlow(
     outputSchema: PersonalizedRecommendationsOutputSchema,
   },
   async input => {
-    const {output} = await prompt(input);
+    const availableDestinations = getDestinationContext();
+    const {output} = await prompt({...input, a: { availableDestinations }});
     return output!;
   }
 );

@@ -6,8 +6,9 @@ import { AppFooter } from '@/components/layout/footer';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Exotic Escapes',
-  description: 'Luxurious Travel Packages',
+  title: 'Exotic Escapes | Luxury All-Inclusive Travel Packages',
+  description: 'Discover and book curated, all-inclusive luxury travel packages to the world\'s most breathtaking destinations. Get personalized AI recommendations and exclusive early-bird discounts.',
+  keywords: 'luxury travel, all-inclusive packages, exotic destinations, travel deals, AI travel planner, vacation packages',
 };
 
 export default function RootLayout({
