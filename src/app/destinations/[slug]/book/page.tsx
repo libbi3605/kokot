@@ -1,9 +1,12 @@
-import { notFound, redirect } from 'next/navigation';
+'use client';
+
+import { notFound, useRouter } from 'next/navigation';
 import Image from 'next/image';
-import { getDestinationBySlug } from '@/lib/destinations';
+import { getDestinationBySlug, type Destination } from '@/lib/destinations';
 import { BookingForm } from '@/components/booking-form';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
+import { useEffect, useState } from 'react';
 
 interface BookingPageProps {
   params: {
@@ -12,15 +15,19 @@ interface BookingPageProps {
 }
 
 export default function BookingPage({ params }: BookingPageProps) {
-  const destination = getDestinationBySlug(params.slug);
+  const router = useRouter();
+  const [destination, setDestination] = useState<Destination | undefined>(undefined);
 
-  if (!destination) {
-    notFound();
-  }
+  useEffect(() => {
+    const dest = getDestinationBySlug(params.slug);
+    if (!dest) {
+      notFound();
+    }
+    setDestination(dest);
+  }, [params.slug]);
 
   async function handleBooking(formData: FormData) {
-    'use server';
-    // Here you would typically process the booking, save to a database, etc.
+    // This is a client-side function now.
     // For this app, we'll just log the data and redirect.
     console.log('New Booking Submitted:');
     console.log({
@@ -30,7 +37,12 @@ export default function BookingPage({ params }: BookingPageProps) {
       travelers: formData.get('travelers'),
       date: formData.get('date'),
     });
-    redirect(`/destinations/${params.slug}/book/confirmation`);
+    router.push(`/destinations/${params.slug}/book/confirmation`);
+  }
+  
+  if (!destination) {
+    // You can add a loading skeleton here if you want
+    return <div>Loading...</div>;
   }
 
   const formattedPrice = new Intl.NumberFormat('en-US', {
