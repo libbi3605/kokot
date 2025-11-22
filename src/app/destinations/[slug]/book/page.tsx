@@ -7,6 +7,7 @@ import { BookingForm } from '@/components/booking-form';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { useEffect, useState } from 'react';
+import { Skeleton } from '@/components/ui/skeleton';
 
 interface BookingPageProps {
   params: {
@@ -14,18 +15,59 @@ interface BookingPageProps {
   };
 }
 
+function BookingPageSkeleton() {
+  return (
+    <div className="container mx-auto px-4 py-12">
+      <div className="max-w-4xl mx-auto">
+        <Skeleton className="h-12 w-3/4 mx-auto mb-8" />
+        <div className="grid md:grid-cols-2 gap-8">
+          <div>
+            <Card>
+              <Skeleton className="h-48 w-full rounded-t-lg" />
+              <CardContent className="p-6 space-y-4">
+                <Skeleton className="h-8 w-3/4" />
+                <Skeleton className="h-5 w-1/2" />
+                <Separator />
+                <div className="flex justify-between items-center">
+                  <Skeleton className="h-6 w-1/4" />
+                  <Skeleton className="h-8 w-1/3" />
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+          <div>
+            <Card>
+              <CardHeader>
+                <Skeleton className="h-6 w-1/2" />
+                <Skeleton className="h-4 w-full mt-2" />
+              </CardHeader>
+              <CardContent className="space-y-6">
+                <div className="space-y-2">
+                  <Skeleton className="h-4 w-1/4" />
+                  <Skeleton className="h-10 w-full" />
+                </div>
+                <div className="space-y-2">
+                  <Skeleton className="h-4 w-1/4" />
+                  <Skeleton className="h-10 w-full" />
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+
 export default function BookingPage({ params }: BookingPageProps) {
   const router = useRouter();
-  const [destination, setDestination] = useState<Destination | null>(null);
+  const [destination, setDestination] = useState<Destination | undefined>(undefined);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const dest = getDestinationBySlug(params.slug);
-    if (!dest) {
-      notFound();
-    } else {
-      setDestination(dest);
-    }
+    setDestination(dest);
     setLoading(false);
   }, [params.slug]);
 
@@ -37,8 +79,7 @@ export default function BookingPage({ params }: BookingPageProps) {
   };
   
   if (loading) {
-    // You can add a loading skeleton here if you want
-    return <div>Loading...</div>;
+    return <BookingPageSkeleton />;
   }
 
   if (!destination) {
