@@ -11,24 +11,30 @@ interface DestinationCardProps {
 }
 
 export function DestinationCard({ destination }: DestinationCardProps) {
+  // Total price includes the hotel package and the cheapest flight option (Economy)
+  const economyFlight = destination.flightOptions.find(f => f.class === 'Economy')!;
+  const totalPrice = destination.price + economyFlight.price;
+  const totalOriginalPrice = destination.originalPrice + economyFlight.originalPrice;
+  const totalSavings = totalOriginalPrice - totalPrice;
+  const totalDiscount = Math.round((totalSavings / totalOriginalPrice) * 100);
+
   const formattedPrice = new Intl.NumberFormat('en-US', {
     style: 'currency',
     currency: 'USD',
     minimumFractionDigits: 0,
-  }).format(destination.price);
+  }).format(totalPrice);
 
   const formattedOriginalPrice = new Intl.NumberFormat('en-US', {
     style: 'currency',
     currency: 'USD',
     minimumFractionDigits: 0,
-  }).format(destination.originalPrice);
+  }).format(totalOriginalPrice);
 
-  const savings = destination.originalPrice - destination.price;
   const formattedSavings = new Intl.NumberFormat('en-US', {
     style: 'currency',
     currency: 'USD',
     minimumFractionDigits: 0,
-  }).format(savings);
+  }).format(totalSavings);
 
 
   return (
@@ -46,7 +52,7 @@ export function DestinationCard({ destination }: DestinationCardProps) {
             />
           )}
            <Badge variant="destructive" className="absolute top-4 right-4 text-base font-bold py-1 px-3">
-            SAVE {destination.discount}%
+            SAVE {totalDiscount}%
           </Badge>
         </div>
       </CardHeader>
@@ -60,6 +66,7 @@ export function DestinationCard({ destination }: DestinationCardProps) {
       </CardContent>
       <CardFooter className="p-6 pt-0 flex justify-between items-center bg-card">
         <div>
+          <p className='text-sm text-muted-foreground'>Package from</p>
           <div className="flex items-baseline gap-2">
             <p className="font-bold text-2xl text-primary">{formattedPrice}</p>
             <p className="text-sm text-muted-foreground line-through">{formattedOriginalPrice}</p>

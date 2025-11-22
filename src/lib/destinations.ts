@@ -1,17 +1,25 @@
 import placeholderData from './placeholder-images.json';
 
+export type FlightOption = {
+  class: 'Economy' | 'Business';
+  price: number;
+  originalPrice: number;
+  features: string[];
+};
+
 export type Destination = {
   id: string;
   slug: string;
   name: string;
   location: string;
   description: string;
-  price: number;
+  price: number; // Price for Hotel & Package only
   itinerary: { day: number; title: string; description: string }[];
   hotel: { name: string; description: string };
   imageId: string;
-  originalPrice: number;
+  originalPrice: number; // Original Price for Hotel & Package
   discount: number;
+  flightOptions: FlightOption[];
   image?: { imageUrl: string; description: string; imageHint: string };
 };
 
@@ -24,11 +32,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       name: 'Anantara Riverside Bangkok Resort',
       location: 'Bangkok, Thailand',
       description: 'A riverside urban oasis in tropical gardens offering a serene escape. Perfect for couples and families.',
-      price: 6400,
-      originalPrice: 8000,
+      price: 5200,
+      originalPrice: 6500,
       discount: 20,
       hotel: { name: 'Anantara Riverside Bangkok', description: 'Riverside luxury with Chao Phraya views' },
-      imageId: 'bangkok-riverside'
+      imageId: 'bangkok-riverside',
+      flightOptions: [
+        { class: 'Economy', price: 950, originalPrice: 1200, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
     },
     {
       id: '2',
@@ -36,11 +48,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       name: 'Anantara Siam Bangkok Hotel',
       location: 'Bangkok, Thailand',
       description: 'An iconic city hotel featuring traditional Thai décor and unparalleled luxury in the heart of Bangkok.',
-      price: 7110,
-      originalPrice: 9000,
-      discount: 21,
+      price: 5800,
+      originalPrice: 7250,
+      discount: 20,
       hotel: { name: 'Anantara Siam Bangkok', description: 'Urban luxury with Thai heritage' },
-      imageId: 'bangkok-hotel'
+      imageId: 'bangkok-hotel',
+      flightOptions: [
+        { class: 'Economy', price: 950, originalPrice: 1200, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
     },
     {
       id: '3',
@@ -48,11 +64,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       name: 'Loy Pela Voyages',
       location: 'Chao Phraya River, Thailand',
       description: 'A boutique rice barge cruise along the historic Chao Phraya River, offering an intimate and luxurious journey.',
-      price: 8800,
-      originalPrice: 11000,
+      price: 7500,
+      originalPrice: 9375,
       discount: 20,
       hotel: { name: 'Loy Pela Voyages', description: 'Boutique rice barge cruise' },
-      imageId: 'chao-phraya-cruise'
+      imageId: 'chao-phraya-cruise',
+      flightOptions: [
+        { class: 'Economy', price: 950, originalPrice: 1200, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
     },
     {
       id: '4',
@@ -60,11 +80,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       name: 'Anantara Chiang Mai Resort',
       location: 'Chiang Mai, Thailand',
       description: 'A central riverfront resort perfect for historic and culinary adventures in Northern Thailand.',
-      price: 6720,
-      originalPrice: 8400,
+      price: 5500,
+      originalPrice: 6875,
       discount: 20,
       hotel: { name: 'Anantara Chiang Mai', description: 'Central riverfront luxury' },
-      imageId: 'chiang-mai-riverfront'
+      imageId: 'chiang-mai-riverfront',
+      flightOptions: [
+        { class: 'Economy', price: 1050, originalPrice: 1300, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 3200, originalPrice: 4000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
     },
     {
       id: '5',
@@ -72,11 +96,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       name: 'Anantara Chiang Mai Serviced Suites',
       location: 'Chiang Mai, Thailand',
       description: 'Family-friendly, long-stay suites in the city center, offering comfort and convenience for extended stays.',
-      price: 5920,
-      originalPrice: 7400,
+      price: 4800,
+      originalPrice: 6000,
       discount: 20,
       hotel: { name: 'Anantara Chiang Mai Suites', description: 'Long-stay family suites' },
-      imageId: 'chiang-mai-suites'
+      imageId: 'chiang-mai-suites',
+      flightOptions: [
+        { class: 'Economy', price: 1050, originalPrice: 1300, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 3200, originalPrice: 4000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
     },
     {
       id: '6',
@@ -84,11 +112,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       name: 'Anantara Golden Triangle Elephant Camp & Resort',
       location: 'Chiang Rai, Thailand',
       description: 'A jungle ridge resort offering immersive nature experiences with rescued elephants. A truly unique adventure.',
-      price: 9280,
-      originalPrice: 11600,
+      price: 8000,
+      originalPrice: 10000,
       discount: 20,
       hotel: { name: 'Anantara Golden Triangle', description: 'Jungle resort with elephant sanctuary' },
-      imageId: 'golden-triangle-elephants'
+      imageId: 'golden-triangle-elephants',
+      flightOptions: [
+        { class: 'Economy', price: 1100, originalPrice: 1400, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 3500, originalPrice: 4400, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
     },
     {
         id: '7',
@@ -96,11 +128,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Hua Hin Resort',
         location: 'Hua Hin, Thailand',
         description: 'A beautiful beachfront resort designed like a traditional Thai village, perfect for families and romantic getaways.',
-        price: 6560,
-        originalPrice: 8200,
+        price: 5400,
+        originalPrice: 6750,
         discount: 20,
         hotel: { name: 'Anantara Hua Hin', description: 'Beachfront Thai village resort' },
-        imageId: 'hua-hin-beach'
+        imageId: 'hua-hin-beach',
+        flightOptions: [
+            { class: 'Economy', price: 900, originalPrice: 1150, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2700, originalPrice: 3400, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '8',
@@ -108,11 +144,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Mai Khao Phuket Villas',
         location: 'Phuket, Thailand',
         description: 'Luxurious private pool villas on a pristine beachfront, conveniently located near the airport for a seamless arrival.',
-        price: 8000,
-        originalPrice: 10000,
+        price: 6800,
+        originalPrice: 8500,
         discount: 20,
         hotel: { name: 'Anantara Mai Khao', description: 'Private pool villas on the beach' },
-        imageId: 'phuket-villas'
+        imageId: 'phuket-villas',
+        flightOptions: [
+            { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3000, originalPrice: 3800, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '9',
@@ -120,11 +160,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Layan Phuket Resort',
         location: 'Phuket, Thailand',
         description: 'A romantic escape in a secluded cove with breathtaking ocean views and ultimate privacy.',
-        price: 8320,
-        originalPrice: 10400,
+        price: 7100,
+        originalPrice: 8875,
         discount: 20,
         hotel: { name: 'Anantara Layan', description: 'Secluded and romantic ocean views' },
-        imageId: 'phuket-cove'
+        imageId: 'phuket-cove',
+        flightOptions: [
+            { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3000, originalPrice: 3800, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '10',
@@ -132,11 +176,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Layan Residences by Anantara',
         location: 'Phuket, Thailand',
         description: 'Ultra-luxury residences offering unparalleled ocean views and exclusive private amenities for the discerning traveler.',
-        price: 14400,
-        originalPrice: 18000,
+        price: 12800,
+        originalPrice: 16000,
         discount: 20,
         hotel: { name: 'Layan Residences', description: 'Ultra-luxury private residences' },
-        imageId: 'phuket-residences'
+        imageId: 'phuket-residences',
+        flightOptions: [
+            { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3000, originalPrice: 3800, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '11',
@@ -144,11 +192,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Vacation Club Mai Khao Phuket',
         location: 'Phuket, Thailand',
         description: 'Family suites with kitchens near Mai Khao Beach, perfect for a home-away-from-home vacation experience.',
-        price: 7360,
-        originalPrice: 9200,
+        price: 6200,
+        originalPrice: 7750,
         discount: 20,
         hotel: { name: 'Anantara Vacation Club', description: 'Family suites with kitchens' },
-        imageId: 'phuket-vacation-club'
+        imageId: 'phuket-vacation-club',
+        flightOptions: [
+            { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3000, originalPrice: 3800, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '12',
@@ -156,11 +208,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Bophut Koh Samui Resort',
         location: 'Koh Samui, Thailand',
         description: 'A chic beachfront resort offering a wide array of water sports and easy access to Fisherman\'s Village.',
-        price: 7680,
-        originalPrice: 9600,
+        price: 6500,
+        originalPrice: 8125,
         discount: 20,
         hotel: { name: 'Anantara Bophut', description: 'Chic resort with water sports' },
-        imageId: 'koh-samui-bophut'
+        imageId: 'koh-samui-bophut',
+        flightOptions: [
+            { class: 'Economy', price: 1150, originalPrice: 1450, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3400, originalPrice: 4200, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '13',
@@ -168,11 +224,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Lawana Koh Samui Resort',
         location: 'Koh Samui, Thailand',
         description: 'A village-inspired resort on Chaweng Beach with stunning private-plunge pools and direct beach access.',
-        price: 8160,
-        originalPrice: 10200,
+        price: 6900,
+        originalPrice: 8625,
         discount: 20,
         hotel: { name: 'Anantara Lawana', description: 'Village-inspired resort with pools' },
-        imageId: 'koh-samui-lawana'
+        imageId: 'koh-samui-lawana',
+        flightOptions: [
+            { class: 'Economy', price: 1150, originalPrice: 1450, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3400, originalPrice: 4200, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '14',
@@ -180,11 +240,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Rasananda Koh Phangan Villas',
         location: 'Koh Phangan, Thailand',
         description: 'Luxury villas nestled in the jungle overlooking the sea, a perfect base for diving enthusiasts and nature lovers.',
-        price: 8800,
-        originalPrice: 11000,
+        price: 7500,
+        originalPrice: 9375,
         discount: 20,
         hotel: { name: 'Anantara Rasananda', description: 'Jungle-view villas for diving' },
-        imageId: 'koh-phangan-villas'
+        imageId: 'koh-phangan-villas',
+        flightOptions: [
+            { class: 'Economy', price: 1200, originalPrice: 1500, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3600, originalPrice: 4500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // Maldives
@@ -194,11 +258,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Dhigu Maldives Resort',
         location: 'Maldives',
         description: 'Family-friendly overwater villas in the tranquil Indian Ocean, offering endless horizons and turquoise waters.',
-        price: 10880,
-        originalPrice: 13600,
+        price: 9500,
+        originalPrice: 11875,
         discount: 20,
         hotel: { name: 'Anantara Dhigu', description: 'Family-friendly overwater villas' },
-        imageId: 'maldives-dhigu'
+        imageId: 'maldives-dhigu',
+        flightOptions: [
+            { class: 'Economy', price: 1300, originalPrice: 1600, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '16',
@@ -206,11 +274,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Kihavah Maldives Villas',
         location: 'Maldives',
         description: 'Located in a UNESCO Biosphere Reserve, with stunning overwater and beach villas and an underwater restaurant.',
-        price: 12000,
-        originalPrice: 15000,
+        price: 10500,
+        originalPrice: 13125,
         discount: 20,
         hotel: { name: 'Anantara Kihavah', description: 'UNESCO Biosphere luxury villas' },
-        imageId: 'maldives-kihavah'
+        imageId: 'maldives-kihavah',
+        flightOptions: [
+            { class: 'Economy', price: 1300, originalPrice: 1600, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '17',
@@ -218,11 +290,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Naladhu Private Island Maldives',
         location: 'Maldives',
         description: 'The ultimate exclusive retreat on a private island, complete with a personal butler for every guest.',
-        price: 17600,
-        originalPrice: 22000,
+        price: 15500,
+        originalPrice: 19375,
         discount: 20,
         hotel: { name: 'Naladhu Private Island', description: 'Exclusive private island with butlers' },
-        imageId: 'maldives-naladhu'
+        imageId: 'maldives-naladhu',
+        flightOptions: [
+            { class: 'Economy', price: 1300, originalPrice: 1600, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '18',
@@ -230,11 +306,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Veli Maldives Resort',
         location: 'Maldives',
         description: 'An adults-only paradise offering the pinnacle of overwater luxury, romance, and tranquility.',
-        price: 11200,
-        originalPrice: 14000,
+        price: 9800,
+        originalPrice: 12250,
         discount: 20,
         hotel: { name: 'Anantara Veli', description: 'Adults-only overwater luxury' },
-        imageId: 'maldives-veli'
+        imageId: 'maldives-veli',
+        flightOptions: [
+            { class: 'Economy', price: 1300, originalPrice: 1600, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // Vietnam
@@ -244,11 +324,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Quy Nhon Villas',
         location: 'Quy Nhon, Vietnam',
         description: 'Secluded seaside villas, each with a private pool, offering unparalleled peace and tranquility on the Vietnamese coast.',
-        price: 6880,
-        originalPrice: 8600,
+        price: 5800,
+        originalPrice: 7250,
         discount: 20,
         hotel: { name: 'Anantara Quy Nhon', description: 'Seaside private pool villas' },
-        imageId: 'vietnam-quy-nhon'
+        imageId: 'vietnam-quy-nhon',
+        flightOptions: [
+            { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3100, originalPrice: 3900, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '20',
@@ -256,11 +340,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Hoi An Resort',
         location: 'Hoi An, Vietnam',
         description: 'A charming riverside resort in the heart of a historic town, rich in culture and heritage.',
-        price: 6240,
-        originalPrice: 7800,
+        price: 5200,
+        originalPrice: 6500,
         discount: 20,
         hotel: { name: 'Anantara Hoi An', description: 'Riverside resort in historic town' },
-        imageId: 'vietnam-hoi-an'
+        imageId: 'vietnam-hoi-an',
+        flightOptions: [
+            { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3100, originalPrice: 3900, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '21',
@@ -268,11 +356,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Mui Ne Resort',
         location: 'Mui Ne, Vietnam',
         description: 'A vibrant beachfront resort famous for its stunning sand dunes and wide range of activities.',
-        price: 6560,
-        originalPrice: 8200,
+        price: 5500,
+        originalPrice: 6875,
         discount: 20,
         hotel: { name: 'Anantara Mui Ne', description: 'Beachfront resort near sand dunes' },
-        imageId: 'vietnam-mui-ne'
+        imageId: 'vietnam-mui-ne',
+        flightOptions: [
+            { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3100, originalPrice: 3900, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // Cambodia
@@ -282,11 +374,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Angkor Resort',
         location: 'Siem Reap, Cambodia',
         description: 'A boutique luxury resort in Siem Reap, serving as the perfect gateway to the temples of Angkor Wat.',
-        price: 6080,
-        originalPrice: 7600,
+        price: 5000,
+        originalPrice: 6250,
         discount: 20,
         hotel: { name: 'Anantara Angkor', description: 'Boutique gateway to Angkor Wat' },
-        imageId: 'cambodia-angkor'
+        imageId: 'cambodia-angkor',
+        flightOptions: [
+            { class: 'Economy', price: 980, originalPrice: 1225, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2900, originalPrice: 3625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // China
@@ -296,11 +392,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Xishuangbanna Resort',
         location: 'Yunnan, China',
         description: 'A tranquil rainforest escape in China\'s Yunnan Province, surrounded by lush botanical gardens.',
-        price: 6720,
-        originalPrice: 8400,
+        price: 5600,
+        originalPrice: 7000,
         discount: 20,
         hotel: { name: 'Anantara Xishuangbanna', description: 'Rainforest escape in Yunnan' },
-        imageId: 'china-xishuangbanna'
+        imageId: 'china-xishuangbanna',
+        flightOptions: [
+            { class: 'Economy', price: 1100, originalPrice: 1375, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3300, originalPrice: 4125, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '24',
@@ -308,11 +408,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Guiyang Resort',
         location: 'Guiyang, China',
         description: 'A modern resort that blends natural landscapes with city convenience, offering a unique urban retreat.',
-        price: 6400,
-        originalPrice: 8000,
+        price: 5300,
+        originalPrice: 6625,
         discount: 20,
         hotel: { name: 'Anantara Guiyang', description: 'Modern blend of nature and city' },
-        imageId: 'china-guiyang'
+        imageId: 'china-guiyang',
+        flightOptions: [
+            { class: 'Economy', price: 1100, originalPrice: 1375, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3300, originalPrice: 4125, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // Malaysia
@@ -322,11 +426,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Desaru Coast Resort & Villas',
         location: 'Desaru, Malaysia',
         description: 'Coastal luxury perfect for leisure and family getaways on the beautiful Desaru Coast.',
-        price: 7040,
-        originalPrice: 8800,
+        price: 5900,
+        originalPrice: 7375,
         discount: 20,
         hotel: { name: 'Anantara Desaru Coast', description: 'Coastal luxury for families' },
-        imageId: 'malaysia-desaru'
+        imageId: 'malaysia-desaru',
+        flightOptions: [
+            { class: 'Economy', price: 900, originalPrice: 1125, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     // Sri Lanka
     {
@@ -335,11 +443,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Peace Haven Tangalle Resort',
         location: 'Tangalle, Sri Lanka',
         description: 'A stunning clifftop resort with sweeping ocean views and a world-class Ayurveda spa.',
-        price: 7360,
-        originalPrice: 9200,
+        price: 6200,
+        originalPrice: 7750,
         discount: 20,
         hotel: { name: 'Anantara Peace Haven', description: 'Clifftop resort with Ayurveda spa' },
-        imageId: 'sri-lanka-tangalle'
+        imageId: 'sri-lanka-tangalle',
+        flightOptions: [
+            { class: 'Economy', price: 1100, originalPrice: 1375, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3800, originalPrice: 4750, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '27',
@@ -347,11 +459,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Kalutara Resort',
         location: 'Kalutara, Sri Lanka',
         description: 'A family-friendly resort with unique river and ocean views, immersed in local culture.',
-        price: 6880,
-        originalPrice: 8600,
+        price: 5800,
+        originalPrice: 7250,
         discount: 20,
         hotel: { name: 'Anantara Kalutara', description: 'River/ocean views and local culture' },
-        imageId: 'sri-lanka-kalutara'
+        imageId: 'sri-lanka-kalutara',
+        flightOptions: [
+            { class: 'Economy', price: 1100, originalPrice: 1375, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3800, originalPrice: 4750, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // Indonesia
@@ -361,11 +477,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Uluwatu Bali Resort',
         location: 'Bali, Indonesia',
         description: 'An oceanfront, cliffside resort in Uluwatu, a world-renowned surfing spot.',
-        price: 7520,
-        originalPrice: 9400,
+        price: 6400,
+        originalPrice: 8000,
         discount: 20,
         hotel: { name: 'Anantara Uluwatu', description: 'Cliffside resort for surfing' },
-        imageId: 'indonesia-uluwatu'
+        imageId: 'indonesia-uluwatu',
+        flightOptions: [
+            { class: 'Economy', price: 1050, originalPrice: 1312, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3200, originalPrice: 4000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '29',
@@ -373,11 +493,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Seminyak Bali Resort',
         location: 'Bali, Indonesia',
         description: 'Located on the famous Seminyak Beach, this resort is in the heart of a vibrant and bustling area.',
-        price: 7360,
-        originalPrice: 9200,
+        price: 6200,
+        originalPrice: 7750,
         discount: 20,
         hotel: { name: 'Anantara Seminyak', description: 'Resort in vibrant Seminyak' },
-        imageId: 'indonesia-seminyak'
+        imageId: 'indonesia-seminyak',
+        flightOptions: [
+            { class: 'Economy', price: 1050, originalPrice: 1312, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 3200, originalPrice: 4000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // India
@@ -387,11 +511,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Jaipur Hotel',
         location: 'Jaipur, India',
         description: 'Soon to open in India’s Pink City, offering luxury accommodations and grand event spaces.',
-        price: 8000,
-        originalPrice: 10000,
+        price: 6800,
+        originalPrice: 8500,
         discount: 20,
         hotel: { name: 'Anantara Jaipur', description: 'Upcoming luxury in the Pink City' },
-        imageId: 'india-jaipur'
+        imageId: 'india-jaipur',
+        flightOptions: [
+            { class: 'Economy', price: 850, originalPrice: 1062, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2500, originalPrice: 3125, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // Middle East
@@ -402,11 +530,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Downtown Dubai Hotel',
         location: 'Dubai, UAE',
         description: 'A prime downtown location perfect for both business and leisure travelers in Dubai.',
-        price: 8480,
-        originalPrice: 10600,
+        price: 7200,
+        originalPrice: 9000,
         discount: 20,
         hotel: { name: 'Anantara Downtown Dubai', description: 'Downtown hub for business/leisure' },
-        imageId: 'uae-downtown-dubai'
+        imageId: 'uae-downtown-dubai',
+        flightOptions: [
+            { class: 'Economy', price: 600, originalPrice: 750, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2200, originalPrice: 2750, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '32',
@@ -414,11 +546,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Mina Ras Al Khaimah Resort',
         location: 'Ras Al Khaimah, UAE',
         description: 'A luxurious island escape offering adventure and relaxation in equal measure.',
-        price: 8160,
-        originalPrice: 10200,
+        price: 6900,
+        originalPrice: 8625,
         discount: 20,
         hotel: { name: 'Anantara Mina Ras Al Khaimah', description: 'Island escape with adventure' },
-        imageId: 'uae-ras-al-khaimah'
+        imageId: 'uae-ras-al-khaimah',
+        flightOptions: [
+            { class: 'Economy', price: 650, originalPrice: 812, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2300, originalPrice: 2875, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '33',
@@ -426,11 +562,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Santorini Abu Dhabi Retreat',
         location: 'Abu Dhabi, UAE',
         description: 'A Grecian-inspired retreat with private beaches and serene, whitewashed architecture.',
-        price: 9120,
-        originalPrice: 11400,
+        price: 7800,
+        originalPrice: 9750,
         discount: 20,
         hotel: { name: 'Anantara Santorini Abu Dhabi', description: 'Grecian-inspired private retreat' },
-        imageId: 'uae-santorini-abudhabi'
+        imageId: 'uae-santorini-abudhabi',
+        flightOptions: [
+            { class: 'Economy', price: 550, originalPrice: 687, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2100, originalPrice: 2625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '34',
@@ -438,11 +578,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Sir Bani Yas Island Al Sahel Villa Resort',
         location: 'Sir Bani Yas Island, UAE',
         description: 'Safari-style villas located within a stunning wildlife nature reserve.',
-        price: 9920,
-        originalPrice: 12400,
+        price: 8500,
+        originalPrice: 10625,
         discount: 20,
         hotel: { name: 'Al Sahel Villa Resort', description: 'Safari-style villas in a nature reserve' },
-        imageId: 'uae-al-sahel'
+        imageId: 'uae-al-sahel',
+        flightOptions: [
+            { class: 'Economy', price: 700, originalPrice: 875, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2500, originalPrice: 3125, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '35',
@@ -450,11 +594,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Sir Bani Yas Island Al Yamm Villa Resort',
         location: 'Sir Bani Yas Island, UAE',
         description: 'Beachfront villas offering views of the mangrove lagoon and opportunities for wildlife viewing.',
-        price: 9760,
-        originalPrice: 12200,
+        price: 8300,
+        originalPrice: 10375,
         discount: 20,
         hotel: { name: 'Al Yamm Villa Resort', description: 'Beachfront villas near mangroves' },
-        imageId: 'uae-al-yamm'
+        imageId: 'uae-al-yamm',
+        flightOptions: [
+            { class: 'Economy', price: 700, originalPrice: 875, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2500, originalPrice: 3125, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '36',
@@ -462,11 +610,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara The Palm Dubai Resort',
         location: 'Dubai, UAE',
         description: 'Features the only overwater villas in the UAE, with access to both beach and lagoon pools.',
-        price: 10560,
-        originalPrice: 13200,
+        price: 9000,
+        originalPrice: 11250,
         discount: 20,
         hotel: { name: 'Anantara The Palm Dubai', description: 'UAE\'s only overwater villas' },
-        imageId: 'uae-the-palm'
+        imageId: 'uae-the-palm',
+        flightOptions: [
+            { class: 'Economy', price: 600, originalPrice: 750, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2200, originalPrice: 2750, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '37',
@@ -474,11 +626,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara World Islands Dubai Resort',
         location: 'Dubai, UAE',
         description: 'An exclusive island getaway within the iconic World Islands archipelago.',
-        price: 11520,
-        originalPrice: 14400,
+        price: 10000,
+        originalPrice: 12500,
         discount: 20,
         hotel: { name: 'Anantara World Islands', description: 'Exclusive resort in the World Islands' },
-        imageId: 'uae-world-islands'
+        imageId: 'uae-world-islands',
+        flightOptions: [
+            { class: 'Economy', price: 600, originalPrice: 750, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2200, originalPrice: 2750, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '38',
@@ -486,11 +642,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Desert Islands Resort & Spa by Anantara',
         location: 'Sir Bani Yas Island, UAE',
         description: 'A resort rich in wildlife, historical sites, and adventure activities.',
-        price: 9280,
-        originalPrice: 11600,
+        price: 8000,
+        originalPrice: 10000,
         discount: 20,
         hotel: { name: 'Desert Islands Resort & Spa', description: 'Wildlife and historical adventures' },
-        imageId: 'uae-desert-islands'
+        imageId: 'uae-desert-islands',
+        flightOptions: [
+            { class: 'Economy', price: 700, originalPrice: 875, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2500, originalPrice: 3125, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '39',
@@ -498,11 +658,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Qasr Al Sarab Desert Resort by Anantara',
         location: 'Abu Dhabi, UAE',
         description: 'The quintessential desert luxury experience, with camel riding across majestic dunes.',
-        price: 10080,
-        originalPrice: 12600,
+        price: 8800,
+        originalPrice: 11000,
         discount: 20,
         hotel: { name: 'Qasr Al Sarab', description: 'Luxury desert dune experience' },
-        imageId: 'uae-qasr-al-sarab'
+        imageId: 'uae-qasr-al-sarab',
+        flightOptions: [
+            { class: 'Economy', price: 550, originalPrice: 687, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2100, originalPrice: 2625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // Qatar
@@ -512,11 +676,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Banana Island Resort Doha by Anantara',
         location: 'Doha, Qatar',
         description: 'A private island wellness sanctuary located just off the coast of Doha.',
-        price: 8640,
-        originalPrice: 10800,
+        price: 7400,
+        originalPrice: 9250,
         discount: 20,
         hotel: { name: 'Banana Island Resort Doha', description: 'Private island wellness sanctuary' },
-        imageId: 'qatar-banana-island'
+        imageId: 'qatar-banana-island',
+        flightOptions: [
+            { class: 'Economy', price: 500, originalPrice: 625, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2000, originalPrice: 2500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // Oman
@@ -526,11 +694,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Al Jabal Al Akhdar Resort',
         location: 'Jabal Akhdar, Oman',
         description: 'High-mountain luxury offering dramatic canyon views and a cool, serene climate.',
-        price: 8800,
-        originalPrice: 11000,
+        price: 7600,
+        originalPrice: 9500,
         discount: 20,
         hotel: { name: 'Anantara Al Jabal Al Akhdar', description: 'Luxury resort with canyon views' },
-        imageId: 'oman-jabal-akhdar'
+        imageId: 'oman-jabal-akhdar',
+        flightOptions: [
+            { class: 'Economy', price: 650, originalPrice: 812, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 2400, originalPrice: 3000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // Indian Ocean
@@ -541,11 +713,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Maia Seychelles Villas',
         location: 'Mahé, Seychelles',
         description: 'Exquisite private hillside villas on Mahé island, offering unparalleled luxury and seclusion.',
-        price: 13600,
-        originalPrice: 17000,
+        price: 11800,
+        originalPrice: 14750,
         discount: 20,
         hotel: { name: 'Anantara Maia Seychelles', description: 'Private hillside villas on Mahé' },
-        imageId: 'seychelles-maia'
+        imageId: 'seychelles-maia',
+        flightOptions: [
+            { class: 'Economy', price: 1200, originalPrice: 1500, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 4200, originalPrice: 5250, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // Mauritius
@@ -555,11 +731,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Iko Mauritius Resort & Villas',
         location: 'Le Chaland, Mauritius',
         description: 'A beachfront resort infused with local culture, featuring a world-class spa.',
-        price: 8320,
-        originalPrice: 10400,
+        price: 7100,
+        originalPrice: 8875,
         discount: 20,
         hotel: { name: 'Anantara Iko Mauritius', description: 'Beachfront resort with local culture' },
-        imageId: 'mauritius-iko'
+        imageId: 'mauritius-iko',
+        flightOptions: [
+            { class: 'Economy', price: 1150, originalPrice: 1437, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 4000, originalPrice: 5000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // Africa
@@ -570,11 +750,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Bazaruto Island Resort',
         location: 'Bazaruto Archipelago, Mozambique',
         description: 'A private island resort within a protected marine reserve, offering pristine beaches and luxury villas.',
-        price: 11200,
-        originalPrice: 14000,
+        price: 9800,
+        originalPrice: 12250,
         discount: 20,
         hotel: { name: 'Anantara Bazaruto Island', description: 'Private island in a marine reserve' },
-        imageId: 'mozambique-bazaruto'
+        imageId: 'mozambique-bazaruto',
+        flightOptions: [
+            { class: 'Economy', price: 1300, originalPrice: 1625, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 4800, originalPrice: 6000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
     {
         id: '45',
@@ -582,11 +766,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'Anantara Medjumbe Island Resort',
         location: 'Quirimbas Archipelago, Mozambique',
         description: 'A tiny private island offering the ultimate castaway luxury for an intimate escape.',
-        price: 12480,
-        originalPrice: 15600,
+        price: 11000,
+        originalPrice: 13750,
         discount: 20,
         hotel: { name: 'Anantara Medjumbe Island', description: 'Tiny private island castaway luxury' },
-        imageId: 'mozambique-medjumbe'
+        imageId: 'mozambique-medjumbe',
+        flightOptions: [
+            { class: 'Economy', price: 1400, originalPrice: 1750, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 5200, originalPrice: 6500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     },
 
     // Zambia
@@ -596,11 +784,15 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         name: 'The Royal Livingstone Victoria Falls Zambia Hotel by Anantara',
         location: 'Victoria Falls, Zambia',
         description: 'Colonial-style elegance on the riverfront, just steps from the magnificent Victoria Falls.',
-        price: 9280,
-        originalPrice: 11600,
+        price: 8000,
+        originalPrice: 10000,
         discount: 20,
         hotel: { name: 'The Royal Livingstone', description: 'Riverfront elegance near Victoria Falls' },
-        imageId: 'zambia-victoria-falls'
+        imageId: 'zambia-victoria-falls',
+        flightOptions: [
+            { class: 'Economy', price: 1200, originalPrice: 1500, features: ['Comfortable seating', 'In-flight meals'] },
+            { class: 'Business', price: 4500, originalPrice: 5625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ]
     }
 ];
 
