@@ -4,7 +4,7 @@ import { getDestinationBySlug } from '@/lib/destinations';
 import { buttonVariants } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
-import { MapPin, Hotel, CalendarDays, DollarSign, BadgePercent } from 'lucide-react';
+import { MapPin, Hotel, CalendarDays, DollarSign, BadgePercent, Plane } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
 
@@ -108,6 +108,11 @@ export default function DestinationPage({ params }: DestinationPageProps) {
                 <div className="flex items-center">
                   <CalendarDays className="w-5 h-5 mr-3 text-primary" />
                   <p className="font-semibold">{destination.itinerary.length} Days / {destination.itinerary.length - 1} Nights</p>
+                </div>
+                <Separator />
+                <div className="flex items-center">
+                  <Plane className="w-5 h-5 mr-3 text-primary" />
+                  <p className="font-semibold">Round-trip flights from Germany</p>
                 </div>
                 <Separator />
                 <div className="space-y-2">
