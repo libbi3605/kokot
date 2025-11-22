@@ -1,6 +1,6 @@
 'use client';
 
-import { notFound, useRouter } from 'next/navigation';
+import { notFound, useRouter, useParams } from 'next/navigation';
 import Image from 'next/image';
 import { getDestinationBySlug, type Destination } from '@/lib/destinations';
 import { BookingForm } from '@/components/booking-form';
@@ -8,12 +8,6 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Separator } from '@/components/ui/separator';
 import { useEffect, useState } from 'react';
 import { Skeleton } from '@/components/ui/skeleton';
-
-interface BookingPageProps {
-  params: {
-    slug: string;
-  };
-}
 
 function BookingPageSkeleton() {
   return (
@@ -60,14 +54,18 @@ function BookingPageSkeleton() {
 }
 
 
-export default function BookingPage({ params: { slug } }: BookingPageProps) {
+export default function BookingPage() {
   const router = useRouter();
+  const params = useParams();
+  const slug = params.slug as string;
   const [destination, setDestination] = useState<Destination | undefined>(undefined);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    const dest = getDestinationBySlug(slug);
-    setDestination(dest);
+    if (slug) {
+      const dest = getDestinationBySlug(slug);
+      setDestination(dest);
+    }
     setLoading(false);
   }, [slug]);
 
