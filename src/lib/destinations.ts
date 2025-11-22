@@ -18,287 +18,623 @@ export type Destination = {
 const destinationsData: Omit<Destination, 'itinerary'>[] = [
   {
     id: '1',
-    slug: 'anantara-kihavah-maldives',
-    name: 'Anantara Kihavah',
-    location: 'Maldives',
-    description: 'Sanctuary of pristine beaches and turquoise waters with underwater dining.',
-    price: 3150,
-    originalPrice: 4500,
-    discount: 30,
-    hotel: {
-      name: 'Anantara Kihavah',
-      description: 'Ultra-luxury overwater resort with underwater spa'
-    },
-    imageId: 'maldives-resort'
-  },
-  {
-    id: '2',
-    slug: 'anantara-golden-triangle',
-    name: 'Anantara Golden Triangle',
-    location: 'Thailand',
-    description: 'Ridge resort overlooking Thailand, Myanmar and Laos with elephant sanctuary.',
-    price: 1225,
-    originalPrice: 1750,
-    discount: 30,
-    hotel: {
-      name: 'Anantara Golden Triangle',
-      description: 'Luxury resort with elephant sanctuary access'
-    },
-    imageId: 'thailand-temple'
-  },
-  {
-    id: '3',
-    slug: 'al-baleed-resort-salalah',
-    name: 'Al Baleed Resort Salalah',
-    location: 'Oman',
-    description: 'Luxurious retreat on Omani coast with ancient ruins and beaches.',
-    price: 2100,
-    originalPrice: 3000,
-    discount: 30,
-    hotel: {
-      name: 'Al Baleed Resort',
-      description: 'Beachfront luxury with Omani heritage'
-    },
-    imageId: 'oman-desert'
-  },
-  {
-    id: '4',
-    slug: 'anantara-palazzo-naiadi',
-    name: 'Anantara Palazzo Naiadi',
-    location: 'Rome, Italy',
-    description: 'Neoclassical masterpiece in the heart of Rome overlooking historic plaza.',
-    price: 2310,
-    originalPrice: 3300,
-    discount: 30,
-    hotel: {
-      name: 'Palazzo Naiadi',
-      description: 'Historic luxury with Rome views'
-    },
-    imageId: 'venice-canal'
-  },
-  {
-    id: '5',
-    slug: 'anantara-vilamoura',
-    name: 'Anantara Vilamoura Algarve',
-    location: 'Portugal',
-    description: 'Serene Algarve resort overlooking championship golf course.',
-    price: 1540,
-    originalPrice: 2200,
-    discount: 30,
-    hotel: {
-      name: 'Anantara Vilamoura',
-      description: 'Championship golf resort'
-    },
-    imageId: 'lisbon-street'
-  },
-  {
-    id: '6',
-    slug: 'serengeti-safari',
-    name: 'Serengeti Safari',
-    location: 'Tanzania',
-    description: 'Exclusive safari with Great Migration viewing and luxury tented camps.',
-    price: 3360,
-    originalPrice: 4800,
-    discount: 30,
-    hotel: {
-      name: 'Serengeti Camp',
-      description: 'Luxury tented accommodations'
-    },
-    imageId: 'serengeti-safari'
-  },
-  {
-    id: '7',
-    slug: 'anantara-rasananda',
-    name: 'Anantara Rasananda Koh Phangan',
-    location: 'Koh Phangan, Thailand',
-    description: 'Beachfront luxury with private beach and world-class wellness.',
-    price: 2380,
-    originalPrice: 3400,
-    discount: 30,
-    hotel: {
-      name: 'Rasananda',
-      description: 'Beachfront with wellness programs'
-    },
-    imageId: 'thailand-temple'
-  },
-  {
-    id: '8',
-    slug: 'anantara-hua-hin',
-    name: 'Anantara Hua Hin',
-    location: 'Hua Hin, Thailand',
-    description: 'Royal-inspired beachfront resort with Thai elegance.',
-    price: 1610,
-    originalPrice: 2300,
-    discount: 30,
-    hotel: {
-      name: 'Hua Hin Resort',
-      description: 'Royal-inspired with Thai culture'
-    },
-    imageId: 'thailand-temple'
-  },
-  {
-    id: '9',
-    slug: 'anantara-riverside-bangkok',
-    name: 'Anantara Riverside Bangkok',
+    slug: 'anantara-riverside-bangkok-resort',
+    name: 'Anantara Riverside Bangkok Resort',
     location: 'Bangkok, Thailand',
-    description: 'Riverside luxury in heart of Bangkok with Chao Phraya views.',
+    description: 'A riverside urban oasis set in tropical gardens, offering a serene escape from the city bustle.',
     price: 1400,
     originalPrice: 2000,
     discount: 30,
-    hotel: {
-      name: 'Riverside Bangkok',
-      description: 'Luxury with Chao Phraya views'
-    },
-    imageId: 'thailand-temple'
+    hotel: { name: 'Anantara Riverside Bangkok', description: 'Riverside luxury with Chao Phraya views' },
+    imageId: 'bangkok-riverside'
+  },
+  {
+    id: '2',
+    slug: 'anantara-siam-bangkok-hotel',
+    name: 'Anantara Siam Bangkok Hotel',
+    location: 'Bangkok, Thailand',
+    description: 'An iconic city hotel featuring traditional Thai décor and unparalleled luxury in the heart of Bangkok.',
+    price: 1800,
+    originalPrice: 2500,
+    discount: 28,
+    hotel: { name: 'Anantara Siam Bangkok', description: 'Urban luxury with Thai heritage' },
+    imageId: 'bangkok-hotel'
+  },
+  {
+    id: '3',
+    slug: 'loy-pela-voyages',
+    name: 'Loy Pela Voyages',
+    location: 'Chao Phraya River, Thailand',
+    description: 'A boutique rice barge cruise along the historic Chao Phraya River, offering an intimate and luxurious journey.',
+    price: 2500,
+    originalPrice: 3500,
+    discount: 28,
+    hotel: { name: 'Loy Pela Voyages', description: 'Boutique rice barge cruise' },
+    imageId: 'chao-phraya-cruise'
+  },
+  {
+    id: '4',
+    slug: 'anantara-chiang-mai-resort',
+    name: 'Anantara Chiang Mai Resort',
+    location: 'Chiang Mai, Thailand',
+    description: 'A central riverfront resort perfect for historic and culinary adventures in Northern Thailand.',
+    price: 1650,
+    originalPrice: 2200,
+    discount: 25,
+    hotel: { name: 'Anantara Chiang Mai', description: 'Central riverfront luxury' },
+    imageId: 'chiang-mai-riverfront'
+  },
+  {
+    id: '5',
+    slug: 'anantara-chiang-mai-serviced-suites',
+    name: 'Anantara Chiang Mai Serviced Suites',
+    location: 'Chiang Mai, Thailand',
+    description: 'Family-friendly, long-stay suites in the city center, offering comfort and convenience.',
+    price: 1300,
+    originalPrice: 1700,
+    discount: 23,
+    hotel: { name: 'Anantara Chiang Mai Suites', description: 'Long-stay family suites' },
+    imageId: 'chiang-mai-suites'
+  },
+  {
+    id: '6',
+    slug: 'anantara-golden-triangle-elephant-camp',
+    name: 'Anantara Golden Triangle Elephant Camp & Resort',
+    location: 'Chiang Rai, Thailand',
+    description: 'A jungle ridge resort offering immersive nature experiences with rescued elephants.',
+    price: 2800,
+    originalPrice: 3800,
+    discount: 26,
+    hotel: { name: 'Anantara Golden Triangle', description: 'Jungle resort with elephant sanctuary' },
+    imageId: 'golden-triangle-elephants'
+  },
+  {
+    id: '7',
+    slug: 'anantara-hua-hin-resort',
+    name: 'Anantara Hua Hin Resort',
+    location: 'Hua Hin, Thailand',
+    description: 'A beautiful beachfront resort designed like a traditional Thai village, perfect for families.',
+    price: 1500,
+    originalPrice: 2100,
+    discount: 28,
+    hotel: { name: 'Anantara Hua Hin', description: 'Beachfront Thai village resort' },
+    imageId: 'hua-hin-beach'
+  },
+  {
+    id: '8',
+    slug: 'anantara-mai-khao-phuket-villas',
+    name: 'Anantara Mai Khao Phuket Villas',
+    location: 'Phuket, Thailand',
+    description: 'Luxurious private pool villas on a pristine beachfront, conveniently located near the airport.',
+    price: 2200,
+    originalPrice: 3000,
+    discount: 26,
+    hotel: { name: 'Anantara Mai Khao', description: 'Private pool villas on the beach' },
+    imageId: 'phuket-villas'
+  },
+  {
+    id: '9',
+    slug: 'anantara-layan-phuket-resort',
+    name: 'Anantara Layan Phuket Resort',
+    location: 'Phuket, Thailand',
+    description: 'A romantic escape in a secluded cove with breathtaking ocean views and ultimate privacy.',
+    price: 2400,
+    originalPrice: 3200,
+    discount: 25,
+    hotel: { name: 'Anantara Layan', description: 'Secluded and romantic ocean views' },
+    imageId: 'phuket-cove'
   },
   {
     id: '10',
-    slug: 'anantara-bophut',
-    name: 'Anantara Bophut Koh Samui',
-    location: 'Koh Samui, Thailand',
-    description: 'Boutique luxury on tropical island with modern Thai design.',
-    price: 2100,
-    originalPrice: 3000,
-    discount: 30,
-    hotel: {
-      name: 'Bophut',
-      description: 'Boutique with Thai design'
-    },
-    imageId: 'thailand-temple'
+    slug: 'layan-residences-by-anantara',
+    name: 'Layan Residences by Anantara',
+    location: 'Phuket, Thailand',
+    description: 'Ultra-luxury residences offering unparalleled ocean views and exclusive private amenities.',
+    price: 5500,
+    originalPrice: 7000,
+    discount: 21,
+    hotel: { name: 'Layan Residences', description: 'Ultra-luxury private residences' },
+    imageId: 'phuket-residences'
   },
   {
     id: '11',
-    slug: 'anantara-mai-khao',
-    name: 'Anantara Mai Khao Phuket',
+    slug: 'anantara-vacation-club-mai-khao-phuket',
+    name: 'Anantara Vacation Club Mai Khao Phuket',
     location: 'Phuket, Thailand',
-    description: 'Beachfront paradise with private beach and culinary excellence.',
-    price: 1820,
+    description: 'Family suites with kitchens near Mai Khao Beach, perfect for a home-away-from-home vacation.',
+    price: 1900,
     originalPrice: 2600,
-    discount: 30,
-    hotel: {
-      name: 'Mai Khao',
-      description: 'Beachfront resort'
-    },
-    imageId: 'thailand-temple'
+    discount: 27,
+    hotel: { name: 'Anantara Vacation Club', description: 'Family suites with kitchens' },
+    imageId: 'phuket-vacation-club'
   },
   {
     id: '12',
-    slug: 'anantara-siam-bangkok',
-    name: 'Anantara Siam Bangkok',
-    location: 'Bangkok, Thailand',
-    description: 'Urban luxury in heart of Bangkok with traditional Thai hospitality.',
-    price: 1330,
+    slug: 'anantara-bophut-koh-samui-resort',
+    name: 'Anantara Bophut Koh Samui Resort',
+    location: 'Koh Samui, Thailand',
+    description: 'A chic beachfront resort offering a wide array of water sports and easy access to Fisherman\'s Village.',
+    price: 2100,
+    originalPrice: 2800,
+    discount: 25,
+    hotel: { name: 'Anantara Bophut', description: 'Chic resort with water sports' },
+    imageId: 'koh-samui-bophut'
+  },
+  {
+    id: '13',
+    slug: 'anantara-lawana-koh-samui-resort',
+    name: 'Anantara Lawana Koh Samui Resort',
+    location: 'Koh Samui, Thailand',
+    description: 'A village-inspired resort on Chaweng Beach with stunning private-plunge pools.',
+    price: 2300,
+    originalPrice: 3100,
+    discount: 26,
+    hotel: { name: 'Anantara Lawana', description: 'Village-inspired resort with pools' },
+    imageId: 'koh-samui-lawana'
+  },
+  {
+    id: '14',
+    slug: 'anantara-rasananda-koh-phangan-villas',
+    name: 'Anantara Rasananda Koh Phangan Villas',
+    location: 'Koh Phangan, Thailand',
+    description: 'Luxury villas nestled in the jungle overlooking the sea, a perfect base for diving enthusiasts.',
+    price: 2600,
+    originalPrice: 3500,
+    discount: 25,
+    hotel: { name: 'Anantara Rasananda', description: 'Jungle-view villas for diving' },
+    imageId: 'koh-phangan-villas'
+  },
+  {
+    id: '15',
+    slug: 'anantara-dhigu-maldives-resort',
+    name: 'Anantara Dhigu Maldives Resort',
+    location: 'Maldives',
+    description: 'Family-friendly overwater villas in the tranquil Indian Ocean, offering endless horizons.',
+    price: 3500,
+    originalPrice: 4800,
+    discount: 27,
+    hotel: { name: 'Anantara Dhigu', description: 'Family-friendly overwater villas' },
+    imageId: 'maldives-dhigu'
+  },
+  {
+    id: '16',
+    slug: 'anantara-kihavah-maldives-villas',
+    name: 'Anantara Kihavah Maldives Villas',
+    location: 'Maldives',
+    description: 'Located in a UNESCO Biosphere Reserve, with stunning overwater and beach villas.',
+    price: 4200,
+    originalPrice: 5500,
+    discount: 23,
+    hotel: { name: 'Anantara Kihavah', description: 'UNESCO Biosphere luxury villas' },
+    imageId: 'maldives-kihavah'
+  },
+  {
+    id: '17',
+    slug: 'naladhu-private-island-maldives',
+    name: 'Naladhu Private Island Maldives',
+    location: 'Maldives',
+    description: 'The ultimate exclusive retreat on a private island, complete with a personal butler for every guest.',
+    price: 7000,
+    originalPrice: 9000,
+    discount: 22,
+    hotel: { name: 'Naladhu Private Island', description: 'Exclusive private island with butlers' },
+    imageId: 'maldives-naladhu'
+  },
+  {
+    id: '18',
+    slug: 'anantara-veli-maldives-resort',
+    name: 'Anantara Veli Maldives Resort',
+    location: 'Maldives',
+    description: 'An adults-only paradise offering the pinnacle of overwater luxury and romance.',
+    price: 3800,
+    originalPrice: 5000,
+    discount: 24,
+    hotel: { name: 'Anantara Veli', description: 'Adults-only overwater luxury' },
+    imageId: 'maldives-veli'
+  },
+  {
+    id: '19',
+    slug: 'anantara-quy-nhon-villas',
+    name: 'Anantara Quy Nhon Villas',
+    location: 'Quy Nhon, Vietnam',
+    description: 'Secluded seaside villas, each with a private pool, offering peace and tranquility.',
+    price: 1700,
+    originalPrice: 2300,
+    discount: 26,
+    hotel: { name: 'Anantara Quy Nhon', description: 'Seaside private pool villas' },
+    imageId: 'vietnam-quy-nhon'
+  },
+  {
+    id: '20',
+    slug: 'anantara-hoi-an-resort',
+    name: 'Anantara Hoi An Resort',
+    location: 'Hoi An, Vietnam',
+    description: 'A charming riverside resort in the heart of a historic town, rich in culture and heritage.',
+    price: 1400,
     originalPrice: 1900,
-    discount: 30,
-    hotel: {
-      name: 'Siam Bangkok',
-      description: 'Urban luxury with Thai heritage'
-    },
-    imageId: 'thailand-temple'
+    discount: 26,
+    hotel: { name: 'Anantara Hoi An', description: 'Riverside resort in historic town' },
+    imageId: 'vietnam-hoi-an'
+  },
+  {
+    id: '21',
+    slug: 'anantara-mui-ne-resort',
+    name: 'Anantara Mui Ne Resort',
+    location: 'Mui Ne, Vietnam',
+    description: 'A vibrant beachfront resort famous for its stunning sand dunes and wide range of activities.',
+    price: 1550,
+    originalPrice: 2100,
+    discount: 26,
+    hotel: { name: 'Anantara Mui Ne', description: 'Beachfront resort near sand dunes' },
+    imageId: 'vietnam-mui-ne'
+  },
+  {
+    id: '22',
+    slug: 'anantara-angkor-resort',
+    name: 'Anantara Angkor Resort',
+    location: 'Siem Reap, Cambodia',
+    description: 'A boutique luxury resort in Siem Reap, serving as the perfect gateway to the temples of Angkor Wat.',
+    price: 1300,
+    originalPrice: 1800,
+    discount: 27,
+    hotel: { name: 'Anantara Angkor', description: 'Boutique gateway to Angkor Wat' },
+    imageId: 'cambodia-angkor'
+  },
+  {
+    id: '23',
+    slug: 'anantara-xishuangbanna-resort',
+    name: 'Anantara Xishuangbanna Resort',
+    location: 'Yunnan, China',
+    description: 'A tranquil rainforest escape in China\'s Yunnan Province, surrounded by lush botanical gardens.',
+    price: 1600,
+    originalPrice: 2200,
+    discount: 27,
+    hotel: { name: 'Anantara Xishuangbanna', description: 'Rainforest escape in Yunnan' },
+    imageId: 'china-xishuangbanna'
+  },
+  {
+    id: '24',
+    slug: 'anantara-guiyang-resort',
+    name: 'Anantara Guiyang Resort',
+    location: 'Guiyang, China',
+    description: 'A modern resort that blends natural landscapes with city convenience.',
+    price: 1500,
+    originalPrice: 2000,
+    discount: 25,
+    hotel: { name: 'Anantara Guiyang', description: 'Modern blend of nature and city' },
+    imageId: 'china-guiyang'
+  },
+  {
+    id: '25',
+    slug: 'anantara-desaru-coast-resort-villas',
+    name: 'Anantara Desaru Coast Resort & Villas',
+    location: 'Desaru, Malaysia',
+    description: 'Coastal luxury perfect for leisure and family getaways on the beautiful Desaru Coast.',
+    price: 1750,
+    originalPrice: 2400,
+    discount: 27,
+    hotel: { name: 'Anantara Desaru Coast', description: 'Coastal luxury for families' },
+    imageId: 'malaysia-desaru'
+  },
+  {
+    id: '26',
+    slug: 'anantara-peace-haven-tangalle-resort',
+    name: 'Anantara Peace Haven Tangalle Resort',
+    location: 'Tangalle, Sri Lanka',
+    description: 'A stunning clifftop resort with sweeping ocean views and a world-class Ayurveda spa.',
+    price: 1900,
+    originalPrice: 2600,
+    discount: 27,
+    hotel: { name: 'Anantara Peace Haven', description: 'Clifftop resort with Ayurveda spa' },
+    imageId: 'sri-lanka-tangalle'
+  },
+  {
+    id: '27',
+    slug: 'anantara-kalutara-resort',
+    name: 'Anantara Kalutara Resort',
+    location: 'Kalutara, Sri Lanka',
+    description: 'A family-friendly resort with unique river and ocean views, immersed in local culture.',
+    price: 1650,
+    originalPrice: 2300,
+    discount: 28,
+    hotel: { name: 'Anantara Kalutara', description: 'River/ocean views and local culture' },
+    imageId: 'sri-lanka-kalutara'
+  },
+  {
+    id: '28',
+    slug: 'anantara-uluwatu-bali-resort',
+    name: 'Anantara Uluwatu Bali Resort',
+    location: 'Bali, Indonesia',
+    description: 'An oceanfront, cliffside resort in Uluwatu, a world-renowned surfing spot.',
+    price: 2000,
+    originalPrice: 2700,
+    discount: 26,
+    hotel: { name: 'Anantara Uluwatu', description: 'Cliffside resort for surfing' },
+    imageId: 'indonesia-uluwatu'
+  },
+  {
+    id: '29',
+    slug: 'anantara-seminyak-bali-resort',
+    name: 'Anantara Seminyak Bali Resort',
+    location: 'Bali, Indonesia',
+    description: 'Located on the famous Seminyak Beach, this resort is in the heart of a vibrant and bustling area.',
+    price: 1950,
+    originalPrice: 2600,
+    discount: 25,
+    hotel: { name: 'Anantara Seminyak', description: 'Resort in vibrant Seminyak' },
+    imageId: 'indonesia-seminyak'
+  },
+  {
+    id: '30',
+    slug: 'anantara-jaipur-hotel',
+    name: 'Anantara Jaipur Hotel',
+    location: 'Jaipur, India',
+    description: 'Soon to open in India’s Pink City, offering luxury accommodations and grand event spaces.',
+    price: 2200,
+    originalPrice: 3000,
+    discount: 26,
+    hotel: { name: 'Anantara Jaipur', description: 'Upcoming luxury in the Pink City' },
+    imageId: 'india-jaipur'
+  },
+  {
+    id: '31',
+    slug: 'anantara-downtown-dubai-hotel',
+    name: 'Anantara Downtown Dubai Hotel',
+    location: 'Dubai, UAE',
+    description: 'A prime downtown location perfect for both business and leisure travelers in Dubai.',
+    price: 2500,
+    originalPrice: 3300,
+    discount: 24,
+    hotel: { name: 'Anantara Downtown Dubai', description: 'Downtown hub for business/leisure' },
+    imageId: 'uae-downtown-dubai'
+  },
+  {
+    id: '32',
+    slug: 'anantara-mina-ras-al-khaimah-resort',
+    name: 'Anantara Mina Ras Al Khaimah Resort',
+    location: 'Ras Al Khaimah, UAE',
+    description: 'A luxurious island escape offering adventure and relaxation in equal measure.',
+    price: 2300,
+    originalPrice: 3100,
+    discount: 26,
+    hotel: { name: 'Anantara Mina Ras Al Khaimah', description: 'Island escape with adventure' },
+    imageId: 'uae-ras-al-khaimah'
+  },
+  {
+    id: '33',
+    slug: 'anantara-santorini-abu-dhabi-retreat',
+    name: 'Anantara Santorini Abu Dhabi Retreat',
+    location: 'Abu Dhabi, UAE',
+    description: 'A Grecian-inspired retreat with private beaches and serene, whitewashed architecture.',
+    price: 2800,
+    originalPrice: 3700,
+    discount: 24,
+    hotel: { name: 'Anantara Santorini Abu Dhabi', description: 'Grecian-inspired private retreat' },
+    imageId: 'uae-santorini-abudhabi'
+  },
+  {
+    id: '34',
+    slug: 'anantara-sir-bani-yas-al-sahel-resort',
+    name: 'Anantara Sir Bani Yas Island Al Sahel Villa Resort',
+    location: 'Sir Bani Yas Island, UAE',
+    description: 'Safari-style villas located within a stunning wildlife nature reserve.',
+    price: 3200,
+    originalPrice: 4200,
+    discount: 24,
+    hotel: { name: 'Al Sahel Villa Resort', description: 'Safari-style villas in a nature reserve' },
+    imageId: 'uae-al-sahel'
+  },
+  {
+    id: '35',
+    slug: 'anantara-sir-bani-yas-al-yamm-resort',
+    name: 'Anantara Sir Bani Yas Island Al Yamm Villa Resort',
+    location: 'Sir Bani Yas Island, UAE',
+    description: 'Beachfront villas offering views of the mangrove lagoon and opportunities for wildlife viewing.',
+    price: 3100,
+    originalPrice: 4100,
+    discount: 24,
+    hotel: { name: 'Al Yamm Villa Resort', description: 'Beachfront villas near mangroves' },
+    imageId: 'uae-al-yamm'
+  },
+  {
+    id: '36',
+    slug: 'anantara-the-palm-dubai-resort',
+    name: 'Anantara The Palm Dubai Resort',
+    location: 'Dubai, UAE',
+    description: 'Features the only overwater villas in the UAE, with access to both beach and lagoon pools.',
+    price: 3500,
+    originalPrice: 4600,
+    discount: 24,
+    hotel: { name: 'Anantara The Palm Dubai', description: 'UAE\'s only overwater villas' },
+    imageId: 'uae-the-palm'
+  },
+  {
+    id: '37',
+    slug: 'anantara-world-islands-dubai-resort',
+    name: 'Anantara World Islands Dubai Resort',
+    location: 'Dubai, UAE',
+    description: 'An exclusive island getaway within the iconic World Islands archipelago.',
+    price: 4000,
+    originalPrice: 5200,
+    discount: 23,
+    hotel: { name: 'Anantara World Islands', description: 'Exclusive resort in the World Islands' },
+    imageId: 'uae-world-islands'
+  },
+  {
+    id: '38',
+    slug: 'desert-islands-resort-spa-by-anantara',
+    name: 'Desert Islands Resort & Spa by Anantara',
+    location: 'Sir Bani Yas Island, UAE',
+    description: 'A resort rich in wildlife, historical sites, and adventure activities.',
+    price: 2900,
+    originalPrice: 3800,
+    discount: 24,
+    hotel: { name: 'Desert Islands Resort & Spa', description: 'Wildlife and historical adventures' },
+    imageId: 'uae-desert-islands'
+  },
+  {
+    id: '39',
+    slug: 'qasr-al-sarab-desert-resort-by-anantara',
+    name: 'Qasr Al Sarab Desert Resort by Anantara',
+    location: 'Abu Dhabi, UAE',
+    description: 'The quintessential desert luxury experience, with camel riding across majestic dunes.',
+    price: 3300,
+    originalPrice: 4300,
+    discount: 23,
+    hotel: { name: 'Qasr Al Sarab', description: 'Luxury desert dune experience' },
+    imageId: 'uae-qasr-al-sarab'
+  },
+  {
+    id: '40',
+    slug: 'banana-island-resort-doha-by-anantara',
+    name: 'Banana Island Resort Doha by Anantara',
+    location: 'Doha, Qatar',
+    description: 'A private island wellness sanctuary located just off the coast of Doha.',
+    price: 2600,
+    originalPrice: 3400,
+    discount: 23,
+    hotel: { name: 'Banana Island Resort Doha', description: 'Private island wellness sanctuary' },
+    imageId: 'qatar-banana-island'
+  },
+  {
+    id: '41',
+    slug: 'anantara-al-jabal-al-akhdar-resort',
+    name: 'Anantara Al Jabal Al Akhdar Resort',
+    location: 'Jabal Akhdar, Oman',
+    description: 'High-mountain luxury offering dramatic canyon views and a cool, serene climate.',
+    price: 2700,
+    originalPrice: 3500,
+    discount: 23,
+    hotel: { name: 'Anantara Al Jabal Al Akhdar', description: 'Luxury resort with canyon views' },
+    imageId: 'oman-jabal-akhdar'
+  },
+  {
+    id: '42',
+    slug: 'anantara-maia-seychelles-villas',
+    name: 'Anantara Maia Seychelles Villas',
+    location: 'Mahé, Seychelles',
+    description: 'Exquisite private hillside villas on Mahé island, offering unparalleled luxury and seclusion.',
+    price: 5000,
+    originalPrice: 6500,
+    discount: 23,
+    hotel: { name: 'Anantara Maia Seychelles', description: 'Private hillside villas on Mahé' },
+    imageId: 'seychelles-maia'
+  },
+  {
+    id: '43',
+    slug: 'anantara-iko-mauritius-resort-villas',
+    name: 'Anantara Iko Mauritius Resort & Villas',
+    location: 'Le Chaland, Mauritius',
+    description: 'A beachfront resort infused with local culture, featuring a world-class spa.',
+    price: 2400,
+    originalPrice: 3200,
+    discount: 25,
+    hotel: { name: 'Anantara Iko Mauritius', description: 'Beachfront resort with local culture' },
+    imageId: 'mauritius-iko'
+  },
+  {
+    id: '44',
+    slug: 'anantara-bazaruto-island-resort',
+    name: 'Anantara Bazaruto Island Resort',
+    location: 'Bazaruto Archipelago, Mozambique',
+    description: 'A private island resort within a protected marine reserve, offering pristine beaches and luxury villas.',
+    price: 3800,
+    originalPrice: 5000,
+    discount: 24,
+    hotel: { name: 'Anantara Bazaruto Island', description: 'Private island in a marine reserve' },
+    imageId: 'mozambique-bazaruto'
+  },
+  {
+    id: '45',
+    slug: 'anantara-medjumbe-island-resort',
+    name: 'Anantara Medjumbe Island Resort',
+    location: 'Quirimbas Archipelago, Mozambique',
+    description: 'A tiny private island offering the ultimate castaway luxury for an intimate escape.',
+    price: 4500,
+    originalPrice: 5800,
+    discount: 22,
+    hotel: { name: 'Anantara Medjumbe Island', description: 'Tiny private island castaway luxury' },
+    imageId: 'mozambique-medjumbe'
+  },
+  {
+    id: '46',
+    slug: 'the-royal-livingstone-victoria-falls-zambia-hotel-by-anantara',
+    name: 'The Royal Livingstone Victoria Falls Zambia Hotel by Anantara',
+    location: 'Victoria Falls, Zambia',
+    description: 'Colonial-style elegance on the riverfront, just steps from the magnificent Victoria Falls.',
+    price: 2900,
+    originalPrice: 3800,
+    discount: 24,
+    hotel: { name: 'The Royal Livingstone', description: 'Riverfront elegance near Victoria Falls' },
+    imageId: 'zambia-victoria-falls'
   }
 ];
 
-const itineraries = {
+const itineraries: { [key: string]: { day: number; title: string; description: string }[] } = {
   '1': [
+    { day: 1, title: 'Arrival & Riverside Dinner', description: 'Arrive at your urban oasis and enjoy a welcome dinner by the Chao Phraya River.' },
+    { day: 2, title: 'Long-tail Boat Canal Tour', description: 'Explore the historic klongs (canals) of Bangkok in a traditional long-tail boat.' },
+    { day: 3, title: 'Temple Hopping & Street Food', description: 'Visit iconic temples like Wat Arun and Wat Pho, and indulge in a guided street food tour.' },
+    { day: 4, title: 'Spa & Relaxation', description: 'Rejuvenate with a signature spa treatment and relax in the tropical gardens.' },
+    { day: 5, title: 'Departure', description: 'Enjoy a final breakfast overlooking the river before your departure.' }
+  ],
+  '16': [
     { day: 1, title: 'Arrival & Underwater Dinner', description: 'Arrive at your overwater villa and enjoy a spectacular dinner at the underwater restaurant.' },
     { day: 2, title: 'Private Yacht Excursion', description: 'Explore the atoll on a private yacht, with opportunities for snorkeling and dolphin watching.' },
     { day: 3, title: 'Observatory & Spa', description: 'Spend the day relaxing at the spa, followed by an evening of stargazing at the overwater observatory.' },
     { day: 4, title: 'Cooking Class & Leisure', description: 'Learn the secrets of Maldivian cuisine with a private cooking class and enjoy the afternoon at your leisure.' },
     { day: 5, title: 'Departure', description: 'Enjoy a final breakfast before your departure.' }
   ],
-  '2': [
+  '6': [
     { day: 1, title: 'Arrival & Jungle Welcome', description: 'Settle into your luxurious room and enjoy the stunning views of three countries.' },
     { day: 2, title: 'Walking with Giants', description: 'Join the elephants and their mahouts for a walk through the jungle, learning about their lives.' },
     { day: 3, title: 'Golden Triangle Discovery', description: 'Take a longtail boat trip along the Mekong River to where Thailand, Myanmar, and Laos meet.' },
     { day: 4, title: 'Spa & Relaxation', description: 'Indulge in a traditional Thai spa treatment and relax by the infinity pool.' },
     { day: 5, title: 'Departure', description: 'Enjoy a final breakfast before your journey onwards.' }
   ],
-  '3': [
-      { day: 1, title: 'Arrival in Salalah', description: 'Arrive at Al Baleed Resort and settle into your luxurious villa.' },
-      { day: 2, title: 'Wadi Darbat & Mountains', description: 'Explore the stunning natural beauty of Wadi Darbat and the surrounding mountains.' },
-      { day: 3, title: 'Ancient City of Sumhuram', description: 'Visit the UNESCO World Heritage site of the ancient city of Sumhuram.' },
-      { day: 4, title: 'Relax and Rejuvenate', description: 'Enjoy a relaxing day at the beach or indulge in a spa treatment.' },
-      { day: 5, title: 'Departure', description: 'Depart from Salalah with unforgettable memories.' }
+  '41': [
+      { day: 1, title: 'Arrival at the Green Mountain', description: 'Check into your cliffside room and marvel at the breathtaking canyon views.' },
+      { day: 2, title: 'Canyon Exploration', description: 'Hike through ancient villages and terraced farms with a local guide.' },
+      { day: 3, title: 'Stargazing & Culture', description: 'Experience the clear night sky with a professional stargazing session.' },
+      { day: 4, title: 'Relax and Rejuvenate', description: 'Enjoy the resort\'s infinity pool and indulge in a signature spa treatment.' },
+      { day: 5, title: 'Departure', description: 'Depart from the mountains with unforgettable memories.' }
   ],
-  '4': [
-      { day: 1, title: 'Arrival in Rome', description: 'Arrive at the historic Anantara Palazzo Naiadi and take a stroll around the Piazza della Repubblica.' },
-      { day: 2, title: 'Ancient Rome Exploration', description: 'Discover the Colosseum, Roman Forum, and Palatine Hill with a private guide.' },
-      { day: 3, title: 'Vatican City Visit', description: 'Explore St. Peter\'s Basilica, the Vatican Museums, and the Sistine Chapel.' },
-      { day: 4, title: 'Art and Cuisine', description: 'Visit the Borghese Gallery and enjoy an authentic Roman cooking class.' },
-      { day: 5, title: 'Departure', description: 'Enjoy a final Italian coffee before departing from Rome.' }
+  '46': [
+      { day: 1, title: 'Arrival at Victoria Falls', description: 'Arrive at The Royal Livingstone and enjoy a cocktail with views of the Zambezi River.' },
+      { day: 2, title: 'Tour of the Falls', description: 'Take a guided walking tour of the awe-inspiring Victoria Falls.' },
+      { day: 3, title: 'Sunset River Cruise', description: 'Experience a magical sunset cruise on the Zambezi, spotting wildlife along the banks.' },
+      { day: 4, title: 'Livingstone Island', description: 'Visit Livingstone Island and swim in Devil\'s Pool on the edge of the falls (seasonal).' },
+      { day: 5, title: 'Departure', description: 'Enjoy a final view of the "Smoke that Thunders" before you depart.' }
   ],
-  '5': [
-      { day: 1, title: 'Arrival in the Algarve', description: 'Check into the Anantara Vilamoura and enjoy the views of the golf course.' },
-      { day: 2, title: 'Golf and Spa', description: 'Play a round of golf on the championship course, followed by a relaxing spa treatment.' },
-      { day: 3, title: 'Coastal Exploration', description: 'Discover the stunning cliffs and beaches of the Algarve coast.' },
-      { day: 4, title: 'Loulé Market Visit', description: 'Explore the vibrant Loulé Market and discover local crafts and produce.' },
-      { day: 5, title: 'Departure', description: 'Depart from the Algarve with lasting memories.' }
+  '39': [
+      { day: 1, title: 'Arrival in the Empty Quarter', description: 'Arrive at your fortress-like resort amidst the world\'s largest sand desert.' },
+      { day: 2, title: 'Dune Bashing & Camel Trek', description: 'Experience the thrill of dune bashing in a 4x4 followed by a serene sunset camel trek.' },
+      { day: 3, title: 'Desert Archery & Falconry', description: 'Try your hand at ancient desert sports like archery and witness a majestic falconry show.' },
+      { day: 4, 'title': 'Pool & Spa Relaxation', description: 'Relax by the oasis-like pool and indulge in a desert-inspired spa treatment.' },
+      { day: 5, title: 'Departure', description: 'Depart from the magical desert landscape.' }
   ],
-  '6': [
-      { day: 1, title: 'Arrival in the Serengeti', description: 'Fly into the heart of the Serengeti and transfer to your luxury tented camp.' },
-      { day: 2, title: 'The Great Migration', description: 'Witness the incredible spectacle of the Great Migration with a full-day game drive.' },
-      { day: 3, title: 'Hot Air Balloon Safari', description: 'Experience the Serengeti from above with a sunrise hot air balloon safari.' },
-      { day: 4, title: 'Maasai Village Visit', description: 'Visit a local Maasai village and learn about their culture and traditions.' },
-      { day: 5, title: 'Departure', description: 'Enjoy a final game drive before your flight out of the Serengeti.' }
-  ],
-  '7': [
-      { day: 1, title: 'Arrival in Koh Phangan', description: 'Arrive at Anantara Rasananda and relax on the pristine beachfront.' },
-      { day: 2, title: 'Island Wellness Retreat', description: 'Indulge in a day of wellness with yoga, meditation, and spa treatments.' },
-      { day: 3, title: 'Ang Thong Marine Park', description: 'Explore the stunning Ang Thong Marine Park by speedboat, with snorkeling and kayaking.' },
-      { day: 4, title: 'Sunset and Dining', description: 'Enjoy a private sunset cruise followed by a romantic dinner on the beach.' },
-      { day: 5, title: 'Departure', description: 'Depart from Koh Phangan feeling refreshed and rejuvenated.' }
-  ],
-  '8': [
-      { day: 1, title: 'Arrival in Hua Hin', description: 'Check into the royal-inspired Anantara Hua Hin and enjoy the beachfront setting.' },
-      { day: 2, title: 'Muay Thai & Spa', description: 'Learn the art of Muay Thai with a private lesson, followed by a relaxing spa treatment.' },
-      { day: 3, title: 'Hua Hin Night Market', description: 'Explore the vibrant Hua Hin Night Market and sample local street food.' },
-      { day: 4, title: 'Vineyard Visit', description: 'Visit a local vineyard for a wine tasting and tour of the estate.' },
-      { day: 5, title: 'Departure', description: 'Enjoy a final breakfast before departing from Hua Hin.' }
-  ],
-  '9': [
-      { day: 1, title: 'Arrival in Bangkok', description: 'Arrive at the Anantara Riverside and enjoy stunning views of the Chao Phraya River.' },
-      { day: 2, title: 'Grand Palace & Temples', description: 'Explore the magnificent Grand Palace and the city\'s most important temples.' },
-      { day: 3, title: 'Chao Phraya River Cruise', description: 'Take a dinner cruise along the Chao Phraya River and see the city by night.' },
-      { day: 4, title: 'Thai Cooking Class', description: 'Learn the secrets of Thai cuisine with a hands-on cooking class.' },
-      { day: 5, title: 'Departure', description: 'Depart from Bangkok with wonderful memories.' }
-  ],
-  '10': [
-      { day: 1, title: 'Arrival in Koh Samui', description: 'Settle into your boutique villa at Anantara Bophut.' },
-      { day: 2, title: 'Fisherman\'s Village', description: 'Explore the charming Fisherman\'s Village with its shops and restaurants.' },
-      { day: 3, title: 'Island Hopping Adventure', description: 'Take a boat trip to explore the nearby islands of Koh Tao and Koh Nang Yuan.' },
-      { day: 4, title: 'Sunset Cruise', description: 'Enjoy a romantic sunset cruise with cocktails and canapés.' },
-      { day: 5, title: 'Departure', description: 'Depart from Koh Samui.' }
-  ],
-  '11': [
-      { day: 1, title: 'Arrival in Phuket', description: 'Arrive at Anantara Mai Khao and relax in your private pool villa.' },
-      { day: 2, title: 'Phang Nga Bay', description: 'Explore the iconic limestone karsts of Phang Nga Bay, including James Bond Island.' },
-      { day: 3, title: 'Old Phuket Town', description: 'Discover the Sino-Portuguese architecture and vibrant street art of Old Phuket Town.' },
-      { day: 4, title: 'Beach and Water Sports', description: 'Enjoy a day of relaxation on Mai Khao beach or try some water sports.' },
-      { day: 5, title: 'Departure', description: 'Depart from Phuket.' }
-  ],
-  '12': [
-      { day: 1, title: 'Arrival in Bangkok', description: 'Check into the luxurious Anantara Siam Bangkok in the heart of the city.' },
-      { day: 2, title: 'Shopping and Culture', description: 'Explore the luxury malls of Siam and the nearby cultural attractions.' },
-      { day: 3, title: 'Jim Thompson House', description: 'Visit the historic Jim Thompson House and learn about Thai silk.' },
-      { day: 4, title: 'World-Class Spa', description: 'Indulge in a treatment at the hotel\'s award-winning spa.' },
-      { day: 5, title: 'Departure', description: 'Depart from Bangkok.' }
-  ]
 };
 
-const destinations: Destination[] = destinationsData.map(d => ({
+const allDestinations: Destination[] = destinationsData.map(d => ({
   ...d,
-  itinerary: itineraries[d.id as keyof typeof itineraries]
+  itinerary: itineraries[d.id as keyof typeof itineraries] || [
+    { day: 1, title: 'Arrival & Welcome', description: 'Arrive at your destination, check into your luxurious accommodation, and enjoy a welcome dinner.' },
+    { day: 2, title: 'Local Exploration', description: 'Discover the local culture, landmarks, and hidden gems with a guided tour.' },
+    { day: 3, title: 'Relax & Unwind', description: 'Enjoy a day of leisure at the resort, whether by the pool, on the beach, or at the spa.' },
+    { day: 4, title: 'Adventure & Activities', description: 'Engage in exciting activities offered by the resort, from water sports to cultural workshops.' },
+    { day: 5, title: 'Farewell Breakfast', description: 'Enjoy a final delicious breakfast before your departure.' }
+  ]
 }));
 
 export function getDestinations(): Destination[] {
-  return destinations.map((d) => ({
+  return allDestinations.map((d) => ({
     ...d,
     image: placeholderData.placeholderImages.find(p => p.id === d.imageId)
   }));
 }
 
 export function getDestinationBySlug(slug: string): Destination | undefined {
-  const destination = destinations.find((d) => d.slug === slug);
+  const destination = allDestinations.find((d) => d.slug === slug);
   if (!destination) {
     return undefined;
   }
