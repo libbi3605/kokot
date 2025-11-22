@@ -116,3 +116,4 @@ export default function DestinationPage({ params }: DestinationPageProps) {
       </div>
     </div>
   );
+}
