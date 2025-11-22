@@ -60,22 +60,22 @@ function BookingPageSkeleton() {
 }
 
 
-export default function BookingPage({ params }: BookingPageProps) {
+export default function BookingPage({ params: { slug } }: BookingPageProps) {
   const router = useRouter();
   const [destination, setDestination] = useState<Destination | undefined>(undefined);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    const dest = getDestinationBySlug(params.slug);
+    const dest = getDestinationBySlug(slug);
     setDestination(dest);
     setLoading(false);
-  }, [params.slug]);
+  }, [slug]);
 
   const handleBookingSubmit = () => {
     // This is a client-side function for demonstration.
     // In a real app, you would handle form data and API calls here.
     console.log('Booking submitted for:', destination?.name);
-    router.push(`/destinations/${params.slug}/book/confirmation`);
+    router.push(`/destinations/${slug}/book/confirmation`);
   };
   
   if (loading) {
