@@ -45,7 +45,7 @@ export function DestinationCard({ destination }: DestinationCardProps) {
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             />
           )}
-           <Badge variant="destructive" className="absolute top-4 right-4 text-sm">
+           <Badge variant="destructive" className="absolute top-4 right-4 text-base font-bold py-1 px-3">
             SAVE {destination.discount}%
           </Badge>
         </div>
@@ -64,7 +64,7 @@ export function DestinationCard({ destination }: DestinationCardProps) {
             <p className="font-bold text-2xl text-primary">{formattedPrice}</p>
             <p className="text-sm text-muted-foreground line-through">{formattedOriginalPrice}</p>
           </div>
-          <p className="text-xs text-destructive font-semibold">You save {formattedSavings}!</p>
+          <p className="text-sm text-destructive font-bold animate-pulse">You save {formattedSavings}!</p>
         </div>
         <Button asChild>
           <Link href={`/destinations/${destination.slug}`}>View Package</Link>

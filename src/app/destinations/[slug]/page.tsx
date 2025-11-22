@@ -4,8 +4,9 @@ import { getDestinationBySlug } from '@/lib/destinations';
 import { buttonVariants } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
-import { MapPin, Hotel, CalendarDays, DollarSign } from 'lucide-react';
+import { MapPin, Hotel, CalendarDays, DollarSign, BadgePercent } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { Badge } from '@/components/ui/badge';
 
 interface DestinationPageProps {
   params: {
@@ -25,6 +26,19 @@ export default function DestinationPage({ params }: DestinationPageProps) {
     currency: 'USD',
     minimumFractionDigits: 0,
   }).format(destination.price);
+  
+  const formattedOriginalPrice = new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: 'USD',
+    minimumFractionDigits: 0,
+  }).format(destination.originalPrice);
+
+  const savings = destination.originalPrice - destination.price;
+  const formattedSavings = new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: 'USD',
+    minimumFractionDigits: 0,
+  }).format(savings);
 
   return (
     <div>
@@ -96,18 +110,27 @@ export default function DestinationPage({ params }: DestinationPageProps) {
                   <p className="font-semibold">{destination.itinerary.length} Days / {destination.itinerary.length - 1} Nights</p>
                 </div>
                 <Separator />
-                <div className="flex items-center">
-                   <DollarSign className="w-5 h-5 mr-3 text-primary" />
-                   <div>
-                      <p className="text-sm text-muted-foreground">From</p>
-                      <p className="font-bold text-2xl">{formattedPrice}</p>
-                   </div>
+                <div className="space-y-2">
+                    <div className="flex items-center justify-between">
+                        <div>
+                            <p className="text-sm text-muted-foreground">Original Price</p>
+                            <p className="font-semibold text-lg line-through">{formattedOriginalPrice}</p>
+                        </div>
+                         <Badge variant="destructive" className="text-lg font-bold py-1 px-3">
+                            {destination.discount}% OFF
+                        </Badge>
+                    </div>
+                     <div className="border-t pt-2">
+                        <p className="text-sm text-muted-foreground">Your Special Price</p>
+                        <p className="font-bold text-3xl text-primary">{formattedPrice}</p>
+                        <p className="text-sm text-destructive font-bold animate-pulse">You save {formattedSavings} on this deal!</p>
+                     </div>
                 </div>
                 <a 
                   href={`/destinations/${destination.slug}/book`} 
-                  className={cn(buttonVariants({ size: 'lg' }), "w-full mt-4")}
+                  className={cn(buttonVariants({ size: 'lg' }), "w-full mt-4 text-lg")}
                 >
-                  Book Now
+                  Book Now & Lock In Price
                 </a>
               </CardContent>
             </Card>
