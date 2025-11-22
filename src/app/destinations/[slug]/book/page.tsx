@@ -96,7 +96,7 @@ export default function BookingPage({ params }: BookingPageProps) {
     <div className="container mx-auto px-4 py-12">
       <div className="max-w-4xl mx-auto">
         <h1 className="font-headline text-4xl md:text-5xl font-bold text-center mb-8">
-          Reserve Your Escape
+          Secure Your All-Inclusive German Escape
         </h1>
         <div className="grid md:grid-cols-2 gap-8">
           <div>
@@ -130,7 +130,7 @@ export default function BookingPage({ params }: BookingPageProps) {
               <CardHeader>
                 <CardTitle>Your Information</CardTitle>
                 <CardDescription>
-                  Complete the form below to finalize your booking. No payment is required at this time.
+                  Your all-inclusive package includes round-trip airfare from Germany. Complete your details below to finalize your booking.
                 </CardDescription>
               </CardHeader>
               <CardContent>

@@ -3,7 +3,7 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useForm } from 'react-hook-form';
 import { z } from 'zod';
-import { CalendarIcon, Users, CreditCard } from 'lucide-react';
+import { CalendarIcon, Users, CreditCard, Sparkles } from 'lucide-react';
 import { format } from 'date-fns';
 
 import { Button } from '@/components/ui/button';
@@ -139,9 +139,13 @@ export function BookingForm({ onFormSubmit }: BookingFormProps) {
         <Separator />
         
         <div className="space-y-4">
+            <div className="rounded-md border border-primary/50 bg-primary/10 p-4 text-center">
+                <h3 className="font-bold text-primary flex items-center justify-center gap-2"><Sparkles className='h-4 w-4'/> Special Offer!</h3>
+                <p className="text-sm text-primary/90 mt-1">Pay a secure deposit now and get an **additional 5% discount** on your booking!</p>
+            </div>
             <div>
                 <h3 className="text-lg font-medium">Payment Information</h3>
-                <p className="text-sm text-muted-foreground">Enter your payment details to complete the booking.</p>
+                <p className="text-sm text-muted-foreground">Pay a deposit today to lock in your price and receive an extra discount.</p>
             </div>
             <FormField
               control={form.control}
@@ -190,7 +194,7 @@ export function BookingForm({ onFormSubmit }: BookingFormProps) {
         </div>
 
         <Button type="submit" className="w-full" disabled={isSubmitting}>
-          {isSubmitting ? 'Reserving...' : 'Confirm & Pay'}
+          {isSubmitting ? 'Reserving...' : 'Confirm & Pay Deposit'}
         </Button>
       </form>
     </Form>
