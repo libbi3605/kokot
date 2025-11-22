@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "maldives-resort",
+      "description": "An overwater villa in the Maldives with crystal clear turquoise water.",
+      "imageUrl": "https://images.unsplash.com/photo-1512100254544-47340ba56b5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFsZGl2ZXMlMjByZXNvcnR8ZW58MHx8fHwxNzYzNzEzNTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "maldives resort"
+    },
+    {
+      "id": "thailand-temple",
+      "description": "An ancient, ornate temple surrounded by lush Thai jungle.",
+      "imageUrl": "https://images.unsplash.com/photo-1687269748746-18d90d765078?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGhhaWxhbmQlMjB0ZW1wbGV8ZW58MHx8fHwxNzYzNzg5NjY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thailand temple"
+    },
+    {
+      "id": "oman-desert",
+      "description": "Vast, rolling sand dunes in the Omani desert at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1733664695867-12a896293618?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxvbWFuJTIwZGVzZXJ0fGVufDB8fHx8MTc2Mzc4OTY2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "oman desert"
+    },
+    {
+      "id": "venice-canal",
+      "description": "A classic gondola on a canal in Venice, Italy.",
+      "imageUrl": "https://images.unsplash.com/photo-1498307833015-e7b400441eb8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2ZW5pY2UlMjBpdGFseXxlbnwwfHx8fDE3NjM3ODk2NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "venice italy"
+    },
+    {
+      "id": "lisbon-street",
+      "description": "A charming, classic yellow tram on a street in Lisbon, Portugal.",
+      "imageUrl": "https://images.unsplash.com/photo-1743866052198-cf89ac893d22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsaXNib24lMjB0cmFtfGVufDB8fHx8MTc2Mzc4OTY2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lisbon tram"
+    },
+    {
+      "id": "serengeti-safari",
+      "description": "A giraffe standing on the savanna of the Serengeti at sunrise.",
+      "imageUrl": "https://images.unsplash.com/photo-1723474029232-c1d4df45e954?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzZXJlbmdldGklMjBzYWZhcml8ZW58MHx8fHwxNzYzNzg5NjY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serengeti safari"
+    },
+    {
+      "id": "hero-background",
+      "description": "A beautiful infinity pool overlooking a tropical ocean sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1528154291023-a6525fabe5b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsdXh1cnklMjB0cmF2ZWx8ZW58MHx8fHwxNzYzNzg5NjY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury travel"
+    }
+  ]
 }
