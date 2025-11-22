@@ -10,7 +10,7 @@
 
 import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
-import { getDestinations, Destination } from '@/lib/destinations';
+import { getDestinations } from '@/lib/destinations';
 
 const PersonalizedRecommendationsInputSchema = z.object({
   userPreferences: z
@@ -43,19 +43,16 @@ export async function getPersonalizedRecommendations(
 
 function getDestinationContext() {
     const destinations = getDestinations();
-    return destinations.map(d => ({
-        id: d.id,
-        name: d.name,
-        location: d.location,
-        description: d.description,
-        tags: [d.hotel.description, d.location.split(',')[0]] // e.g., 'beachfront', 'maldives'
-    }));
+    // Simplify the context to be a string for the prompt
+    return destinations.map(d => 
+      `ID: ${d.id}, Name: ${d.name}, Location: ${d.location}, Description: ${d.description}, Tags: ${[d.hotel.description, d.location.split(',')[0]].join(', ')}`
+    ).join('\n');
 }
 
 
 const prompt = ai.definePrompt({
   name: 'personalizedRecommendationsPrompt',
-  input: {schema: PersonalizedRecommendationsInputSchema},
+  input: {schema: PersonalizedRecommendationsInputSchema.extend({ availableDestinations: z.string() })},
   output: {schema: PersonalizedRecommendationsOutputSchema},
   prompt: `You are an expert travel consultant for "Exotic Escapes," a luxury travel agency specializing in all-inclusive packages from Europe.
 Your goal is to recommend EXACTLY THREE ideal travel packages from the provided list based on a user's quiz answers.
@@ -68,7 +65,7 @@ User Preferences from Quiz:
 {{{userPreferences}}}
 
 Available Destinations (ID, Name, Description, Tags):
-{{{json a=availableDestinations}}}
+{{{availableDestinations}}}
 
 Generate your response in the specified JSON format, containing only the destinationId and the personalized reason.
   `,
@@ -82,7 +79,7 @@ const personalizedRecommendationsFlow = ai.defineFlow(
   },
   async input => {
     const availableDestinations = getDestinationContext();
-    const {output} = await prompt({...input, a: { availableDestinations }});
+    const {output} = await prompt({...input, availableDestinations });
     return output!;
   }
 );
