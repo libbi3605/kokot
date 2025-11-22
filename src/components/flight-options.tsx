@@ -54,7 +54,7 @@ export function FlightOptions({ options, selected, onSelect }: FlightOptionsProp
                 <span className="text-muted-foreground line-through">{formatPrice(option.originalPrice)}</span>
               </div>
               
-              <Badge variant="destructive" className="mb-4">Save {formatPrice(savings)}</p>
+              <Badge variant="destructive" className="mb-4">Save {formatPrice(savings)}</Badge>
               
               <ul className="space-y-2 text-sm text-muted-foreground list-disc list-inside">
                 {option.features.map((feature) => (
