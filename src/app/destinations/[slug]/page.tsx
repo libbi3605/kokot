@@ -103,9 +103,9 @@ export default function DestinationPage({ params }: DestinationPageProps) {
                       <p className="font-bold text-2xl">{formattedPrice}</p>
                    </div>
                 </div>
-                <Button size="lg" className="w-full mt-4" asChild>
-                  <Link href={`/destinations/${destination.slug}/book`}>Book Now</Link>
-                </Button>
+                <Link href={`/destinations/${destination.slug}/book`} className="block w-full mt-4">
+                  <Button size="lg" className="w-full">Book Now</Button>
+                </Link>
               </CardContent>
             </Card>
           </div>
