@@ -42,11 +42,11 @@ export default function DestinationsPage() {
       <div className="space-y-24">
         {sortedCountries.map(country => {
           const countryDests = destinationsByCountry[country];
-          const isExpanded = expandedCountries[country];
+          const isExpanded = expandedCountries[country] ?? true; // Default to expanded
           const visibleDests = isExpanded ? countryDests : countryDests.slice(0, 3);
 
           return (
-            <div key={country}>
+            <div key={country} id={country.toLowerCase().replace(/\s+/g, '-')}>
               <h2 className="font-headline text-4xl font-bold mb-8 border-b-2 border-primary/20 pb-4 text-primary/90">{country}</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {visibleDests.map((destination) => (
@@ -56,7 +56,7 @@ export default function DestinationsPage() {
               {countryDests.length > 3 && (
                 <div className="text-center mt-12">
                   <Button variant="outline" onClick={() => toggleCountry(country)} className="border-primary/50 text-primary hover:bg-primary hover:text-primary-foreground">
-                    {isExpanded ? 'See Less' : `See All ${countryDests.length} Packages`}
+                    {isExpanded ? 'See Less Packages' : `See All ${countryDests.length} Packages in ${country}`}
                   </Button>
                 </div>
               )}

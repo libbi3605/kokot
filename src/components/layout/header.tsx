@@ -1,17 +1,22 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { MountainSnow, Menu, X } from 'lucide-react';
+import { MountainSnow, Menu, ChevronDown } from 'lucide-react';
 import {
   Sheet,
   SheetContent,
   SheetTrigger,
   SheetClose,
 } from "@/components/ui/sheet"
-import { cn } from '@/lib/utils';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu"
 
 export function AppHeader() {
   return (
-    <header className="bg-background/80 backdrop-blur-sm sticky top-0 z-40 border-b border-primary/20">
+    <header className="bg-background/30 backdrop-blur-lg fixed top-0 left-0 right-0 z-40 border-b border-primary/10">
       <div className="container mx-auto px-4 flex items-center justify-between h-20">
         <Link href="/" className="flex items-center gap-2 group">
           <MountainSnow className="text-primary group-hover:animate-pulse" />
@@ -19,11 +24,23 @@ export function AppHeader() {
         </Link>
         
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8 text-sm font-medium">
-          <Link href="/" className="text-foreground/80 hover:text-primary transition-colors duration-300">Home</Link>
-          <Link href="/destinations" className="text-foreground/80 hover:text-primary transition-colors duration-300">All Packages</Link>
-          <Link href="/travel-style-quiz" className="text-foreground/80 hover:text-primary transition-colors duration-300">AI Travel Quiz</Link>
-          <Link href="/why-choose-us" className="text-foreground/80 hover:text-primary transition-colors duration-300">Why Choose Us</Link>
+        <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
+          <DropdownMenu>
+            <DropdownMenuTrigger className="flex items-center gap-1 text-foreground/80 hover:text-primary transition-colors duration-300 outline-none">
+              Destinations <ChevronDown className="w-4 h-4" />
+            </DropdownMenuTrigger>
+            <DropdownMenuContent>
+              <DropdownMenuItem asChild><Link href="/destinations#thailand">Thailand</Link></DropdownMenuItem>
+              <DropdownMenuItem asChild><Link href="/destinations#maldives">Maldives</Link></DropdownMenuItem>
+              <DropdownMenuItem asChild><Link href="/destinations#uae">UAE</Link></DropdownMenuItem>
+              <DropdownMenuItem asChild><Link href="/destinations">All Destinations</Link></DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
+
+          <Link href="/#experiences" className="text-foreground/80 hover:text-primary transition-colors duration-300">Experiences</Link>
+          <Link href="/#loyalty" className="text-foreground/80 hover:text-primary transition-colors duration-300">Loyalty</Link>
+          <Link href="/#private-jet" className="text-foreground/80 hover:text-primary transition-colors duration-300">Private Jet</Link>
+          <Link href="/#contact" className="text-foreground/80 hover:text-primary transition-colors duration-300">Contact Us</Link>
         </nav>
 
         {/* Desktop Auth Buttons */}
@@ -49,16 +66,13 @@ export function AppHeader() {
               <div className="p-4">
                 <nav className="flex flex-col gap-4 text-lg font-medium mt-8">
                     <SheetClose asChild>
-                        <Link href="/" className="hover:text-primary transition-colors">Home</Link>
-                    </SheetClose>
-                    <SheetClose asChild>
-                        <Link href="/destinations" className="hover:text-primary transition-colors">All Packages</Link>
+                        <Link href="/destinations" className="hover:text-primary transition-colors">Destinations</Link>
                     </SheetClose>
                      <SheetClose asChild>
-                        <Link href="/travel-style-quiz" className="hover:text-primary transition-colors">AI Travel Quiz</Link>
+                        <Link href="/#experiences" className="hover:text-primary transition-colors">Experiences</Link>
                     </SheetClose>
                     <SheetClose asChild>
-                         <Link href="/why-choose-us" className="hover:text-primary transition-colors">Why Choose Us</Link>
+                         <Link href="/#loyalty" className="hover:text-primary transition-colors">Loyalty</Link>
                     </SheetClose>
                 </nav>
                 <div className="flex flex-col gap-2 mt-8">

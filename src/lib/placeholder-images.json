@@ -201,13 +201,13 @@
     {
       "id": "uae-al-sahel",
       "description": "A herd of gazelles in the savannah of the wildlife reserve on Sir Bani Yas Island.",
-      "imageUrl": "https://images.unsplash.com/photo-1731355776006-9567df865d94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzYWZhcmklMjB3aWxkbGlmZXxlbnwwfHx8fDE3NjM3OTQyOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1731355776006-9567df865d94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzYWZhcmklMjB3aWxkbGlmZXxlbnwwfHx8fDE3NjM3OTQyOTh8MA&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "safari wildlife"
     },
     {
       "id": "uae-al-yamm",
       "description": "A beachfront villa overlooking a serene mangrove lagoon on Sir Bani Yas Island.",
-      "imageUrl": "https://images.unsplash.com/photo-1745873321269-0745b39e122c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiZWFjaGZyb250JTIwbWFuZ3JvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1745873321269-0745b39e122c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiZWFjaGZyb250JTIwbWFuZ3JvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "beachfront mangrove"
     },
     {
@@ -225,7 +225,7 @@
     {
       "id": "uae-desert-islands",
       "description": "An Arabian Oryx in the desert landscape of Sir Bani Yas Island.",
-      "imageUrl": "https://images.unsplash.com/photo-1546236634-dd9378379a39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZXNlcnQlMjB3aWxkbGlmZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1546236634-dd9378379a39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZXNlcnQlMjB3aWxkbGlmZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "desert wildlife"
     },
     {
@@ -255,31 +255,31 @@
     {
       "id": "mauritius-iko",
       "description": "A pristine white sand beach with turquoise water in Le Chaland, Mauritius.",
-      "imageUrl": "https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYXVyaXRpdXMlMjBiZWFjaHxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYXVyaXRpdXMlMjBiZWFjaHxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "mauritius beach"
     },
     {
       "id": "mozambique-bazaruto",
       "description": "A traditional dhow boat sailing on the clear turquoise waters of the Bazaruto Archipelago.",
-      "imageUrl": "https://images.unsplash.com/photo-1694124087978-de0233d0ead7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3phbWJpcXVlJTIwYm9hdHxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1694124087978-de0233d0ead7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3phbWJpcXVlJTIwYm9hdHxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "mozambique boat"
     },
     {
       "id": "mozambique-medjumbe",
       "description": "An aerial view of the tiny, remote Medjumbe Island with its white sand and surrounding coral reef.",
-      "imageUrl": "https://images.unsplash.com/photo-1605537964076-3cb0ea2ff329?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcml2YXRlJTIwaXNsYW5kfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605537964076-3cb0ea2ff329?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcml2YXRlJTIwaXNsYW5kfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "private island"
     },
     {
       "id": "zambia-victoria-falls",
       "description": "The immense and powerful Victoria Falls on the Zambezi River, seen from the Zambian side.",
-      "imageUrl": "https://images.unsplash.com/photo-1696652697930-6c9b0a91174c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2aWN0b3JpYSUyMGZhbGxzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1696652697930-6c9b0a91174c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2aWN0b3JpYSUyMGZhbGxzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "victoria falls"
     },
     {
       "id": "hero-background",
       "description": "A beautiful infinity pool overlooking a tropical ocean sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1498503403619-e39e4ff390fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsdXh1cnklMjB0cmF2ZWx8ZW58MHx8fHwxNzYzNzg5NjY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1542372147-975344855598?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjB0cmF2ZWx8ZW58MHx8fHwxNzYzOTk3NTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "luxury travel"
     },
     {
@@ -287,6 +287,30 @@
       "description": "A stylish collage of travel images including a map, passport, and exotic locations.",
       "imageUrl": "https://images.unsplash.com/photo-1737251008549-326023f7aa3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBjb2xsYWdlfGVufDB8fHx8MTc2Mzc5NDczN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "travel collage"
+    },
+    {
+      "id": "maldives-dolphins",
+      "description": "Dolphins jumping out of the water next to a sailboat at sunset in the Maldives.",
+      "imageUrl": "https://images.unsplash.com/photo-1616883296837-339239845a71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWxkaXZlcyUyMGRvbHBoaW58ZW58MHx8fHwxNzYzOTk4MDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "maldives dolphins"
+    },
+    {
+      "id": "thailand-bubble-dome",
+      "description": "A transparent bubble dome hotel room in the middle of a lush jungle in Thailand, with elephants visible outside.",
+      "imageUrl": "https://images.unsplash.com/photo-1644055100232-5a3e1c667086?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxqdW5nbGUlMjBidWJibGUlMjBob3RlbHxlbnwwfHx8fDE3NjM5OTgwMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jungle bubble"
+    },
+    {
+      "id": "uae-desert-dining",
+      "description": "An elegant dining table set up in the middle of the Abu Dhabi desert at night, lit by lanterns.",
+      "imageUrl": "https://images.unsplash.com/photo-1678909819079-a773e352b662?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkZXNlcnQlMjBkaW5pbmd8ZW58MHx8fHwxNzYzOTk4MDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert dining"
+    },
+    {
+      "id": "zambia-train",
+      "description": "A vintage steam train crossing a bridge over a river in Zambia at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1707106029107-1601050a490f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx2aW50YWdlJTIwc3RlYW0lMjB0cmFpbnxlbnwwfHx8fDE3NjM5OTgwMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage train"
     }
   ]
 }
