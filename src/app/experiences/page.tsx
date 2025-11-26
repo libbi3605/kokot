@@ -46,7 +46,7 @@ export default function ExperiencesPage() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {experiences.map((experience) => (
-                <Card key={experience.id} className="flex flex-col">
+                <Card key={experience.id} className="flex flex-col transition-all duration-300 hover:scale-105 hover:bg-card/90 hover:shadow-primary/20 cursor-pointer">
                   <CardHeader>
                     <CardTitle className="font-headline text-2xl text-primary">{experience.title}</CardTitle>
                   </CardHeader>
