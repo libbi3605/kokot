@@ -4,24 +4,24 @@
 
 @layer base {
   :root {
-    --background: 233 30% 9%; /* Deep Navy/Charcoal */
+    --background: 228 12% 9%; /* Deep Navy/Charcoal */
     --foreground: 210 40% 98%;
-    --card: 233 30% 12%; /* Slightly lighter navy for cards */
+    --card: 228 12% 12%; /* Slightly lighter navy for cards */
     --card-foreground: 210 40% 98%;
-    --popover: 233 30% 9%;
+    --popover: 228 12% 9%;
     --popover-foreground: 210 40% 98%;
     --primary: 45 74% 52%; /* Gold */
-    --primary-foreground: 233 30% 9%; /* Dark text for gold buttons */
-    --secondary: 158 50% 20%; /* Deep Teal */
+    --primary-foreground: 228 12% 9%; /* Dark text for gold buttons */
+    --secondary: 165 48% 21%; /* Deep Teal */
     --secondary-foreground: 45 74% 52%;
-    --muted: 233 30% 15%;
+    --muted: 228 12% 15%;
     --muted-foreground: 240 3.8% 46.1%;
-    --accent: 158 50% 30%; /* Lighter Teal for accents */
+    --accent: 165 48% 31%; /* Lighter Teal for accents */
     --accent-foreground: 210 40% 98%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 45 74% 52%; /* Gold borders */
-    --input: 233 30% 15%;
+    --border: 45 74% 32%; /* Gold borders */
+    --input: 228 12% 15%;
     --ring: 45 74% 62%;
     --radius: 0.5rem;
     --chart-1: 12 76% 61%;
@@ -29,55 +29,55 @@
     --chart-3: 197 37% 24%;
     --chart-4: 43 74% 66%;
     --chart-5: 27 87% 67%;
-    --sidebar-background: 233 30% 9%;
+    --sidebar-background: 228 12% 9%;
     --sidebar-foreground: 210 40% 98%;
     --sidebar-primary: 45 74% 52%;
-    --sidebar-primary-foreground: 233 30% 9%;
-    --sidebar-accent: 233 30% 15%;
+    --sidebar-primary-foreground: 228 12% 9%;
+    --sidebar-accent: 228 12% 15%;
     --sidebar-accent-foreground: 210 40% 98%;
-    --sidebar-border: 233 30% 15%;
+    --sidebar-border: 228 12% 15%;
     --sidebar-ring: 45 74% 62%;
   }
 
   .dark {
-    --background: 233 30% 9%;
+    --background: 228 12% 9%;
     --foreground: 210 40% 98%;
-    --card: 233 30% 12%;
+    --card: 228 12% 12%;
     --card-foreground: 210 40% 98%;
-    --popover: 233 30% 9%;
+    --popover: 228 12% 9%;
     --popover-foreground: 210 40% 98%;
     --primary: 45 74% 52%;
-    --primary-foreground: 233 30% 9%;
-    --secondary: 158 50% 20%;
+    --primary-foreground: 228 12% 9%;
+    --secondary: 165 48% 21%;
     --secondary-foreground: 45 74% 52%;
-    --muted: 233 30% 15%;
+    --muted: 228 12% 15%;
     --muted-foreground: 240 3.8% 46.1%;
-    --accent: 158 50% 30%;
+    --accent: 165 48% 31%;
     --accent-foreground: 210 40% 98%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 45 74% 52%;
-    --input: 233 30% 15%;
+    --border: 45 74% 32%;
+    --input: 228 12% 15%;
     --ring: 45 74% 62%;
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
-    --sidebar-background: 233 30% 9%;
+    --sidebar-background: 228 12% 9%;
     --sidebar-foreground: 210 40% 98%;
     --sidebar-primary: 45 74% 52%;
-    --sidebar-primary-foreground: 233 30% 9%;
-    --sidebar-accent: 233 30% 15%;
+    --sidebar-primary-foreground: 228 12% 9%;
+    --sidebar-accent: 228 12% 15%;
     --sidebar-accent-foreground: 210 40% 98%;
-    --sidebar-border: 233 30% 15%;
+    --sidebar-border: 228 12% 15%;
     --sidebar-ring: 45 74% 62%;
   }
 }
 
 @layer base {
   html {
-    @apply scroll-behavior-smooth;
+    scroll-behavior: smooth;
   }
   * {
     @apply border-border;
