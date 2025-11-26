@@ -15,6 +15,13 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { RoomOptions } from '@/components/room-options';
 import { Button } from '@/components/ui/button';
 
+const imageFixMap: { [key: string]: string } = {
+  'banana-island-resort-doha-by-anantara': '/images/lagoon-pools-and-overwater-villas-banana-island-resort-doha.jfif',
+  'anantara-maia-seychelles-villas': 'https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600&h=400&fit=crop',
+  'al-baleed-resort-salalah-by-anantara': 'https://images.unsplash.com/photo-1542314503-37ab922358d8?w=600&h=400&fit=crop',
+  'anantara-medjumbe-island-resort': 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop',
+};
+
 function DestinationPageSkeleton() {
   return (
     <div>
@@ -140,17 +147,19 @@ export default function DestinationPage() {
     minimumFractionDigits: 0,
   }).format(totalSavings);
 
+  const imageUrl = imageFixMap[destination.slug] || destination.image?.imageUrl;
+
   return (
     <div>
       <div className="relative h-[60vh] w-full">
-        {destination.image && (
+        {imageUrl && (
           <Image
-            src={destination.image.imageUrl}
-            alt={destination.image.description}
+            src={imageUrl}
+            alt={destination.image?.description || destination.name}
             fill
             className="object-cover"
             priority
-            data-ai-hint={destination.image.imageHint}
+            data-ai-hint={destination.image?.imageHint}
           />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-background/70 to-black/30 flex items-end">

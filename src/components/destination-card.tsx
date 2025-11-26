@@ -12,7 +12,7 @@ interface DestinationCardProps {
 
 // Hardcoded map for broken images as per user instruction
 const imageFixMap: { [key: string]: string } = {
-  'banana-island-resort-doha-by-anantara': 'https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&h=400&fit=crop',
+  'banana-island-resort-doha-by-anantara': '/images/lagoon-pools-and-overwater-villas-banana-island-resort-doha.jfif',
   'anantara-maia-seychelles-villas': 'https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600&h=400&fit=crop',
   'al-baleed-resort-salalah-by-anantara': 'https://images.unsplash.com/photo-1542314503-37ab922358d8?w=600&h=400&fit=crop',
   'anantara-medjumbe-island-resort': 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop',
