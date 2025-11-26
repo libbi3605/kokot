@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Destination } from '@/lib/destinations';
-import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardFooter, CardHeader } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { MapPin } from 'lucide-react';
@@ -38,42 +38,43 @@ export function DestinationCard({ destination }: DestinationCardProps) {
 
 
   return (
-    <Card className="flex flex-col overflow-hidden group transition-all hover:shadow-xl">
+    <Card className="flex flex-col overflow-hidden group transition-all duration-300 hover:shadow-primary/20 hover:border-primary/50 hover:-translate-y-2">
       <CardHeader className="p-0 relative">
-        <div className="relative h-60 w-full">
+        <div className="relative h-64 w-full">
           {destination.image && (
             <Image
               src={destination.image.imageUrl}
               alt={destination.image.description}
               fill
-              className="object-cover transition-transform duration-300 group-hover:scale-105"
+              className="object-cover transition-transform duration-500 group-hover:scale-105"
               data-ai-hint={destination.image.imageHint}
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             />
           )}
-           <Badge variant="destructive" className="absolute top-4 right-4 text-base font-bold py-1 px-3">
+           <Badge variant="destructive" className="absolute top-4 right-4 text-base font-bold py-2 px-4 bg-primary text-primary-foreground border-2 border-background/50">
             SAVE {totalDiscount}%
           </Badge>
+          <div className="absolute bottom-0 left-0 w-full h-20 bg-gradient-to-t from-black/80 to-transparent"></div>
         </div>
       </CardHeader>
-      <CardContent className="flex-grow p-6">
-        <CardTitle className="font-headline text-2xl mb-2">{destination.name}</CardTitle>
-        <div className="flex items-center text-muted-foreground mb-4">
+      <CardContent className="flex-grow p-6 z-10 bg-card">
+        <h3 className="font-headline text-2xl mb-2 text-primary">{destination.name}</h3>
+        <div className="flex items-center text-foreground/60 mb-4">
           <MapPin className="w-4 h-4 mr-2" />
           <span>{destination.location}</span>
         </div>
-        <p className="text-sm text-muted-foreground line-clamp-3">{destination.description}</p>
+        <p className="text-sm text-foreground/70 line-clamp-3">{destination.description}</p>
       </CardContent>
-      <CardFooter className="p-6 pt-0 flex justify-between items-center bg-card">
-        <div>
-          <p className='text-sm text-muted-foreground'>Package from</p>
+      <CardFooter className="p-6 pt-4 flex-wrap justify-between items-center bg-card border-t border-primary/10">
+        <div className='mb-4 md:mb-0'>
+          <p className='text-sm text-foreground/60'>All-inclusive from</p>
           <div className="flex items-baseline gap-2">
-            <p className="font-bold text-2xl text-primary">{formattedPrice}</p>
-            <p className="text-sm text-muted-foreground line-through">{formattedOriginalPrice}</p>
+            <p className="font-bold text-3xl text-primary">{formattedPrice}</p>
+            <p className="text-sm text-foreground/50 line-through">{formattedOriginalPrice}</p>
           </div>
-          <p className="text-sm text-destructive font-bold animate-pulse">You save {formattedSavings}!</p>
+          <p className="text-sm text-primary/80 font-bold">You save {formattedSavings}!</p>
         </div>
-        <Button asChild>
+        <Button asChild className='font-bold w-full md:w-auto'>
           <Link href={`/destinations/${destination.slug}`}>View Package</Link>
         </Button>
       </CardFooter>

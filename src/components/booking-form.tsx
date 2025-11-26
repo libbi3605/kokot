@@ -56,7 +56,7 @@ export function BookingForm({ onFormSubmit }: BookingFormProps) {
   
   return (
     <Form {...form}>
-       <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+       <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
         <div className="space-y-4">
             <FormField
             control={form.control}
@@ -136,11 +136,11 @@ export function BookingForm({ onFormSubmit }: BookingFormProps) {
             </div>
         </div>
 
-        <Separator />
+        <Separator className="border-primary/20" />
         
         <div className="space-y-4">
             <div className="rounded-md border border-primary/50 bg-primary/10 p-4 text-center">
-                <h3 className="font-bold text-primary flex items-center justify-center gap-2"><Sparkles className='h-4 w-4'/> Special Offer!</h3>
+                <h3 className="font-bold text-primary flex items-center justify-center gap-2"><Sparkles className='h-5 w-5'/> Special Offer!</h3>
                 <p className="text-sm text-primary/90 mt-1">Pay a secure deposit now and get an **additional 5% discount** on your booking!</p>
             </div>
             <div>
@@ -193,7 +193,7 @@ export function BookingForm({ onFormSubmit }: BookingFormProps) {
             </div>
         </div>
 
-        <Button type="submit" className="w-full" disabled={isSubmitting}>
+        <Button type="submit" className="w-full text-lg font-bold tracking-wider" size="lg" disabled={isSubmitting}>
           {isSubmitting ? 'Reserving...' : 'Confirm & Pay Deposit'}
         </Button>
       </form>

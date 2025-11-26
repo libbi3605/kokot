@@ -11,20 +11,20 @@ import { Skeleton } from '@/components/ui/skeleton';
 
 function BookingPageSkeleton() {
   return (
-    <div className="container mx-auto px-4 py-12">
-      <div className="max-w-4xl mx-auto">
-        <Skeleton className="h-12 w-3/4 mx-auto mb-8" />
+    <div className="container mx-auto px-4 py-24">
+      <div className="max-w-5xl mx-auto">
+        <Skeleton className="h-16 w-3/4 mx-auto mb-12" />
         <div className="grid md:grid-cols-2 gap-8">
           <div>
             <Card>
-              <Skeleton className="h-48 w-full rounded-t-lg" />
+              <Skeleton className="h-56 w-full rounded-t-lg" />
               <CardContent className="p-6 space-y-4">
                 <Skeleton className="h-8 w-3/4" />
                 <Skeleton className="h-5 w-1/2" />
                 <Separator />
                 <div className="flex justify-between items-center">
                   <Skeleton className="h-6 w-1/4" />
-                  <Skeleton className="h-8 w-1/3" />
+                  <Skeleton className="h-10 w-1/3" />
                 </div>
               </CardContent>
             </Card>
@@ -91,17 +91,18 @@ export default function BookingPage() {
   }).format(destination.price);
 
   return (
-    <div className="container mx-auto px-4 py-12">
-      <div className="max-w-4xl mx-auto">
-        <h1 className="font-headline text-4xl md:text-5xl font-bold text-center mb-8">
+    <div className="container mx-auto px-4 py-24">
+      <div className="max-w-5xl mx-auto">
+        <h1 className="font-headline text-4xl md:text-5xl font-bold text-center mb-4 text-primary">
           Secure Your All-Inclusive German Escape
         </h1>
-        <div className="grid md:grid-cols-2 gap-8">
-          <div>
-            <Card>
+        <p className="text-center text-lg text-foreground/70 mb-12">Finalize your details to lock in your exclusive rate for this extraordinary journey.</p>
+        <div className="grid md:grid-cols-5 gap-8">
+          <div className='md:col-span-2'>
+            <Card className='shadow-lg'>
               <CardHeader className="p-0">
                 {destination.image && (
-                  <div className="relative h-48 w-full">
+                  <div className="relative h-56 w-full">
                     <Image
                       src={destination.image.imageUrl}
                       alt={destination.image.description}
@@ -109,24 +110,25 @@ export default function BookingPage() {
                       className="object-cover rounded-t-lg"
                       data-ai-hint={destination.image.imageHint}
                     />
+                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                   </div>
                 )}
               </CardHeader>
               <CardContent className="p-6">
-                <h2 className="font-headline text-2xl font-bold">{destination.name}</h2>
-                <p className="text-muted-foreground">{destination.location}</p>
-                <Separator className="my-4" />
+                <h2 className="font-headline text-2xl font-bold text-primary">{destination.name}</h2>
+                <p className="text-foreground/70">{destination.location}</p>
+                <Separator className="my-4 border-primary/20" />
                 <div className="flex justify-between items-center">
                   <span className="font-semibold">Total Price (per person)</span>
-                  <span className="font-bold text-2xl text-primary">{formattedPrice}</span>
+                  <span className="font-bold text-3xl text-primary">{formattedPrice}</span>
                 </div>
               </CardContent>
             </Card>
           </div>
-          <div>
-            <Card>
+          <div className='md:col-span-3'>
+            <Card className='shadow-lg'>
               <CardHeader>
-                <CardTitle>Your Information</CardTitle>
+                <CardTitle className='text-primary/90'>Your Information</CardTitle>
                 <CardDescription>
                   Your all-inclusive package includes round-trip airfare from Germany. Complete your details below to finalize your booking.
                 </CardDescription>

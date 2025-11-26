@@ -31,15 +31,15 @@ export default function DestinationsPage() {
   const sortedCountries = Object.keys(destinationsByCountry).sort();
 
   return (
-    <div className="container mx-auto px-4 py-12">
-      <div className="text-center mb-12">
-        <h1 className="font-headline text-4xl md:text-5xl font-bold">Our All-Inclusive Packages</h1>
-        <p className="text-lg text-muted-foreground mt-2 max-w-3xl mx-auto">
-          From tranquil beaches to vibrant jungles, each package includes flights, luxury stays, and curated experiences for a seamless journey from Europe. Book in advance to secure the best deals.
+    <div className="container mx-auto px-4 py-24">
+      <div className="text-center mb-16">
+        <h1 className="font-headline text-5xl md:text-6xl font-bold text-primary">Our All-Inclusive Packages</h1>
+        <p className="text-lg text-foreground/70 mt-4 max-w-3xl mx-auto">
+          From tranquil beaches to vibrant jungles, each package includes flights from Germany, luxury stays, and curated experiences for a seamless journey. Book in advance to secure the best deals.
         </p>
       </div>
       
-      <div className="space-y-16">
+      <div className="space-y-24">
         {sortedCountries.map(country => {
           const countryDests = destinationsByCountry[country];
           const isExpanded = expandedCountries[country];
@@ -47,15 +47,15 @@ export default function DestinationsPage() {
 
           return (
             <div key={country}>
-              <h2 className="font-headline text-3xl font-bold mb-8 border-b pb-4">{country}</h2>
+              <h2 className="font-headline text-4xl font-bold mb-8 border-b-2 border-primary/20 pb-4 text-primary/90">{country}</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {visibleDests.map((destination) => (
                   <DestinationCard key={destination.id} destination={destination} />
                 ))}
               </div>
               {countryDests.length > 3 && (
-                <div className="text-center mt-8">
-                  <Button variant="outline" onClick={() => toggleCountry(country)}>
+                <div className="text-center mt-12">
+                  <Button variant="outline" onClick={() => toggleCountry(country)} className="border-primary/50 text-primary hover:bg-primary hover:text-primary-foreground">
                     {isExpanded ? 'See Less' : `See All ${countryDests.length} Packages`}
                   </Button>
                 </div>

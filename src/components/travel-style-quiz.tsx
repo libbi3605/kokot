@@ -131,10 +131,10 @@ export function TravelStyleQuiz() {
 
   if (quizState === 'loading') {
     return (
-      <div className="text-center py-16">
-        <Loader2 className="mx-auto h-12 w-12 text-primary animate-spin mb-4" />
-        <h2 className="font-headline text-2xl font-bold">Analyzing Your Travel Style...</h2>
-        <p className="text-muted-foreground">Our AI is curating the perfect destinations for you!</p>
+      <div className="text-center py-20">
+        <Loader2 className="mx-auto h-16 w-16 text-primary animate-spin mb-6" />
+        <h2 className="font-headline text-3xl font-bold">Analyzing Your Travel Style...</h2>
+        <p className="text-foreground/70 text-lg mt-2">Our AI is curating the perfect destinations for you!</p>
       </div>
     );
   }
@@ -156,19 +156,19 @@ export function TravelStyleQuiz() {
   if (quizState === 'results') {
     return (
       <div className="text-center">
-        <PartyPopper className="mx-auto h-12 w-12 text-primary mb-4" />
-        <h2 className="font-headline text-3xl font-bold">Your Personalized Recommendations</h2>
-        <p className="text-muted-foreground text-lg mt-2">
+        <PartyPopper className="mx-auto h-16 w-16 text-primary mb-4" />
+        <h2 className="font-headline text-4xl font-bold">Your Personalized Recommendations</h2>
+        <p className="text-foreground/70 text-lg mt-2">
             Based on your answers, we've found these perfect escapes for you.
         </p>
-        <div className="my-6 p-4 rounded-lg bg-primary/10 border border-primary/20">
-            <h3 className="font-bold text-primary text-xl">
+        <div className="my-8 p-6 rounded-lg bg-primary/10 border-2 border-dashed border-primary/30">
+            <h3 className="font-bold text-primary text-2xl">
                 Congratulations! You've unlocked an extra {personalizedDiscount}% discount!
             </h3>
             <p className="text-sm text-primary/80">This special discount has been applied to your recommended packages below.</p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
             {recommendedDestinations.map(dest => (
                 <DestinationCard key={dest.id} destination={dest} />
             ))}
@@ -184,29 +184,29 @@ export function TravelStyleQuiz() {
 
   return (
     <div>
-      <Progress value={progress} className="mb-8" />
+      <Progress value={progress} className="mb-12 h-2 bg-primary/20" />
       <div>
-        <h2 className="font-headline text-2xl md:text-3xl font-bold mb-6">
+        <h2 className="font-headline text-3xl md:text-4xl font-bold mb-8">
           {currentQuestion.id}. {currentQuestion.question}
         </h2>
         <RadioGroup
           onValueChange={(value) => handleAnswer(currentQuestion.id, value)}
           value={answers[currentQuestion.id]}
-          className="space-y-3"
+          className="space-y-4"
         >
           {currentQuestion.options.map(option => (
             <div key={option.value} className="flex items-center">
-              <RadioGroupItem value={option.value} id={`${currentQuestion.id}-${option.value}`} />
-              <Label htmlFor={`${currentQuestion.id}-${option.value}`} className="ml-3 text-lg cursor-pointer">
+              <RadioGroupItem value={option.value} id={`${currentQuestion.id}-${option.value}`} className="h-6 w-6 border-2" />
+              <Label htmlFor={`${currentQuestion.id}-${option.value}`} className="ml-4 text-xl cursor-pointer hover:text-primary transition-colors">
                 {option.text}
               </Label>
             </div>
           ))}
         </RadioGroup>
       </div>
-      <div className="mt-8 flex justify-end">
+      <div className="mt-12 flex justify-end">
         {currentQuestionIndex < questions.length - 1 ? (
-          <Button onClick={handleNext} disabled={!answers[currentQuestion.id]}>
+          <Button onClick={handleNext} disabled={!answers[currentQuestion.id]} size="lg">
             Next
           </Button>
         ) : (

@@ -16,11 +16,11 @@ import { Skeleton } from '@/components/ui/skeleton';
 function DestinationPageSkeleton() {
   return (
     <div>
-      <Skeleton className="h-[50vh] w-full" />
-      <div className="container mx-auto px-4 py-12">
+      <Skeleton className="h-[60vh] w-full" />
+      <div className="container mx-auto px-4 py-16">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12">
           <div className="lg:col-span-2 space-y-8">
-            <Skeleton className="h-10 w-3/4" />
+            <Skeleton className="h-12 w-3/4" />
             <Skeleton className="h-24 w-full" />
             <Separator />
             <Skeleton className="h-10 w-1/2" />
@@ -63,9 +63,6 @@ export default function DestinationPage() {
   const [destination, setDestination] = useState<Destination | undefined>(undefined);
   const [loading, setLoading] = useState(true);
   
-  const defaultFlight = destination?.flightOptions.find(f => f.class === 'Economy');
-  const [selectedFlight, setSelectedFlight] = useState<FlightOption | undefined>(defaultFlight);
-
   useEffect(() => {
     if (slug) {
       const dest = getDestinationBySlug(slug);
@@ -76,6 +73,11 @@ export default function DestinationPage() {
     }
     setLoading(false);
   }, [slug]);
+
+  const [selectedFlight, setSelectedFlight] = useState<FlightOption | undefined>(
+    destination?.flightOptions.find(f => f.class === 'Economy')
+  );
+
 
   if (loading) {
     return <DestinationPageSkeleton />;
@@ -109,7 +111,7 @@ export default function DestinationPage() {
 
   return (
     <div>
-      <div className="relative h-[50vh] w-full">
+      <div className="relative h-[60vh] w-full">
         {destination.image && (
           <Image
             src={destination.image.imageUrl}
@@ -120,24 +122,24 @@ export default function DestinationPage() {
             data-ai-hint={destination.image.imageHint}
           />
         )}
-        <div className="absolute inset-0 bg-black/40 flex items-end">
-          <div className="container mx-auto px-4 py-8 text-white">
-            <h1 className="font-headline text-4xl md:text-6xl font-bold drop-shadow-lg">{destination.name}</h1>
-            <div className="flex items-center text-lg mt-2 drop-shadow-md">
-              <MapPin className="w-5 h-5 mr-2" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background/70 to-black/30 flex items-end">
+          <div className="container mx-auto px-4 py-12 text-white">
+            <h1 className="font-headline text-5xl md:text-7xl font-bold drop-shadow-lg">{destination.name}</h1>
+            <div className="flex items-center text-xl mt-2 drop-shadow-md">
+              <MapPin className="w-6 h-6 mr-2 text-primary" />
               <span>{destination.location}</span>
             </div>
           </div>
         </div>
       </div>
 
-      <div className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12">
+      <div className="container mx-auto px-4 py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-16">
           <div className="lg:col-span-2">
-            <h2 className="font-headline text-3xl font-bold mb-4">About This All-Inclusive Trip</h2>
-            <p className="text-muted-foreground text-lg mb-8">{destination.description}</p>
+            <h2 className="font-headline text-4xl font-bold mb-4 text-primary/90">About This All-Inclusive Trip</h2>
+            <p className="text-foreground/70 text-lg mb-12">{destination.description}</p>
             
-            <Separator className="my-8" />
+            <Separator className="my-12 border-primary/20" />
             
             <FlightOptions 
               options={destination.flightOptions}
@@ -145,21 +147,18 @@ export default function DestinationPage() {
               onSelect={setSelectedFlight}
             />
             
-            <Separator className="my-8" />
+            <Separator className="my-12 border-primary/20" />
 
-            <h2 className="font-headline text-3xl font-bold mb-6">Daily Itinerary</h2>
-            <div className="space-y-6">
+            <h2 className="font-headline text-4xl font-bold mb-8 text-primary/90">Daily Itinerary</h2>
+            <div className="space-y-8 border-l-2 border-primary/30 pl-8">
               {destination.itinerary.map((item) => (
-                <div key={item.day} className="flex gap-4">
-                  <div className="flex flex-col items-center">
-                    <div className="flex items-center justify-center w-12 h-12 rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                <div key={item.day} className="relative">
+                   <div className="absolute -left-[3.2rem] top-1 flex items-center justify-center w-12 h-12 rounded-full bg-primary text-primary-foreground font-bold text-lg border-4 border-background">
                       {item.day}
                     </div>
-                    {item.day < destination.itinerary.length && <div className="w-px h-full bg-border" />}
-                  </div>
                   <div>
-                    <h3 className="font-bold text-xl mb-1">{item.title}</h3>
-                    <p className="text-muted-foreground">{item.description}</p>
+                    <h3 className="font-bold text-2xl mb-1">{item.title}</h3>
+                    <p className="text-foreground/70">{item.description}</p>
                   </div>
                 </div>
               ))}
@@ -167,48 +166,48 @@ export default function DestinationPage() {
           </div>
 
           <div className="lg:col-span-1">
-            <Card className="sticky top-24">
-              <CardHeader>
-                <CardTitle className="font-headline text-2xl">Your All-Inclusive Package</CardTitle>
+            <Card className="sticky top-24 shadow-2xl border-primary/30">
+              <CardHeader className='bg-card'>
+                <CardTitle className="font-headline text-3xl text-primary">Your All-Inclusive Package</CardTitle>
               </CardHeader>
-              <CardContent className="space-y-4">
+              <CardContent className="p-6 space-y-5">
                 <div className="flex items-start">
-                  <Hotel className="w-5 h-5 mr-3 mt-1 text-primary" />
+                  <Hotel className="w-5 h-5 mr-4 mt-1 text-primary" />
                   <div>
                     <h4 className="font-semibold">{destination.hotel.name}</h4>
-                    <p className="text-sm text-muted-foreground">{destination.hotel.description}</p>
+                    <p className="text-sm text-foreground/60">{destination.hotel.description}</p>
                   </div>
                 </div>
-                <Separator />
+                <Separator className="border-primary/10"/>
                 <div className="flex items-center">
-                  <CalendarDays className="w-5 h-5 mr-3 text-primary" />
+                  <CalendarDays className="w-5 h-5 mr-4 text-primary" />
                   <p className="font-semibold">{destination.itinerary.length} Days / {destination.itinerary.length - 1} Nights</p>
                 </div>
-                <Separator />
+                <Separator className="border-primary/10"/>
                  <div className="flex items-center">
-                  <Plane className="w-5 h-5 mr-3 text-primary" />
+                  <Plane className="w-5 h-5 mr-4 text-primary" />
                   <p className="font-semibold">Round-trip {selectedFlight?.class} flights from Germany</p>
                 </div>
-                <Separator />
-                <div className="space-y-2">
+                <Separator className="border-primary/10"/>
+                <div className="space-y-4 rounded-lg bg-primary/5 p-4 border border-primary/20">
                     <div className="flex items-center justify-between">
                         <div>
-                            <p className="text-sm text-muted-foreground">Original Price</p>
-                            <p className="font-semibold text-lg line-through">{formattedTotalOriginalPrice}</p>
+                            <p className="text-sm text-foreground/60">Original Price</p>
+                            <p className="font-semibold text-lg line-through text-foreground/70">{formattedTotalOriginalPrice}</p>
                         </div>
-                         <Badge variant="destructive" className="text-lg font-bold py-1 px-3">
+                         <Badge variant="destructive" className="text-lg font-bold py-1 px-3 bg-primary text-primary-foreground border border-background/50">
                             {Math.round((totalSavings / totalOriginalPrice) * 100)}% OFF
                         </Badge>
                     </div>
-                     <div className="border-t pt-2">
-                        <p className="text-sm text-muted-foreground">Your Special Price</p>
-                        <p className="font-bold text-3xl text-primary">{formattedTotalPrice}</p>
-                        <p className="text-sm text-destructive font-bold animate-pulse">You save {formattedTotalSavings} on this deal!</p>
+                     <div className="border-t border-primary/20 pt-3">
+                        <p className="text-sm text-foreground/60">Your Special Price</p>
+                        <p className="font-bold text-4xl text-primary">{formattedTotalPrice}</p>
+                        <p className="text-sm text-primary/80 font-bold animate-pulse mt-1">You save {formattedTotalSavings} on this deal!</p>
                      </div>
                 </div>
                 <a 
                   href={`/destinations/${destination.slug}/book`}
-                  className={cn(buttonVariants({ size: 'lg' }), "w-full mt-4 text-lg")}
+                  className={cn(buttonVariants({ size: 'lg' }), "w-full mt-4 text-lg font-bold tracking-wider")}
                 >
                   Book Now & Lock In Price
                 </a>

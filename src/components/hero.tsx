@@ -8,7 +8,7 @@ export function Hero() {
   const heroImage = placeholderData.placeholderImages.find(p => p.id === 'hero-background');
 
   return (
-    <section className="relative h-[60vh] md:h-[80vh] w-full flex items-center justify-center text-white">
+    <section className="relative h-[70vh] md:h-[90vh] w-full flex items-center justify-center text-white">
       {heroImage && (
         <Image
           src={heroImage.imageUrl}
@@ -19,16 +19,16 @@ export function Hero() {
           data-ai-hint={heroImage.imageHint}
         />
       )}
-      <div className="absolute inset-0 bg-black/50" />
-      <div className="relative z-10 text-center p-4">
-        <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold mb-4 drop-shadow-lg">
-          Your Journey to Luxury Begins Here
+      <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
+      <div className="relative z-10 text-center p-4 mt-24">
+        <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-bold mb-4 drop-shadow-2xl">
+          Your Journey, Perfected.
         </h1>
-        <p className="max-w-2xl mx-auto text-lg md:text-xl mb-8 drop-shadow-md">
-          Unforgettable destinations. Unparalleled service. Memories that last a lifetime.
+        <p className="max-w-3xl mx-auto text-lg md:text-xl text-foreground/80 mb-8 drop-shadow-lg">
+          Unforgettable destinations. Unparalleled service. All-inclusive luxury packages designed to create memories that last a lifetime.
         </p>
-        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-          <Link href="/destinations">Start Exploring</Link>
+        <Button asChild size="lg" className="font-bold tracking-wider">
+          <Link href="/destinations">Explore Destinations</Link>
         </Button>
       </div>
     </section>
