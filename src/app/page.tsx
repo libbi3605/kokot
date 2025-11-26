@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight, Award, Gift, Plane } from 'lucide-react';
+import { ArrowRight, Award, Gift, Plane, Sparkles, Handshake, Search, Star } from 'lucide-react';
 
 import { getDestinations } from '@/lib/destinations';
 import { Hero } from '@/components/hero';
 import { DestinationCard } from '@/components/destination-card';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import placeholderData from '@/lib/placeholder-images.json';
 
 export default function Home() {
@@ -14,43 +14,33 @@ export default function Home() {
   const featuredDestinations = destinations.slice(0, 3);
   const quizImage = placeholderData.placeholderImages.find(p => p.id === 'ai-quiz-background');
 
+  const whyUsFeatures = [
+    {
+      icon: <Star className="w-8 h-8 text-primary" />,
+      title: 'Handpicked Resorts & Villas',
+      description: 'We don\'t offer everything; we offer the best. Every property is personally vetted to guarantee unparalleled luxury and service.'
+    },
+    {
+      icon: <Handshake className="w-8 h-8 text-primary" />,
+      title: '24/7 Concierge Service',
+      description: 'From the moment you book, your personal travel concierge is available around the clock to handle every request, big or small.'
+    },
+    {
+      icon: <Plane className="w-8 h-8 text-primary" />,
+      title: 'Seamless Travel Arrangements',
+      description: 'We manage all flight logistics, including private jet arrangements, ensuring your journey from Germany is as luxurious as your stay.'
+    },
+    {
+      icon: <Search className="w-8 h-8 text-primary" />,
+      title: '100% Transparent Pricing',
+      description: 'The price you see is the price you pay. Our all-inclusive packages have no hidden fees, covering everything from flights to local experiences.'
+    }
+  ];
+
   return (
     <div className="flex flex-col">
       <Hero />
-      <section className="py-12 md:py-24 bg-background">
-        <div className="container mx-auto px-4">
-          <div className="text-center max-w-3xl mx-auto mb-12">
-            <h2 className="font-headline text-4xl md:text-5xl font-bold mb-4">What We Do: Your Journey, Perfected</h2>
-            <p className="text-lg text-muted-foreground">
-              We specialize in crafting all-inclusive luxury travel packages from Europe to the world's most stunning locales. Forget the hassle of planning; we handle everything from flights and transfers to luxury stays and curated experiences, all bundled into one transparent price.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-            <div className="flex flex-col items-center">
-              <div className="flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
-                <Plane className="w-8 h-8 text-primary" />
-              </div>
-              <h3 className="font-headline text-xl font-bold mb-2">All-Inclusive Packages</h3>
-              <p className="text-muted-foreground">Flights, luxury stays, and transfers included. No hidden fees, just seamless travel.</p>
-            </div>
-            <div className="flex flex-col items-center">
-              <div className="flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
-                <Award className="w-8 h-8 text-primary" />
-              </div>
-              <h3 className="font-headline text-xl font-bold mb-2">Curated Luxury</h3>
-              <p className="text-muted-foreground">We partner with world-class resorts like Anantara to ensure an unforgettable, premium experience.</p>
-            </div>
-            <div className="flex flex-col items-center">
-              <div className="flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
-                <Gift className="w-8 h-8 text-primary" />
-              </div>
-              <h3 className="font-headline text-xl font-bold mb-2">Exclusive Discounts</h3>
-              <p className="text-muted-foreground">Book your dream vacation in advance and enjoy significant savings on our exclusive packages.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
+      
       <section className="py-12 md:py-24">
         <div className="container mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-12">
@@ -104,6 +94,35 @@ export default function Home() {
                </div>
             </Card>
          </div>
+      </section>
+
+      <section className="py-12 md:py-24 bg-background">
+        <div className="container mx-auto px-4">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <h2 className="font-headline text-4xl md:text-5xl font-bold mb-4">The Exotic Escapes Difference</h2>
+            <p className="text-lg text-muted-foreground">
+              We believe true luxury is found in the details. It's more than just a trip; it's a perfectly crafted experience designed just for you. From effortless planning to exclusive access, here's what sets us apart.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {whyUsFeatures.map((feature) => (
+              <div key={feature.title} className="flex flex-col items-center text-center">
+                <div className="flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
+                  {feature.icon}
+                </div>
+                <h3 className="font-headline text-xl font-bold mb-2">{feature.title}</h3>
+                <p className="text-muted-foreground">{feature.description}</p>
+              </div>
+            ))}
+          </div>
+          <div className="text-center mt-16">
+              <Button variant="outline" asChild size="lg">
+                  <Link href="/why-choose-us">
+                      Learn More About Our Promise
+                  </Link>
+              </Button>
+          </div>
+        </div>
       </section>
     </div>
   );
