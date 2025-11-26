@@ -107,12 +107,12 @@ export function TravelStyleQuiz() {
       setPersonalizedDiscount(totalDiscount);
 
       const discountedDestinations = destinations.map(dest => {
-          const newDiscount = dest.discount + totalDiscount;
-          const newPrice = Math.round(dest.originalPrice * (1 - newDiscount / 100));
+          // Combine the original discount with the new personalized discount
+          const combinedDiscountPercentage = (1 - (1 - dest.discount / 100) * (1 - totalDiscount / 100)) * 100;
+          const newPrice = Math.round(dest.originalPrice * (1 - combinedDiscountPercentage / 100));
           return {
               ...dest,
-              price: newPrice,
-              discount: newDiscount,
+              price: newPrice, // This new price includes the AI quiz discount
           };
       });
 

@@ -1,6 +1,6 @@
 'use client';
 
-import { notFound, useParams } from 'next/navigation';
+import { notFound, useParams, useSearchParams } from 'next/navigation';
 import Image from 'next/image';
 import { getDestinationBySlug, type Destination, type FlightOption, type RoomOption } from '@/lib/destinations';
 import { buttonVariants } from '@/components/ui/button';
@@ -61,7 +61,10 @@ function DestinationPageSkeleton() {
 
 export default function DestinationPage() {
   const params = useParams();
+  const searchParams = useSearchParams();
   const slug = params.slug as string;
+  const specialPrice = searchParams.get('price');
+
   const [destination, setDestination] = useState<Destination | undefined>(undefined);
   const [loading, setLoading] = useState(true);
   
@@ -87,8 +90,12 @@ export default function DestinationPage() {
     if (!destination) return 0;
     const nights = destination.itinerary.length - 1;
     if (nights <= 0) return destination.price;
-    return destination.price / nights;
-  }, [destination]);
+
+    const economyFlight = destination.flightOptions.find(f => f.class === 'Economy');
+    const basePrice = specialPrice ? (Number(specialPrice) - (economyFlight?.price || 0)) : destination.price;
+    
+    return basePrice / nights;
+  }, [destination, specialPrice]);
 
   const totalPrice = useMemo(() => {
     if (!destination || !selectedFlight || !selectedRoom) return 0;
@@ -206,6 +213,7 @@ export default function DestinationPage() {
             <Card className="sticky top-24 shadow-2xl border-primary/30">
               <CardHeader className='bg-card'>
                 <CardTitle className="font-headline text-3xl text-primary">Your All-Inclusive Package</CardTitle>
+                 {specialPrice && <Badge className="w-fit mt-2">AI Quiz Special Price</Badge>}
               </CardHeader>
               <CardContent className="p-6 space-y-5">
                 <div className="flex items-start">

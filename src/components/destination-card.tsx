@@ -11,7 +11,7 @@ interface DestinationCardProps {
 }
 
 export function DestinationCard({ destination }: DestinationCardProps) {
-  // Total price includes the hotel package and the cheapest flight option (Economy)
+  // If a price is passed in via the destination prop (e.g., from the quiz), use it. Otherwise calculate.
   const economyFlight = destination.flightOptions.find(f => f.class === 'Economy')!;
   const totalPrice = destination.price + economyFlight.price;
   const totalOriginalPrice = destination.originalPrice + economyFlight.originalPrice;
@@ -75,7 +75,7 @@ export function DestinationCard({ destination }: DestinationCardProps) {
           <p className="text-sm text-primary/80 font-bold">You save {formattedSavings}!</p>
         </div>
         <Button asChild className='font-bold w-full md:w-auto'>
-          <Link href={`/destinations/${destination.slug}`}>View Package</Link>
+          <Link href={`/destinations/${destination.slug}?price=${totalPrice}`}>View Package</Link>
         </Button>
       </CardFooter>
     </Card>
