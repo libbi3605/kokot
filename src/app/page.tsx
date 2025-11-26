@@ -14,7 +14,7 @@ import { getExperiences } from '@/lib/experiences';
 
 export default function Home() {
   const destinations = getDestinations();
-  const featuredDestinations = destinations.slice(0, 3);
+  const featuredDestinations = destinations.filter(d => ['16', '46', '44'].includes(d.id));
   const quizImage = placeholderData.placeholderImages.find(p => p.id === 'ai-quiz-background');
   const experiences = getExperiences();
   

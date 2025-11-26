@@ -227,8 +227,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         location: 'Baa Atoll, Maldives',
         description: 'Located in a UNESCO Biosphere Reserve, with 80 stunning overwater and beach villas with private pools and an underwater restaurant. Price from £5,222+.',
         price: 10500,
-        originalPrice: 13125,
-        discount: 20,
+        originalPrice: 14000,
+        discount: 25,
         hotel: { name: 'Anantara Kihavah', description: 'UNESCO Biosphere luxury villas' },
         imageId: 'maldives-kihavah',
         flightOptions: [
@@ -478,8 +478,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         location: 'Bazaruto Archipelago, Mozambique',
         description: 'A private island resort within a protected marine reserve, offering pristine beaches and luxury villas. Price range from $1093-1827.',
         price: 9800,
-        originalPrice: 12250,
-        discount: 20,
+        originalPrice: 12564,
+        discount: 22,
         hotel: { name: 'Anantara Bazaruto Island', description: 'All-inclusive private island resort' },
         imageId: 'mozambique-bazaruto',
         flightOptions: [
@@ -511,8 +511,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         location: 'Victoria Falls, Zambia',
         description: 'Colonial-style elegance on the riverfront, with resident wildlife and just steps from the magnificent Victoria Falls. Price range from $647-1302.',
         price: 8000,
-        originalPrice: 10000,
-        discount: 20,
+        originalPrice: 10400,
+        discount: 23,
         hotel: { name: 'The Royal Livingstone', description: 'Riverfront elegance near Victoria Falls' },
         imageId: 'zambia-victoria-falls',
         flightOptions: [
