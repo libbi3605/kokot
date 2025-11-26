@@ -1,3 +1,4 @@
+
 'use client';
 
 import Link from 'next/link';
@@ -8,19 +9,22 @@ import { getExperiences } from '@/lib/experiences';
 
 export default function ExperiencesPage() {
   const experiences = getExperiences();
-  const heroImage = experiences.find(e => e.imageId === 'maldives-dolphins')?.image;
+  const experienceImages: { [key: string]: string } = {
+    'experience-1': "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
+    'experience-2': "https://images.unsplash.com/photo-1542401886-65d27afda266?w=800&h=600&fit=crop",
+    'experience-3': "https://images.unsplash.com/photo-1504674944938-7b39bad00d2a?w=800&h=600&fit=crop",
+    'experience-4': "https://images.unsplash.com/photo-1590080874186-cdaa01e78b09?w=800&h=600&fit=crop",
+  };
+  const heroImage = experienceImages[experiences.find(e => e.id === 'experience-1')?.id || ''];
   
   return (
     <div className="flex flex-col">
       <section className="relative min-h-screen w-full flex flex-col items-center justify-center text-white">
       {heroImage && (
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          fill
-          className="object-cover"
-          priority
-          data-ai-hint={heroImage.imageHint}
+        <img
+          src={heroImage}
+          alt="Sailing with Dolphins in the Maldives"
+          style={{width: '100%', height: '100vh', objectFit: 'cover', position: 'absolute', top: 0, left: 0}}
         />
       )}
       <div className="absolute inset-0 bg-black/40" />
@@ -48,16 +52,15 @@ export default function ExperiencesPage() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {experiences.map((exp) => {
-                const image = exp.image;
+                const imageUrl = experienceImages[exp.id];
                 return (
                   <Card key={exp.id} className="group overflow-hidden relative">
-                    {image && (
-                      <Image
-                        src={image.imageUrl}
-                        alt={image.description}
-                        fill
-                        className="object-cover transition-transform duration-500 group-hover:scale-105"
-                        data-ai-hint={image.imageHint}
+                    {imageUrl && (
+                       <img
+                        src={imageUrl}
+                        alt={exp.description}
+                        style={{width: '100%', height: '384px', objectFit: 'cover'}}
+                        className="transition-transform duration-500 group-hover:scale-105"
                       />
                     )}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
@@ -75,3 +78,5 @@ export default function ExperiencesPage() {
     </div>
   );
 }
+
+    

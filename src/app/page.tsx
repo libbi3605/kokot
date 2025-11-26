@@ -1,3 +1,4 @@
+
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Search, Handshake, Plane, Star, Award, Gift } from 'lucide-react';
@@ -24,6 +25,12 @@ export default function Home() {
   ];
 
   const experiences = getExperiences();
+  const experienceImages: { [key: string]: string } = {
+    'experience-1': "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
+    'experience-2': "https://images.unsplash.com/photo-1542401886-65d27afda266?w=800&h=600&fit=crop",
+    'experience-3': "https://images.unsplash.com/photo-1504674944938-7b39bad00d2a?w=800&h=600&fit=crop",
+    'experience-4': "https://images.unsplash.com/photo-1590080874186-cdaa01e78b09?w=800&h=600&fit=crop",
+  };
 
   const whyUsFeatures = [
     {
@@ -117,16 +124,15 @@ export default function Home() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {experiences.map((exp) => {
-                const image = exp.image;
+                const imageUrl = experienceImages[exp.id];
                 return (
                   <Card key={exp.id} className="group overflow-hidden relative">
-                    {image && (
-                      <Image
-                        src={image.imageUrl}
-                        alt={image.description}
-                        fill
-                        className="object-cover transition-transform duration-500 group-hover:scale-105"
-                        data-ai-hint={image.imageHint}
+                    {imageUrl && (
+                      <img
+                        src={imageUrl}
+                        alt={exp.description}
+                        style={{width: '100%', height: '384px', objectFit: 'cover'}}
+                        className="transition-transform duration-500 group-hover:scale-105"
                       />
                     )}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
@@ -198,3 +204,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
