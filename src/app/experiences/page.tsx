@@ -15,7 +15,7 @@ export default function ExperiencesPage() {
     'experience-3': "https://images.unsplash.com/photo-1504674944938-7b39bad00d2a?w=800&h=600&fit=crop",
     'experience-4': "https://images.unsplash.com/photo-1590080874186-cdaa01e78b09?w=800&h=600&fit=crop",
   };
-  const heroImage = experienceImages[experiences.find(e => e.id === 'experience-1')?.id || ''];
+  const heroImage = "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop";
   
   return (
     <div className="flex flex-col">
@@ -51,26 +51,38 @@ export default function ExperiencesPage() {
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {experiences.map((exp) => {
-                const imageUrl = experienceImages[exp.id];
-                return (
-                  <Card key={exp.id} className="group overflow-hidden relative">
-                    {imageUrl && (
-                       <img
-                        src={imageUrl}
-                        alt={exp.description}
-                        style={{width: '100%', height: '384px', objectFit: 'cover'}}
-                        className="transition-transform duration-500 group-hover:scale-105"
-                      />
-                    )}
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
-                    <div className="relative flex flex-col justify-end h-96 p-8 text-white">
-                      <h3 className="font-headline text-3xl font-bold mb-2">{exp.title}</h3>
-                      <p className="text-foreground/80">{exp.description}</p>
-                    </div>
-                  </Card>
-                );
-              })}
+              <Card className="group overflow-hidden relative">
+                <img src='https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop' alt='Sailing with Dolphins in the Maldives' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                <div className="relative flex flex-col justify-end h-96 p-8 text-white">
+                  <h3 className="font-headline text-3xl font-bold mb-2">Sailing with Dolphins in the Maldives</h3>
+                  <p className="text-foreground/80">Charter a private yacht and glide alongside playful dolphins as the sun sets over the Indian Ocean. A magical encounter in a breathtaking setting.</p>
+                </div>
+              </Card>
+              <Card className="group overflow-hidden relative">
+                <img src='https://images.unsplash.com/photo-1542401886-65d27afda266?w=800&h=600&fit=crop' alt='Jungle Bubble Dome Escape in Thailand' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                <div className="relative flex flex-col justify-end h-96 p-8 text-white">
+                  <h3 className="font-headline text-3xl font-bold mb-2">Jungle Bubble Dome Escape in Thailand</h3>
+                  <p className="text-foreground/80">Spend a night under the stars in a transparent Jungle Bubble Dome, observing rescued elephants in their natural habitat from the comfort of your luxury suite.</p>
+                </div>
+              </Card>
+              <Card className="group overflow-hidden relative">
+                <img src='https://images.unsplash.com/photo-1504674944938-7b39bad00d2a?w=800&h=600&fit=crop' alt='Desert Dining Under the Stars in Abu Dhabi' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                <div className="relative flex flex-col justify-end h-96 p-8 text-white">
+                  <h3 className="font-headline text-3xl font-bold mb-2">Desert Dining Under the Stars in Abu Dhabi</h3>
+                  <p className="text-foreground/80">Journey into the vast Empty Quarter desert for a private, torch-lit dinner. Experience authentic Bedouin hospitality and cuisine in a truly unforgettable location.</p>
+                </div>
+              </Card>
+              <Card className="group overflow-hidden relative">
+                <img src='https://images.unsplash.com/photo-1590080874186-cdaa01e78b09?w=800&h=600&fit=crop' alt='Zambezi River Royal Livingstone Express' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                <div className="relative flex flex-col justify-end h-96 p-8 text-white">
+                  <h3 className="font-headline text-3xl font-bold mb-2">Zambezi River Royal Livingstone Express</h3>
+                  <p className="text-foreground/80">Step aboard a restored steam train for a journey of vintage elegance. Enjoy fine dining as you travel along the Zambezi River, with views of the spray from Victoria Falls.</p>
+                </div>
+              </Card>
             </div>
           </div>
         </section>
@@ -78,5 +90,3 @@ export default function ExperiencesPage() {
     </div>
   );
 }
-
-    
