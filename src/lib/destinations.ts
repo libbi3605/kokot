@@ -32,7 +32,7 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       slug: 'anantara-riverside-bangkok-resort',
       name: 'Anantara Riverside Bangkok Resort',
       location: 'Bangkok, Thailand',
-      description: 'A riverside urban oasis in tropical gardens offering a serene escape. Perfect for couples and families.',
+      description: 'A riverside urban oasis in tropical gardens offering a serene escape. With 376 rooms, price range from $145-376. Perfect for couples and families.',
       price: 5200,
       originalPrice: 6500,
       discount: 20,
@@ -48,7 +48,7 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       slug: 'anantara-siam-bangkok-hotel',
       name: 'Anantara Siam Bangkok Hotel',
       location: 'Bangkok, Thailand',
-      description: 'An iconic city hotel with over 500 rooms, featuring traditional Thai décor and unparalleled luxury in the heart of Bangkok.',
+      description: 'An iconic city hotel with 354 rooms, featuring traditional Thai décor and unparalleled luxury in the heart of Bangkok. Price range from $237-546.',
       price: 5800,
       originalPrice: 7250,
       discount: 20,
@@ -72,7 +72,7 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       imageId: 'chao-phraya-cruise',
       flightOptions: [
         { class: 'Economy', price: 950, originalPrice: 1200, features: ['Comfortable seating', 'In-flight meals'] },
-        { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat-seats', 'Gourmet dining', 'Lounge access'] }
       ]
     },
     {
@@ -80,7 +80,7 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       slug: 'anantara-chiang-mai-resort',
       name: 'Anantara Chiang Mai Resort',
       location: 'Chiang Mai, Thailand',
-      description: 'A central riverfront resort perfect for historic and culinary adventures in Northern Thailand.',
+      description: 'A central riverfront resort with 86 rooms perfect for historic and culinary adventures in Northern Thailand. Price range from $409-1095.',
       price: 5500,
       originalPrice: 6875,
       discount: 20,
@@ -96,7 +96,7 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       slug: 'anantara-golden-triangle-elephant-camp',
       name: 'Anantara Golden Triangle Elephant Camp & Resort',
       location: 'Chiang Rai, Thailand',
-      description: 'A jungle ridge resort offering immersive nature experiences with rescued elephants. A truly unique adventure.',
+      description: 'A jungle ridge resort offering immersive nature experiences with rescued elephants. Price range from $1297-4099. A truly unique adventure.',
       price: 8000,
       originalPrice: 10000,
       discount: 20,
@@ -107,20 +107,36 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         { class: 'Business', price: 3500, originalPrice: 4400, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
       ]
     },
-     {
-      id: '47',
-      slug: 'anantara-koh-yao-yai-resort-villas',
-      name: 'Anantara Koh Yao Yai Resort & Villas',
-      location: 'Koh Yao Yai, Thailand',
-      description: 'A stunning island sanctuary with 148 suites and villas, some with private pools, nestled on a pristine private beach.',
-      price: 7800,
-      originalPrice: 9750,
+    {
+      id: '6',
+      slug: 'anantara-hua-hin-resort',
+      name: 'Anantara Hua Hin Resort',
+      location: 'Hua Hin, Thailand',
+      description: 'A beachfront sanctuary with 190 rooms, blending traditional Thai village design with lush tropical gardens. Price range from $170-504.',
+      price: 5300,
+      originalPrice: 6625,
       discount: 20,
-      hotel: { name: 'Anantara Koh Yao Yai', description: '148 suites & villas, private beach' },
-      imageId: 'thailand-koh-yao-yai',
+      hotel: { name: 'Anantara Hua Hin', description: 'Thai village design on the beach' },
+      imageId: 'hua-hin-beach',
       flightOptions: [
-        { class: 'Economy', price: 1100, originalPrice: 1375, features: ['Comfortable seating', 'In-flight meals'] },
-        { class: 'Business', price: 3400, originalPrice: 4250, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        { class: 'Economy', price: 980, originalPrice: 1225, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 2900, originalPrice: 3625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
+    },
+    {
+      id: '7',
+      slug: 'anantara-layan-phuket-resort',
+      name: 'Anantara Layan Phuket Resort',
+      location: 'Phuket, Thailand',
+      description: 'A tranquil hideaway on a secluded cove with luxurious pool villas and stunning Andaman Sea views.',
+      price: 7200,
+      originalPrice: 9000,
+      discount: 20,
+      hotel: { name: 'Anantara Layan Phuket', description: 'Secluded cove with pool villas' },
+      imageId: 'phuket-cove',
+      flightOptions: [
+        { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 3000, originalPrice: 3800, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
       ]
     },
     {
@@ -155,13 +171,45 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 3400, originalPrice: 4200, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ]
     },
+    {
+      id: '13',
+      slug: 'anantara-lawana-koh-samui-resort',
+      name: 'Anantara Lawana Koh Samui Resort',
+      location: 'Koh Samui, Thailand',
+      description: 'Spacious villas with private pools, blending modern comforts with classic Chinese-Thai design influences.',
+      price: 6700,
+      originalPrice: 8375,
+      discount: 20,
+      hotel: { name: 'Anantara Lawana', description: 'Private pool villas with Sino-Thai style' },
+      imageId: 'koh-samui-lawana',
+      flightOptions: [
+        { class: 'Economy', price: 1150, originalPrice: 1450, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 3400, originalPrice: 4200, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
+    },
+    {
+      id: '14',
+      slug: 'anantara-rasananda-koh-phangan-villas',
+      name: 'Anantara Rasananda Koh Phangan Villas',
+      location: 'Koh Phangan, Thailand',
+      description: 'A collection of 64 luxurious pool suites and villas on a pristine beach, offering a secluded and indulgent escape.',
+      price: 7000,
+      originalPrice: 8750,
+      discount: 20,
+      hotel: { name: 'Anantara Rasananda', description: '64 luxury pool villas on the beach' },
+      imageId: 'koh-phangan-villas',
+      flightOptions: [
+        { class: 'Economy', price: 1200, originalPrice: 1500, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 3600, originalPrice: 4500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
+    },
     // Maldives
     {
         id: '15',
         slug: 'anantara-dhigu-maldives-resort',
         name: 'Anantara Dhigu Maldives Resort',
         location: 'South Malé Atoll, Maldives',
-        description: 'Family-friendly overwater villas in the tranquil Indian Ocean, offering endless horizons and turquoise waters.',
+        description: 'Family-friendly overwater villas (110 villas) in the tranquil Indian Ocean, offering endless horizons and turquoise waters. Price range from $925-2887.',
         price: 9500,
         originalPrice: 11875,
         discount: 20,
@@ -177,7 +225,7 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         slug: 'anantara-kihavah-maldives-villas',
         name: 'Anantara Kihavah Maldives Villas',
         location: 'Baa Atoll, Maldives',
-        description: 'Located in a UNESCO Biosphere Reserve, with stunning overwater and beach villas with private pools and an underwater restaurant.',
+        description: 'Located in a UNESCO Biosphere Reserve, with 80 stunning overwater and beach villas with private pools and an underwater restaurant. Price from £5,222+.',
         price: 10500,
         originalPrice: 13125,
         discount: 20,
@@ -193,7 +241,7 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         slug: 'naladhu-private-island-maldives',
         name: 'Naladhu Private Island Maldives',
         location: 'South Malé Atoll, Maldives',
-        description: 'The ultimate exclusive retreat on a private island, complete with a personal butler for every guest.',
+        description: 'The ultimate exclusive retreat with 19 houses on a private island, complete with a personal butler for every guest.',
         price: 15500,
         originalPrice: 19375,
         discount: 20,
@@ -203,6 +251,22 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Economy', price: 1300, originalPrice: 1600, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ]
+    },
+    {
+      id: '18',
+      slug: 'anantara-veli-maldives-resort',
+      name: 'Anantara Veli Maldives Resort',
+      location: 'South Malé Atoll, Maldives',
+      description: 'An adults-only resort with 67 overwater bungalows, offering a romantic and serene escape. Price range from $748-1497.',
+      price: 9800,
+      originalPrice: 12250,
+      discount: 20,
+      hotel: { name: 'Anantara Veli', description: 'Adults-only overwater bungalows' },
+      imageId: 'maldives-veli',
+      flightOptions: [
+        { class: 'Economy', price: 1300, originalPrice: 1600, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
     },
     // Vietnam
     {
@@ -221,13 +285,29 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 3100, originalPrice: 3900, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ]
     },
+    {
+      id: '20',
+      slug: 'anantara-hoi-an-resort',
+      name: 'Anantara Hoi An Resort',
+      location: 'Hoi An, Vietnam',
+      description: 'A boutique resort on the Thu Bon River, offering a charming blend of French colonial style and Vietnamese tradition. Price range from $251-291.',
+      price: 5600,
+      originalPrice: 7000,
+      discount: 20,
+      hotel: { name: 'Anantara Hoi An', description: 'Riverside French-colonial charm' },
+      imageId: 'vietnam-hoi-an',
+      flightOptions: [
+        { class: 'Economy', price: 1020, originalPrice: 1275, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 3150, originalPrice: 3950, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
+    },
     // Cambodia
     {
         id: '22',
         slug: 'anantara-angkor-resort',
         name: 'Anantara Angkor Resort',
         location: 'Siem Reap, Cambodia',
-        description: 'A boutique luxury resort in Siem Reap, serving as the perfect gateway to the temples of Angkor Wat.',
+        description: 'A boutique luxury resort in Siem Reap, serving as the perfect gateway to the temples of Angkor Wat. Price range from $286-530.',
         price: 5000,
         originalPrice: 6250,
         discount: 20,
@@ -244,7 +324,7 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         slug: 'anantara-desaru-coast-resort-villas',
         name: 'Anantara Desaru Coast Resort & Villas',
         location: 'Desaru, Malaysia',
-        description: 'Coastal luxury with rooms and villas nestled in lush tropical gardens, perfect for leisure and family getaways.',
+        description: 'Coastal luxury with rooms and villas nestled in lush tropical gardens, perfect for leisure and family getaways. Price range from $287-692.',
         price: 5900,
         originalPrice: 7375,
         discount: 20,
@@ -261,7 +341,7 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         slug: 'anantara-peace-haven-tangalle-resort',
         name: 'Anantara Peace Haven Tangalle Resort',
         location: 'Tangalle, Sri Lanka',
-        description: 'A stunning clifftop resort with sweeping ocean views and a world-class Ayurveda spa.',
+        description: 'A stunning clifftop resort with sweeping ocean views and a world-class Ayurveda spa. Price range from $238-904+.',
         price: 6200,
         originalPrice: 7750,
         discount: 20,
@@ -294,7 +374,7 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         slug: 'anantara-uluwatu-bali-resort',
         name: 'Anantara Uluwatu Bali Resort',
         location: 'Bali, Indonesia',
-        description: 'An all-suite and villa cliffside resort in Uluwatu, a world-renowned surfing spot, offering dramatic views.',
+        description: 'An all-suite and villa cliffside resort in Uluwatu, a world-renowned surfing spot, offering dramatic views. Price range from $283-369.',
         price: 6400,
         originalPrice: 8000,
         discount: 20,
@@ -305,30 +385,30 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 3200, originalPrice: 4000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ]
     },
-    {
-        id: '29',
-        slug: 'anantara-seminyak-bali-resort',
-        name: 'Anantara Seminyak Bali Resort',
-        location: 'Bali, Indonesia',
-        description: 'Located on the famous Seminyak Beach, this luxurious all-suite resort is in the heart of a vibrant and bustling area.',
-        price: 6200,
-        originalPrice: 7750,
-        discount: 20,
-        hotel: { name: 'Anantara Seminyak', description: 'All-suite resort in vibrant Seminyak' },
-        imageId: 'indonesia-seminyak',
-        flightOptions: [
-            { class: 'Economy', price: 1050, originalPrice: 1312, features: ['Comfortable seating', 'In-flight meals'] },
-            { class: 'Business', price: 3200, originalPrice: 4000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-        ]
-    },
     // Middle East
     // UAE
+    {
+      id: '38',
+      slug: 'anantara-the-palm-dubai-resort',
+      name: 'Anantara The Palm Dubai Resort',
+      location: 'Dubai, UAE',
+      description: 'A luxurious Thai-style resort on the iconic Palm Jumeirah with over-water villas and a private beach. Price from $324+.',
+      price: 8500,
+      originalPrice: 10625,
+      discount: 20,
+      hotel: { name: 'Anantara The Palm Dubai', description: 'Thai-style over-water villas' },
+      imageId: 'uae-palm-dubai',
+      flightOptions: [
+        { class: 'Economy', price: 550, originalPrice: 687, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 2100, originalPrice: 2625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
+    },
     {
         id: '39',
         slug: 'qasr-al-sarab-desert-resort-by-anantara',
         name: 'Qasr Al Sarab Desert Resort by Anantara',
         location: 'Abu Dhabi, UAE',
-        description: 'The quintessential desert luxury experience, with camel riding across majestic dunes in the Empty Quarter.',
+        description: 'The quintessential desert luxury experience, with camel riding across majestic dunes in the Empty Quarter. Price range from $572-1023.',
         price: 8800,
         originalPrice: 11000,
         discount: 20,
@@ -339,13 +419,30 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 2100, originalPrice: 2625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ]
     },
+    // Qatar
+    {
+      id: '40',
+      slug: 'banana-island-resort-doha-by-anantara',
+      name: 'Banana Island Resort Doha by Anantara',
+      location: 'Doha, Qatar',
+      description: 'A crescent of golden beach and over-water villas on a private island paradise. Price range from $296-607.',
+      price: 7800,
+      originalPrice: 9750,
+      discount: 20,
+      hotel: { name: 'Banana Island Resort Doha', description: 'Private island with over-water villas' },
+      imageId: 'qatar-banana-island',
+      flightOptions: [
+        { class: 'Economy', price: 600, originalPrice: 750, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 2300, originalPrice: 2875, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
+    },
     // Oman
     {
         id: '41',
         slug: 'anantara-al-jabal-al-akhdar-resort',
         name: 'Anantara Al Jabal Al Akhdar Resort',
         location: 'Jabal Akhdar, Oman',
-        description: 'High-mountain luxury offering dramatic canyon views and a cool, serene climate.',
+        description: 'High-mountain luxury offering dramatic canyon views and a cool, serene climate. Price range from $680-2440.',
         price: 7600,
         originalPrice: 9500,
         discount: 20,
@@ -379,7 +476,7 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         slug: 'anantara-bazaruto-island-resort',
         name: 'Anantara Bazaruto Island Resort',
         location: 'Bazaruto Archipelago, Mozambique',
-        description: 'A private island resort within a protected marine reserve, offering pristine beaches and luxury villas. All-inclusive rates from $522.',
+        description: 'A private island resort within a protected marine reserve, offering pristine beaches and luxury villas. Price range from $1093-1827.',
         price: 9800,
         originalPrice: 12250,
         discount: 20,
@@ -390,13 +487,29 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 4800, originalPrice: 6000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ]
     },
+    {
+      id: '45',
+      slug: 'anantara-medjumbe-island-resort',
+      name: 'Anantara Medjumbe Island Resort',
+      location: 'Quirimbas Archipelago, Mozambique',
+      description: 'An intimate collection of 12 private pool villas on a remote island, offering the ultimate romantic escape.',
+      price: 11000,
+      originalPrice: 13750,
+      discount: 20,
+      hotel: { name: 'Anantara Medjumbe Island', description: '12 private pool villas on remote island' },
+      imageId: 'mozambique-medjumbe',
+      flightOptions: [
+        { class: 'Economy', price: 1400, originalPrice: 1750, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 5200, originalPrice: 6500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
+    },
     // Zambia
     {
         id: '46',
         slug: 'the-royal-livingstone-victoria-falls-zambia-hotel-by-anantara',
         name: 'The Royal Livingstone Hotel by Anantara',
         location: 'Victoria Falls, Zambia',
-        description: 'Colonial-style elegance on the riverfront, with resident wildlife and just steps from the magnificent Victoria Falls.',
+        description: 'Colonial-style elegance on the riverfront, with resident wildlife and just steps from the magnificent Victoria Falls. Price range from $647-1302.',
         price: 8000,
         originalPrice: 10000,
         discount: 20,
@@ -406,6 +519,23 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Economy', price: 1200, originalPrice: 1500, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 4500, originalPrice: 5625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ]
+    },
+    // Seychelles
+    {
+      id: '47',
+      slug: 'anantara-maia-seychelles-villas',
+      name: 'Anantara Maia Seychelles Villas',
+      location: 'Mahé, Seychelles',
+      description: 'Exclusive private villas with dedicated butlers, set on a pristine, secluded peninsula. Price range from $2102-2915+.',
+      price: 12500,
+      originalPrice: 15625,
+      discount: 20,
+      hotel: { name: 'Anantara Maia Seychelles', description: 'Private peninsula villas with butlers' },
+      imageId: 'seychelles-maia',
+      flightOptions: [
+        { class: 'Economy', price: 1250, originalPrice: 1562, features: ['Comfortable seating', 'In-flight meals'] },
+        { class: 'Business', price: 4700, originalPrice: 5875, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ]
     }
 ];
 

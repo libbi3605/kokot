@@ -21,19 +21,13 @@
     {
       "id": "chiang-mai-riverfront",
       "description": "Serene view of a resort by the Ping River in Chiang Mai, Thailand.",
-      "imageUrl": "https://images.unsplash.com/photo-1725335743532-61e4864e6f7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGlhbmdtYWklMjByaXZlcmZyb250fGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1725335743532-61e4864e6f7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGlhbmdtYWklMjByaXZlcmZyb250fGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "chiangmai riverfront"
-    },
-    {
-      "id": "thailand-koh-yao-yai",
-      "description": "An aerial view of the stunning limestone karsts and turquoise water of Koh Yao Yai, Thailand.",
-      "imageUrl": "https://images.unsplash.com/photo-1620755531988-349f506bd2d2?w=800&q=80",
-      "imageHint": "thailand island"
     },
     {
       "id": "golden-triangle-elephants",
       "description": "Elephants walking through a misty jungle at a sanctuary in the Golden Triangle region.",
-      "imageUrl": "https://images.unsplash.com/photo-1651774030820-947cf9d2455f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdW5nbGUlMjBlbGVwaGFudHN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651774030820-947cf9d2455f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdW5nbGUlMjBlbGVwaGFudHN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jungle elephants"
     },
     {
@@ -43,22 +37,34 @@
       "imageHint": "beach resort"
     },
     {
-      "id": "phuket-villas",
-      "description": "A private infinity pool villa overlooking the Andaman Sea in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb29sJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "pool villa"
-    },
-    {
       "id": "phuket-cove",
       "description": "A secluded, romantic cove with turquoise water and white sand in Phuket.",
       "imageUrl": "https://images.unsplash.com/photo-1759082105507-95d6cebbad87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZWNsdWRlZCUyMGNvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "secluded cove"
     },
     {
+      "id": "phuket-villas",
+      "description": "A private infinity pool villa overlooking the Andaman Sea in Phuket.",
+      "imageUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb29sJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "pool villa"
+    },
+    {
       "id": "koh-samui-bophut",
       "description": "Chic beachfront setting at Bophut beach on Koh Samui with sun loungers.",
       "imageUrl": "https://picsum.photos/seed/ksb1/1080/720",
       "imageHint": "bophut beach"
+    },
+    {
+      "id": "koh-samui-lawana",
+      "description": "A private pool villa at night, with warm lights and a view of the ocean, Koh Samui.",
+      "imageUrl": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=1080&q=80",
+      "imageHint": "private pool"
+    },
+    {
+      "id": "koh-phangan-villas",
+      "description": "Luxury pool villas nestled in the lush hillside of Koh Phangan, overlooking the sea.",
+      "imageUrl": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=1080&q=80",
+      "imageHint": "hillside villas"
     },
     {
       "id": "maldives-dhigu",
@@ -79,10 +85,22 @@
       "imageHint": "private island"
     },
     {
+      "id": "maldives-veli",
+      "description": "An overwater bungalow for two, with a private deck and direct lagoon access in the Maldives.",
+      "imageUrl": "https://images.unsplash.com/photo-1542352840-e2746c0514a3?w=1080&q=80",
+      "imageHint": "overwater bungalow"
+    },
+    {
       "id": "vietnam-quy-nhon",
       "description": "A serene seaside villa with a private infinity pool overlooking the ocean in Quy Nhon, Vietnam.",
       "imageUrl": "https://images.unsplash.com/photo-1610610822995-752bc7117dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWV0bmFtJTIwc2Vhc2lkZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "vietnam seaside"
+    },
+    {
+      "id": "vietnam-hoi-an",
+      "description": "A charming street in Hoi An, Vietnam, with yellow buildings and lanterns at dusk.",
+      "imageUrl": "https://images.unsplash.com/photo-1533908851737-243731a34125?w=1080&q=80",
+      "imageHint": "hoi an"
     },
     {
       "id": "cambodia-angkor",
@@ -115,16 +133,22 @@
       "imageHint": "bali cliffs"
     },
     {
-      "id": "indonesia-seminyak",
-      "description": "A vibrant beach club scene on Seminyak Beach, Bali, at sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1631204072284-103bb3b1de4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxpJTIwYmVhY2hjbHVifGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "bali beachclub"
+      "id": "uae-palm-dubai",
+      "description": "Over-water villas branching off the main resort on Palm Jumeirah, Dubai.",
+      "imageUrl": "https://images.unsplash.com/photo-1598952402924-2c099317b96e?w=1080&q=80",
+      "imageHint": "dubai palm"
     },
     {
       "id": "uae-qasr-al-sarab",
       "description": "The quintessential desert luxury experience, with camel riding across majestic dunes.",
       "imageUrl": "https://images.unsplash.com/photo-1641049950555-b379b0bb4f62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNlcnQlMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "desert resort"
+    },
+    {
+      "id": "qatar-banana-island",
+      "description": "An aerial view of the crescent-shaped Banana Island in Doha, Qatar, with over-water villas.",
+      "imageUrl": "https://images.unsplash.com/photo-1601777497148-de65780645c1?w=1080&q=80",
+      "imageHint": "doha island"
     },
     {
       "id": "oman-jabal-akhdar",
@@ -145,10 +169,22 @@
       "imageHint": "mozambique boat"
     },
     {
+      "id": "mozambique-medjumbe",
+      "description": "A secluded white sand beach with a single palm tree on Medjumbe Island, Mozambique.",
+      "imageUrl": "https://images.unsplash.com/photo-1540483862363-217469055890?w=1080&q=80",
+      "imageHint": "remote island"
+    },
+    {
       "id": "zambia-victoria-falls",
       "description": "The immense and powerful Victoria Falls on the Zambezi River, seen from the Zambian side.",
       "imageUrl": "https://images.unsplash.com/photo-1696652697930-6c9b0a91174c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2aWN0b3JpYSUyMGZhbGxzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "victoria falls"
+    },
+    {
+      "id": "seychelles-maia",
+      "description": "A private villa with an infinity pool overlooking the turquoise ocean in Seychelles.",
+      "imageUrl": "https://images.unsplash.com/photo-1528659613-5491r83495f?w=1080&q=80",
+      "imageHint": "seychelles villa"
     },
     {
       "id": "hero-background",
