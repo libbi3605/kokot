@@ -68,6 +68,16 @@ export function TravelStyleQuiz() {
   const [personalizedDiscount, setPersonalizedDiscount] = useState(0);
   const [error, setError] = useState<string | null>(null);
 
+  // CRITICAL FIX: This effect ensures that the component's internal answer state is cleared when the question changes.
+  useEffect(() => {
+    // When the question index changes, we explicitly clear the answer for the current question from the `answers` state object.
+    // This ensures no radio button is pre-selected when the question loads.
+    const newAnswers = { ...answers };
+    delete newAnswers[currentQuestionIndex + 1];
+    setAnswers(newAnswers);
+  }, [currentQuestionIndex]);
+
+
   const handleAnswer = (questionId: number, answerValue: string) => {
     setAnswers(prev => ({ ...prev, [questionId]: answerValue }));
   };
