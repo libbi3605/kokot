@@ -15,10 +15,11 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
+import { ThemeToggle } from '../theme-toggle';
 
 export function AppHeader() {
   return (
-    <header className="bg-background/30 backdrop-blur-lg fixed top-0 left-0 right-0 z-40 border-b border-primary/10">
+    <header className="bg-background/30 backdrop-blur-lg sticky top-0 left-0 right-0 z-40 border-b border-primary/10">
       <div className="container mx-auto px-4 flex items-center justify-between h-20">
         <Link href="/" className="flex items-center gap-2 group">
           <MountainSnow className="text-primary group-hover:animate-pulse" />
@@ -47,6 +48,7 @@ export function AppHeader() {
 
         {/* Desktop Auth Buttons */}
         <div className="hidden md:flex items-center gap-2">
+           <ThemeToggle />
           <Button variant="ghost" asChild>
             <Link href="/login">Log In</Link>
           </Button>
@@ -56,7 +58,8 @@ export function AppHeader() {
         </div>
 
         {/* Mobile Navigation */}
-        <div className="md:hidden">
+        <div className="md:hidden flex items-center gap-2">
+           <ThemeToggle />
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
