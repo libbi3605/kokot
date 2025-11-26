@@ -79,6 +79,9 @@ export function AppHeader() {
                     <SheetClose asChild>
                          <Link href="/#why-us" className="hover:text-primary transition-colors">Loyalty</Link>
                     </SheetClose>
+                    <SheetClose asChild>
+                         <Link href="/travel-style-quiz" className="hover:text-primary transition-colors">AI Travel Quiz</Link>
+                    </SheetClose>
                 </nav>
                 <div className="flex flex-col gap-2 mt-8">
                     <SheetClose asChild>
