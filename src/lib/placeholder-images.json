@@ -63,7 +63,7 @@
     {
       "id": "phuket-vacation-club",
       "description": "A family enjoying the large lagoon pool at a vacation club in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1596404575621-5887511bf44c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYW1pbHklMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1596404575621-5887511bf44c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYW1pbHklMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "family resort"
     },
     {
@@ -87,13 +87,13 @@
     {
       "id": "maldives-dhigu",
       "description": "A family walking on a wooden jetty towards their overwater villa in the Maldives.",
-      "imageUrl": "https://images.unsplash.com/photo-1646641678792-3298f941d55c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYWxkaXZlcyUyMGZhbWlseXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1646641678792-3298f941d55c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYWxkaXZlcyUyMGZhbWlseXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "maldives family"
     },
     {
       "id": "maldives-kihavah",
       "description": "An overwater villa in a UNESCO Biosphere Reserve in the Maldives, with crystal-clear water.",
-      "imageUrl": "https://images.unsplash.com/photo-1602572878641-973c1b8679e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYWxkaXZlcyUyMHVuZXNjb3xlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1602572878641-973c1b8679e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYWxkaXZlcyUyMHVuZXNjb3xlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "maldives unesco"
     },
     {
@@ -111,13 +111,13 @@
     {
       "id": "vietnam-quy-nhon",
       "description": "A serene seaside villa with a private infinity pool overlooking the ocean in Quy Nhon, Vietnam.",
-      "imageUrl": "https://images.unsplash.com/photo-1610610822995-752bc7117dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWV0bmFtJTIwc2Vhc2lkZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1610610822995-752bc7117dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWV0bmFtJTIwc2Vhc2lkZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "vietnam seaside"
     },
     {
       "id": "vietnam-hoi-an",
       "description": "Colorful lanterns lighting up the ancient town of Hoi An, Vietnam at night.",
-      "imageUrl": "https://images.unsplash.com/photo-1762236196189-21c965606ecb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxob2lhbiUyMHJpdmVyc2lkZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1762236196189-21c965606ecb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxob2lhbiUyMHJpdmVyc2lkZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "hoian riverside"
     },
     {
@@ -231,7 +231,7 @@
     {
       "id": "uae-qasr-al-sarab",
       "description": "A luxury resort resembling a fortress in the middle of the vast Liwa Desert dunes.",
-      "imageUrl": "https://images.unsplash.com/photo-1641049950555-b379b0bb4f62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNlcnQlMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1641049950555-b379b0bb4f62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNlcnQlMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "desert resort"
     },
     {
@@ -279,7 +279,7 @@
     {
       "id": "hero-background",
       "description": "A beautiful infinity pool overlooking a tropical ocean sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1542372147-975344855598?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjB0cmF2ZWx8ZW58MHx8fHwxNzYzOTk3NTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&h=1080&fit=crop",
       "imageHint": "luxury travel"
     },
     {
