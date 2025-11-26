@@ -134,6 +134,7 @@ export function TravelStyleQuiz() {
 
   const progress = ((currentQuestionIndex + 1) / questions.length) * 100;
   const currentQuestion = questions[currentQuestionIndex];
+  const isAnswerSelected = !!answers[currentQuestion.id];
 
   if (quizState === 'loading') {
     return (
@@ -218,11 +219,11 @@ export function TravelStyleQuiz() {
           </Button>
         ) : <div />}
         {currentQuestionIndex < questions.length - 1 ? (
-          <Button onClick={handleNext} disabled={!answers[currentQuestion.id]} size="lg">
+          <Button onClick={handleNext} disabled={!isAnswerSelected} size="lg">
             Next
           </Button>
         ) : (
-          <Button onClick={handleSubmit} disabled={!answers[currentQuestion.id]} size="lg">
+          <Button onClick={handleSubmit} disabled={!isAnswerSelected} size="lg">
             <Sparkles className="mr-2 h-5 w-5" />
             Get My AI Recommendations
           </Button>
