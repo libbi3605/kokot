@@ -8,6 +8,13 @@ export type FlightOption = {
   features: string[];
 };
 
+export type RoomOption = {
+  type: string;
+  priceModifier: number; // This will be an addition to the base price per night
+  description: string;
+};
+
+
 export type Destination = {
   id: string;
   slug: string;
@@ -21,6 +28,7 @@ export type Destination = {
   originalPrice: number; // Original Price for Hotel & Package
   discount: number;
   flightOptions: FlightOption[];
+  roomOptions: RoomOption[];
   image?: { imageUrl: string; description: string; imageHint: string };
 };
 
@@ -41,6 +49,11 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 950, originalPrice: 1200, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+      roomOptions: [
+        { type: 'Deluxe Room', priceModifier: 0, description: 'Standard luxury with city views.' },
+        { type: 'River View Suite', priceModifier: 150, description: 'Spacious suite with stunning river views.' },
+        { type: 'Family Suite', priceModifier: 250, description: 'Two-bedroom suite perfect for families.' },
       ]
     },
     {
@@ -57,6 +70,11 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 950, originalPrice: 1200, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+      roomOptions: [
+        { type: 'Premier Room', priceModifier: 0, description: 'Elegant room with city views.' },
+        { type: 'Kasara Club Room', priceModifier: 200, description: 'Exclusive club lounge access and benefits.' },
+        { type: 'One-Bedroom Suite', priceModifier: 400, description: 'Spacious living area and premium amenities.' },
       ]
     },
     {
@@ -73,6 +91,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 950, originalPrice: 1200, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat-seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+      roomOptions: [
+        { type: 'Dream Stateroom', priceModifier: 0, description: 'Luxurious cabin with full amenities.' },
+        { type: 'Grand Stateroom', priceModifier: 500, description: 'Larger cabin with private balcony.' },
       ]
     },
     {
@@ -89,6 +111,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 1050, originalPrice: 1300, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 3200, originalPrice: 4000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+      roomOptions: [
+        { type: 'Deluxe Garden View', priceModifier: 0, description: 'Comfortable room overlooking lush gardens.' },
+        { type: 'Kasara River View Suite', priceModifier: 300, description: 'Suite with river views and club benefits.' },
       ]
     },
     {
@@ -105,6 +131,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 1100, originalPrice: 1400, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 3500, originalPrice: 4400, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+      roomOptions: [
+        { type: 'Three Country View Suite', priceModifier: 0, description: 'Suite with views of three countries.' },
+        { type: 'Jungle Bubble Lodge', priceModifier: 1000, description: 'Unique transparent bubble for stargazing.' },
       ]
     },
     {
@@ -121,6 +151,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 980, originalPrice: 1225, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 2900, originalPrice: 3625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+       roomOptions: [
+        { type: 'Premium Garden View', priceModifier: 0, description: 'Spacious room with garden views.' },
+        { type: 'Lagoon Access Suite', priceModifier: 200, description: 'Direct access to the resort\'s lagoon pool.' },
       ]
     },
     {
@@ -137,6 +171,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 3000, originalPrice: 3800, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+       roomOptions: [
+        { type: 'Layan Suite', priceModifier: 0, description: 'Elegant suite with modern amenities.' },
+        { type: 'Beachfront Pool Villa', priceModifier: 500, description: 'Direct beach access and private pool.' },
       ]
     },
     {
@@ -153,6 +191,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 3000, originalPrice: 3800, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Pool Villa', priceModifier: 0, description: 'Luxurious villa with a private pool.' },
+            { type: 'Lagoon Pool Villa', priceModifier: 200, description: 'Villa with direct access to the lagoon.' },
         ]
     },
     {
@@ -169,6 +211,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 1150, originalPrice: 1450, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 3400, originalPrice: 4200, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Garden View Suite', priceModifier: 0, description: 'Elegant suite with lush garden views.' },
+            { type: 'Beachfront Pool Suite', priceModifier: 400, description: 'Direct beach access and a private plunge pool.' },
         ]
     },
     {
@@ -185,6 +231,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 1150, originalPrice: 1450, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 3400, originalPrice: 4200, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+      roomOptions: [
+        { type: 'Deluxe Lawana', priceModifier: 0, description: 'Spacious room with a large balcony.' },
+        { type: 'Anantara Pool Villa', priceModifier: 350, description: 'Private pool villa with luxury amenities.' },
       ]
     },
     {
@@ -201,6 +251,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 1200, originalPrice: 1500, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 3600, originalPrice: 4500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+       roomOptions: [
+        { type: 'Pool Suite', priceModifier: 0, description: 'Luxurious suite with a private plunge pool.' },
+        { type: 'Ocean Garden Pool Suite', priceModifier: 400, description: 'Direct beach access and a larger private pool.' },
       ]
     },
     // Maldives
@@ -218,6 +272,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 1300, originalPrice: 1600, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+         roomOptions: [
+            { type: 'Sunrise Over Water Villa', priceModifier: 0, description: 'Wake up to stunning sunrises over the lagoon.' },
+            { type: 'Sunset Pool Villa', priceModifier: 300, description: 'Private pool and perfect sunset views.' },
         ]
     },
     {
@@ -234,6 +292,11 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 1300, originalPrice: 1600, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Beach Pool Villa', priceModifier: 0, description: 'Private villa nestled on a pristine beach.' },
+            { type: 'Over Water Pool Villa', priceModifier: 500, description: 'Iconic villa with direct lagoon access.' },
+            { type: 'Underwater Residence', priceModifier: 20000, description: 'Sleep beneath the ocean surface.' },
         ]
     },
     {
@@ -250,6 +313,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 1300, originalPrice: 1600, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Ocean House', priceModifier: 0, description: 'Stunning house with private pool and ocean views.' },
+            { type: 'Two Bedroom Residence', priceModifier: 5000, description: 'Expansive residence for groups or families.' },
         ]
     },
     {
@@ -266,6 +333,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 1300, originalPrice: 1600, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+      roomOptions: [
+        { type: 'Over Water Bungalow', priceModifier: 0, description: 'Romantic bungalow with direct lagoon access.' },
+        { type: 'Superior Over Water Bungalow', priceModifier: 250, description: 'Extra space and premium location.' },
       ]
     },
     // Vietnam
@@ -283,6 +354,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 3100, originalPrice: 3900, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Ocean View Pool Villa', priceModifier: 0, description: 'Villa with ocean vistas and private pool.' },
+            { type: 'Beachfront Pool Villa', priceModifier: 300, description: 'Direct beach access and ultimate privacy.' },
         ]
     },
     {
@@ -299,6 +374,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 1020, originalPrice: 1275, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 3150, originalPrice: 3950, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+      roomOptions: [
+        { type: 'Deluxe Garden View Suite', priceModifier: 0, description: 'Suite with a balcony overlooking the gardens.' },
+        { type: 'Premium River View Suite', priceModifier: 150, description: 'Prime views of the Thu Bon River.' },
       ]
     },
     // Cambodia
@@ -316,6 +395,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 980, originalPrice: 1225, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 2900, originalPrice: 3625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Deluxe Suite', priceModifier: 0, description: 'Spacious and elegantly designed suite.' },
+            { type: 'Anantara Explorer Suite', priceModifier: 300, description: 'Includes a private driver for temple tours.' },
         ]
     },
     // Malaysia
@@ -333,6 +416,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 900, originalPrice: 1125, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Premier Lagoon View', priceModifier: 0, description: 'Room with views of the resort lagoon.' },
+            { type: 'Beachfront Residence', priceModifier: 1200, description: 'Multi-bedroom residence on the beach.' },
         ]
     },
     // Sri Lanka
@@ -350,6 +437,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 1100, originalPrice: 1375, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 3800, originalPrice: 4750, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Premier Ocean View', priceModifier: 0, description: 'Room with beautiful ocean vistas.' },
+            { type: 'Garden Pool Villa', priceModifier: 300, description: 'Private villa with its own garden and pool.' },
         ]
     },
     {
@@ -366,6 +457,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 1100, originalPrice: 1375, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 3800, originalPrice: 4750, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Lagoon View Room', priceModifier: 0, description: 'Views of the serene Kalu Ganga lagoon.' },
+            { type: 'Ocean View Pool Suite', priceModifier: 250, description: 'Suite with ocean views and a plunge pool.' },
         ]
     },
     // Indonesia
@@ -383,6 +478,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 1050, originalPrice: 1312, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 3200, originalPrice: 4000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Ocean View Suite', priceModifier: 0, description: 'Spacious suite with views of the Indian Ocean.' },
+            { type: 'Cliff Edge Oceanfront Suite', priceModifier: 200, description: 'Dramatic views from the edge of the cliff.' },
         ]
     },
     // Middle East
@@ -401,6 +500,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 550, originalPrice: 687, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 2100, originalPrice: 2625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+      roomOptions: [
+        { type: 'Premier Lagoon View', priceModifier: 0, description: 'Room with views over the resort\'s lagoons.' },
+        { type: 'Over Water Villa', priceModifier: 1000, description: 'Iconic villa suspended over the Arabian Gulf.' },
       ]
     },
     {
@@ -417,6 +520,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 550, originalPrice: 687, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 2100, originalPrice: 2625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Deluxe Garden Room', priceModifier: 0, description: 'Room with a private garden terrace.' },
+            { type: 'One Bedroom Pool Villa', priceModifier: 800, description: 'Expansive villa with a private plunge pool.' },
         ]
     },
     // Qatar
@@ -434,6 +541,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 600, originalPrice: 750, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 2300, originalPrice: 2875, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+      roomOptions: [
+        { type: 'Premier Sea View Room', priceModifier: 0, description: 'Room with stunning views of the Arabian Sea.' },
+        { type: 'Over Water Villa', priceModifier: 900, description: 'Spacious villa perched above the turquoise waters.' },
       ]
     },
     // Oman
@@ -451,6 +562,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 650, originalPrice: 812, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 2400, originalPrice: 3000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Canyon View Room', priceModifier: 0, description: 'Room with a balcony overlooking the canyon.' },
+            { type: 'Cliff Pool Villa', priceModifier: 1000, description: 'Private villa with a pool on the cliff edge.' },
         ]
     },
     {
@@ -467,6 +582,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 700, originalPrice: 875, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 2600, originalPrice: 3250, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Garden View Pool Villa', priceModifier: 0, description: 'Villa with a private garden and pool.' },
+            { type: 'Beach Pool Villa', priceModifier: 400, description: 'Direct beach access from your private villa.' },
         ]
     },
     // Africa
@@ -485,6 +604,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 1300, originalPrice: 1625, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 4800, originalPrice: 6000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Beach Villa', priceModifier: 0, description: 'Charming villa with direct access to the beach.' },
+            { type: 'Sea View Pool Villa', priceModifier: 500, description: 'Private pool and panoramic ocean views.' },
         ]
     },
     {
@@ -501,6 +624,9 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 1400, originalPrice: 1750, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 5200, originalPrice: 6500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+      roomOptions: [
+        { type: 'Beach Pool Villa', priceModifier: 0, description: 'The only room type, ensuring exclusivity and privacy.' },
       ]
     },
     // Zambia
@@ -518,6 +644,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         flightOptions: [
             { class: 'Economy', price: 1200, originalPrice: 1500, features: ['Comfortable seating', 'In-flight meals'] },
             { class: 'Business', price: 4500, originalPrice: 5625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+        ],
+        roomOptions: [
+            { type: 'Luxury King Room', priceModifier: 0, description: 'Elegant room with Victorian-style decor.' },
+            { type: 'Livingstone Suite', priceModifier: 600, description: 'Spacious suite with a separate lounge and river views.' },
         ]
     },
     // Seychelles
@@ -535,6 +665,10 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       flightOptions: [
         { class: 'Economy', price: 1250, originalPrice: 1562, features: ['Comfortable seating', 'In-flight meals'] },
         { class: 'Business', price: 4700, originalPrice: 5875, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
+      ],
+      roomOptions: [
+        { type: 'Ocean View Pool Villa', priceModifier: 0, description: 'Villa with stunning ocean views and private pool.' },
+        { type: 'Maia Signature Villa', priceModifier: 2000, description: 'Ultimate privacy and personalized service.' },
       ]
     }
 ];

@@ -2,16 +2,18 @@
 
 import { notFound, useParams } from 'next/navigation';
 import Image from 'next/image';
-import { getDestinationBySlug, type Destination, type FlightOption } from '@/lib/destinations';
+import { getDestinationBySlug, type Destination, type FlightOption, type RoomOption } from '@/lib/destinations';
 import { buttonVariants } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
-import { MapPin, Hotel, CalendarDays, BadgePercent, Plane } from 'lucide-react';
+import { MapPin, Hotel, CalendarDays, BadgePercent, Plane, Minus, Plus } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
 import { FlightOptions } from '@/components/flight-options';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useMemo } from 'react';
 import { Skeleton } from '@/components/ui/skeleton';
+import { RoomOptions } from '@/components/room-options';
+import { Button } from '@/components/ui/button';
 
 function DestinationPageSkeleton() {
   return (
@@ -63,20 +65,44 @@ export default function DestinationPage() {
   const [destination, setDestination] = useState<Destination | undefined>(undefined);
   const [loading, setLoading] = useState(true);
   
+  const [selectedFlight, setSelectedFlight] = useState<FlightOption | undefined>();
+  const [selectedRoom, setSelectedRoom] = useState<RoomOption | undefined>();
+  const [duration, setDuration] = useState(0);
+
+
   useEffect(() => {
     if (slug) {
       const dest = getDestinationBySlug(slug);
       setDestination(dest);
       if (dest) {
         setSelectedFlight(dest.flightOptions.find(f => f.class === 'Economy'));
+        setSelectedRoom(dest.roomOptions[0]);
+        setDuration(dest.itinerary.length - 1);
       }
     }
     setLoading(false);
   }, [slug]);
 
-  const [selectedFlight, setSelectedFlight] = useState<FlightOption | undefined>(
-    destination?.flightOptions.find(f => f.class === 'Economy')
-  );
+  const basePackagePrice = useMemo(() => {
+    if (!destination) return 0;
+    const nights = destination.itinerary.length - 1;
+    if (nights <= 0) return destination.price;
+    return destination.price / nights;
+  }, [destination]);
+
+  const totalPrice = useMemo(() => {
+    if (!destination || !selectedFlight || !selectedRoom) return 0;
+    const hotelPricePerNight = basePackagePrice + (selectedRoom.priceModifier || 0);
+    const totalHotelPrice = hotelPricePerNight * duration;
+    return totalHotelPrice + (selectedFlight?.price || 0);
+  }, [destination, selectedFlight, selectedRoom, duration, basePackagePrice]);
+  
+  const totalOriginalPrice = useMemo(() => {
+    if (!destination || !selectedFlight || !selectedRoom) return 0;
+    const originalHotelPricePerNight = (destination.originalPrice / (destination.itinerary.length - 1)) + (selectedRoom.priceModifier || 0);
+    const totalOriginalHotelPrice = originalHotelPricePerNight * duration;
+    return totalOriginalHotelPrice + (selectedFlight?.originalPrice || 0);
+  }, [destination, selectedFlight, selectedRoom, duration]);
 
 
   if (loading) {
@@ -87,8 +113,6 @@ export default function DestinationPage() {
     notFound();
   }
   
-  const totalPrice = destination.price + (selectedFlight?.price || 0);
-  const totalOriginalPrice = destination.originalPrice + (selectedFlight?.originalPrice || 0);
   const totalSavings = totalOriginalPrice - totalPrice;
 
   const formattedTotalPrice = new Intl.NumberFormat('en-US', {
@@ -141,11 +165,24 @@ export default function DestinationPage() {
             
             <Separator className="my-12 border-primary/20" />
             
-            <FlightOptions 
-              options={destination.flightOptions}
-              selected={selectedFlight!}
-              onSelect={setSelectedFlight}
-            />
+            {selectedRoom && (
+              <RoomOptions 
+                options={destination.roomOptions}
+                selected={selectedRoom}
+                onSelect={setSelectedRoom}
+                basePrice={basePackagePrice}
+              />
+            )}
+            
+            <Separator className="my-12 border-primary/20" />
+
+            {selectedFlight && (
+              <FlightOptions 
+                options={destination.flightOptions}
+                selected={selectedFlight}
+                onSelect={setSelectedFlight}
+              />
+            )}
             
             <Separator className="my-12 border-primary/20" />
 
@@ -176,12 +213,19 @@ export default function DestinationPage() {
                   <div>
                     <h4 className="font-semibold">{destination.hotel.name}</h4>
                     <p className="text-sm text-foreground/60">{destination.hotel.description}</p>
+                    <p className="text-sm font-bold text-primary/80 mt-1">{selectedRoom?.type}</p>
                   </div>
                 </div>
                 <Separator className="border-primary/10"/>
-                <div className="flex items-center">
-                  <CalendarDays className="w-5 h-5 mr-4 text-primary" />
-                  <p className="font-semibold">{destination.itinerary.length} Days / {destination.itinerary.length - 1} Nights</p>
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center">
+                    <CalendarDays className="w-5 h-5 mr-4 text-primary" />
+                    <p className="font-semibold">{duration + 1} Days / {duration} Nights</p>
+                  </div>
+                  <div className="flex items-center gap-1">
+                    <Button variant="outline" size="icon" className="h-8 w-8" onClick={() => setDuration(d => Math.max(1, d - 1))}><Minus className="h-4 w-4" /></Button>
+                    <Button variant="outline" size="icon" className="h-8 w-8" onClick={() => setDuration(d => d + 1)}><Plus className="h-4 w-4" /></Button>
+                  </div>
                 </div>
                 <Separator className="border-primary/10"/>
                  <div className="flex items-center">
@@ -195,9 +239,11 @@ export default function DestinationPage() {
                             <p className="text-sm text-foreground/60">Original Price</p>
                             <p className="font-semibold text-lg line-through text-foreground/70">{formattedTotalOriginalPrice}</p>
                         </div>
-                         <Badge variant="destructive" className="text-lg font-bold py-1 px-3 bg-primary text-primary-foreground border border-background/50">
+                         {totalSavings > 0 && totalOriginalPrice > 0 && (
+                          <Badge variant="destructive" className="text-lg font-bold py-1 px-3 bg-primary text-primary-foreground border border-background/50">
                             {Math.round((totalSavings / totalOriginalPrice) * 100)}% OFF
-                        </Badge>
+                          </Badge>
+                         )}
                     </div>
                      <div className="border-t border-primary/20 pt-3">
                         <p className="text-sm text-foreground/60">Your Special Price</p>
