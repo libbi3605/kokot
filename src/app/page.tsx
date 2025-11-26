@@ -8,6 +8,7 @@ import { DestinationCard } from '@/components/destination-card';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import placeholderData from '@/lib/placeholder-images.json';
+import { getExperiences } from '@/lib/experiences';
 
 
 export default function Home() {
@@ -22,32 +23,7 @@ export default function Home() {
     "Mozambique", "Zambia", "China", "India"
   ];
 
-  const experiences = [
-    {
-      id: 'experience-1',
-      title: 'Sailing with Dolphins in the Maldives',
-      description: 'Charter a private yacht and glide alongside playful dolphins as the sun sets over the Indian Ocean. A magical encounter in a breathtaking setting.',
-      imageId: 'maldives-dolphins',
-    },
-    {
-      id: 'experience-2',
-      title: 'Jungle Bubble Dome Escape in Thailand',
-      description: 'Spend a night under the stars in a transparent Jungle Bubble Dome, observing rescued elephants in their natural habitat from the comfort of your luxury suite.',
-      imageId: 'thailand-bubble-dome',
-    },
-    {
-      id: 'experience-3',
-      title: 'Desert Dining Under the Stars in Abu Dhabi',
-      description: 'Journey into the vast Empty Quarter desert for a private, torch-lit dinner. Experience authentic Bedouin hospitality and cuisine in a truly unforgettable location.',
-      imageId: 'uae-desert-dining',
-    },
-    {
-      id: 'experience-4',
-      title: 'Zambezi River Royal Livingstone Express',
-      description: 'Step aboard a restored steam train for a journey of vintage elegance. Enjoy fine dining as you travel along the Zambezi River, with views of the spray from Victoria Falls.',
-      imageId: 'zambia-train',
-    }
-  ];
+  const experiences = getExperiences();
 
   const whyUsFeatures = [
     {
@@ -141,7 +117,7 @@ export default function Home() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {experiences.map((exp) => {
-                const image = placeholderData.placeholderImages.find(p => p.id === exp.imageId);
+                const image = exp.image;
                 return (
                   <Card key={exp.id} className="group overflow-hidden relative">
                     {image && (
