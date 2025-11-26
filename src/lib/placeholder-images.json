@@ -33,25 +33,25 @@
     {
       "id": "golden-triangle-elephants",
       "description": "Elephants walking through a misty jungle at a sanctuary in the Golden Triangle region.",
-      "imageUrl": "https://images.unsplash.com/photo-1651774030820-947cf9d2455f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdW5nbGUlMjBlbGVwaGFudHN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651774030820-947cf9d2455f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdW5nbGUlMjBlbGVwaGFudHN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "jungle elephants"
     },
     {
       "id": "hua-hin-beach",
       "description": "A tranquil beach in Hua Hin, Thailand, with calm waters and a resort in the background.",
-      "imageUrl": "https://images.unsplash.com/photo-1540541338287-41700207dee6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWFjaCUyMHJlc29ydHxlbnwwfHx8fDE3NjM3MjI0MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1540541338287-41700207dee6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWFjaCUyMHJlc29ydHxlbnwwfHx8fDE3NjM3MjI0MTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "beach resort"
     },
     {
       "id": "phuket-villas",
       "description": "A private infinity pool villa overlooking the Andaman Sea in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb29sJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb29sJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "pool villa"
     },
     {
       "id": "phuket-cove",
       "description": "A secluded, romantic cove with turquoise water and white sand in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1759082105507-95d6cebbad87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZWNsdWRlZCUyMGNvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759082105507-95d6cebbad87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZWNsdWRlZCUyMGNvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "secluded cove"
     },
     {
@@ -63,7 +63,7 @@
     {
       "id": "phuket-vacation-club",
       "description": "A family enjoying the large lagoon pool at a vacation club in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1596404575621-5887511bf44c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYW1pbHklMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1596404575621-5887511bf44c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYW1pbHklMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "family resort"
     },
     {
@@ -75,7 +75,7 @@
     {
       "id": "koh-samui-lawana",
       "description": "A private plunge pool in a village-inspired resort on Chaweng Beach, Koh Samui.",
-      "imageUrl": "https://images.unsplash.com/photo-1654482278660-14a8cfd5589d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbHVuZ2UlMjBwb29sfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1654482278660-14a8cfd5589d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbHVuZ2UlMjBwb29sfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "plunge pool"
     },
     {
@@ -129,7 +129,7 @@
     {
       "id": "cambodia-angkor",
       "description": "The iconic Angkor Wat temple complex at sunrise in Siem Reap, Cambodia.",
-      "imageUrl": "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbmdrb3IlMjB3YXR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbmdrb3IlMjB3YXR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "angkor wat"
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "id": "uae-world-islands",
-      "description": "An aerial shot of the World Islands archipelago off the coast of Dubai.",
+      "description": "An exclusive island getaway within the iconic World Islands archipelago.",
       "imageUrl": "https://images.unsplash.com/photo-1721974302781-b9ee43c05552?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkdWJhaSUyMGlzbGFuZHN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "dubai islands"
     },
@@ -230,7 +230,7 @@
     },
     {
       "id": "uae-qasr-al-sarab",
-      "description": "A luxury resort resembling a fortress in the middle of the vast Liwa Desert dunes.",
+      "description": "The quintessential desert luxury experience, with camel riding across majestic dunes.",
       "imageUrl": "https://images.unsplash.com/photo-1641049950555-b379b0bb4f62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNlcnQlMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "desert resort"
     },
@@ -285,7 +285,7 @@
     {
       "id": "ai-quiz-background",
       "description": "A stylish collage of travel images including a map, passport, and exotic locations.",
-      "imageUrl": "https://images.unsplash.com/photo-1737251008549-326023f7aa3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBjb2xsYWdlfGVufDB8fHx8MTc2Mzc5NDczN3ww&ixlib.rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1737251008549-326023f7aa3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBjb2xsYWdlfGVufDB8fHx8MTc2Mzc5NDczN3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "travel collage"
     },
     {
