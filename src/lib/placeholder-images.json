@@ -57,7 +57,7 @@
     {
       "id": "phuket-residences",
       "description": "An ultra-luxurious residence with a panoramic infinity pool and ocean view in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1582762400139-74a4e056f5ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsdXh1cnklMjByZXNpZGVuY2V8ZW58MHx8fHwxNzYzNzUzNTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1582762400139-74a4e056f5ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsdXh1cnklMjByZXNpZGVuY2V8ZW58MHx8fHwxNzYzNzUzNTI2fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "luxury residence"
     },
     {
@@ -99,19 +99,19 @@
     {
       "id": "maldives-naladhu",
       "description": "An exclusive private villa with a pool opening directly onto a secluded white sand beach in the Maldives.",
-      "imageUrl": "https://images.unsplash.com/photo-1585911735226-1c39d1df845b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcml2YXRlJTIwaXNsYW5kfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1585911735226-1c39d1df845b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcml2YXRlJTIwaXNsYW5kfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "private island"
     },
     {
       "id": "maldives-veli",
       "description": "A couple enjoying the sunset from the deck of their luxurious overwater villa in an adults-only resort.",
-      "imageUrl": "https://images.unsplash.com/photo-1616913272576-448eaa7e41fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyb21hbmNlJTIwbWFsZGl2ZXN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1616913272576-448eaa7e41fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyb21hbmNlJTIwbWFsZGl2ZXN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "romance maldives"
     },
     {
       "id": "vietnam-quy-nhon",
       "description": "A serene seaside villa with a private infinity pool overlooking the ocean in Quy Nhon, Vietnam.",
-      "imageUrl": "https://images.unsplash.com/photo-1610610822995-752bc7117dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWV0bmFtJTIwc2Vhc2lkZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1610610822995-752bc7117dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWV0bmFtJTIwc2Vhc2lkZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "vietnam seaside"
     },
     {
@@ -123,13 +123,13 @@
     {
       "id": "vietnam-mui-ne",
       "description": "Dramatic red sand dunes against a blue sky in Mui Ne, Vietnam.",
-      "imageUrl": "https://images.unsplash.com/photo-1650556443811-4f515ca1b1f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzYW5kJTIwZHVuZXN8ZW58MHx8fHwxNzYzNjkyODE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1650556443811-4f515ca1b1f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzYW5kJTIwZHVuZXN8ZW58MHx8fHwxNzYzNjkyODE5fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "sand dunes"
     },
     {
       "id": "cambodia-angkor",
       "description": "The iconic Angkor Wat temple complex at sunrise in Siem Reap, Cambodia.",
-      "imageUrl": "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbmdrb3IlMjB3YXR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbmdrb3IlMjB3YXR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "angkor wat"
     },
     {
@@ -147,7 +147,7 @@
     {
       "id": "malaysia-desaru",
       "description": "A beautiful, sandy beach on the Desaru Coast of Malaysia with clear blue water.",
-      "imageUrl": "https://images.unsplash.com/photo-1670848030011-c6813c77bfd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWxheXNpYSUyMGNvYXN0fGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1670848030011-c6813c77bfd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWxheXNpYSUyMGNvYXN0fGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "malaysia coast"
     },
     {
@@ -165,13 +165,13 @@
     {
       "id": "indonesia-uluwatu",
       "description": "Surfers catching waves below the dramatic cliffs of Uluwatu, Bali.",
-      "imageUrl": "https://images.unsplash.com/photo-1697900122920-db03eda15e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxpJTIwY2xpZmZzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1697900122920-db03eda15e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxpJTIwY2xpZmZzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "bali cliffs"
     },
     {
       "id": "indonesia-seminyak",
       "description": "A vibrant beach club scene on Seminyak Beach, Bali, at sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1631204072284-103bb3b1de4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxpJTIwYmVhY2hjbHVifGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1631204072284-103bb3b1de4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxpJTIwYmVhY2hjbHVifGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "bali beachclub"
     },
     {
@@ -248,7 +248,7 @@
     },
     {
       "id": "seychelles-maia",
-      "description": "A private villa with an infinity pool nestled in the lush hillside of Mahé, Seychelles.",
+      "description": "Exquisite private hillside villas on Mahé island, offering unparalleled luxury and seclusion.",
       "imageUrl": "https://images.unsplash.com/photo-1570774942241-8faa08e179e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZXljaGVsbGVzJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "seychelles villa"
     },
