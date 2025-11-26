@@ -81,7 +81,7 @@
     {
       "id": "koh-phangan-villas",
       "description": "Luxury villa with an infinity pool overlooking a lush jungle and the sea in Koh Phangan.",
-      "imageUrl": "https://images.unsplash.com/photo-1580566196231-539dc2375ab2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqdW5nbGUlMjB2aWxsYXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1580566196231-539dc2375ab2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqdW5nbGUlMjB2aWxsYXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "jungle villa"
     },
     {
@@ -135,13 +135,13 @@
     {
       "id": "china-xishuangbanna",
       "description": "A traditional Dai-style pagoda surrounded by lush tropical rainforest in Xishuangbanna, China.",
-      "imageUrl": "https://images.unsplash.com/photo-1743094039463-e745823db1ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjaGluYSUyMHJhaW5mb3Jlc3R8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1743094039463-e745823db1ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjaGluYSUyMHJhaW5mb3Jlc3R8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "china rainforest"
     },
     {
       "id": "china-guiyang",
       "description": "Jiaxiu Tower, a historic landmark in Guiyang, China, illuminated at night over the Nanming River.",
-      "imageUrl": "https://images.unsplash.com/photo-1648694657869-7f234d39bd5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxndWl5YW5nJTIwY2l0eXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1648694657869-7f234d39bd5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxndWl5YW5nJTIwY2l0eXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "guiyang city"
     },
     {
@@ -153,19 +153,19 @@
     {
       "id": "sri-lanka-tangalle",
       "description": "A clifftop view of the Indian Ocean from a luxury resort in Tangalle, Sri Lanka.",
-      "imageUrl": "https://images.unsplash.com/photo-1762104197915-088ef89e3ecf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcmlsYW5rYSUyMGNsaWZmdG9wfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1762104197915-088ef89e3ecf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcmlsYW5rYSUyMGNsaWZmdG9wfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "srilanka clifftop"
     },
     {
       "id": "sri-lanka-kalutara",
       "description": "A view where the Kalu Ganga river meets the Indian Ocean in Kalutara, Sri Lanka.",
-      "imageUrl": "https://images.unsplash.com/photo-1709926474736-d11e0b3fbd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcmlsYW5rYSUyMHJpdmVyfGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1709926474736-d11e0b3fbd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcmlsYW5rYSUyMHJpdmVyfGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "srilanka river"
     },
     {
       "id": "indonesia-uluwatu",
       "description": "Surfers catching waves below the dramatic cliffs of Uluwatu, Bali.",
-      "imageUrl": "https://images.unsplash.com/photo-1697900122920-db03eda15e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxpJTIwY2xpZmZzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1697900122920-db03eda15e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxpJTIwY2xpZmZzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bali cliffs"
     },
     {
@@ -177,7 +177,7 @@
     {
       "id": "india-jaipur",
       "description": "The Hawa Mahal (Palace of Winds) in the Pink City of Jaipur, India.",
-      "imageUrl": "https://images.unsplash.com/photo-1620563204920-ea65cb792533?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxqYWlwdXIlMjBjaXR5fGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1620563204920-ea65cb792533?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxqYWlwdXIlMjBjaXR5fGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "jaipur city"
     },
     {
@@ -213,7 +213,7 @@
     {
       "id": "uae-the-palm",
       "description": "An aerial view of the Palm Jumeirah in Dubai, with overwater villas.",
-      "imageUrl": "https://images.unsplash.com/photo-1575538439014-1b8bc5fcaa1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkdWJhaSUyMHBhbG18ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1575538439014-1b8bc5fcaa1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkdWJhaSUyMHBhbG18ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "dubai palm"
     },
     {
@@ -273,7 +273,7 @@
     {
       "id": "zambia-victoria-falls",
       "description": "The immense and powerful Victoria Falls on the Zambezi River, seen from the Zambian side.",
-      "imageUrl": "https://images.unsplash.com/photo-1696652697930-6c9b0a91174c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2aWN0b3JpYSUyMGZhbGxzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1696652697930-6c9b0a91174c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2aWN0b3JpYSUyMGZhbGxzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "victoria falls"
     },
     {
@@ -285,31 +285,31 @@
     {
       "id": "ai-quiz-background",
       "description": "A stylish collage of travel images including a map, passport, and exotic locations.",
-      "imageUrl": "https://images.unsplash.com/photo-1737251008549-326023f7aa3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBjb2xsYWdlfGVufDB8fHx8MTc2Mzc5NDczN3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1737251008549-326023f7aa3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBjb2xsYWdlfGVufDB8fHx8MTc2Mzc5NDczN3ww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "travel collage"
     },
     {
       "id": "maldives-dolphins",
       "description": "Dolphins jumping out of the water next to a sailboat at sunset in the Maldives.",
-      "imageUrl": "https://images.unsplash.com/photo-1616883296837-339239845a71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWxkaXZlcyUyMGRvbHBoaW58ZW58MHx8fHwxNzYzOTk4MDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
       "imageHint": "maldives dolphins"
     },
     {
       "id": "thailand-bubble-dome",
       "description": "A transparent bubble dome hotel room in the middle of a lush jungle in Thailand, with elephants visible outside.",
-      "imageUrl": "https://images.unsplash.com/photo-1644055100232-5a3e1c667086?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxqdW5nbGUlMjBidWJibGUlMjBob3RlbHxlbnwwfHx8fDE3NjM5OTgwMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1542401886-65d27afda266?w=800&h=600&fit=crop",
       "imageHint": "jungle bubble"
     },
     {
       "id": "uae-desert-dining",
       "description": "An elegant dining table set up in the middle of the Abu Dhabi desert at night, lit by lanterns.",
-      "imageUrl": "https://images.unsplash.com/photo-1678909819079-a773e352b662?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkZXNlcnQlMjBkaW5pbmd8ZW58MHx8fHwxNzYzOTk4MDIxfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1551632786-de41ecbe17d3?w=800&h=600&fit=crop",
       "imageHint": "desert dining"
     },
     {
       "id": "zambia-train",
       "description": "A vintage steam train crossing a bridge over a river in Zambia at sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1707106029107-1601050a490f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx2aW50YWdlJTIwc3RlYW0lMjB0cmFpbnxlbnwwfHx8fDE3NjM5OTgwMjF8MA&ixlib.rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1590080876260-da0e5f2e2e10?w=800&h=600&fit=crop",
       "imageHint": "vintage train"
     }
   ]
