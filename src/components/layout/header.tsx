@@ -40,7 +40,7 @@ export function AppHeader() {
           </DropdownMenu>
 
           <Link href="/experiences" className="text-foreground/80 hover:text-primary transition-colors duration-300">Experiences</Link>
-          <Link href="/#loyalty" className="text-foreground/80 hover:text-primary transition-colors duration-300">Loyalty</Link>
+          <Link href="/#why-us" className="text-foreground/80 hover:text-primary transition-colors duration-300">Loyalty</Link>
           <Link href="/#private-jet" className="text-foreground/80 hover:text-primary transition-colors duration-300">Private Jet</Link>
           <Link href="/#contact" className="text-foreground/80 hover:text-primary transition-colors duration-300">Contact Us</Link>
         </nav>
@@ -77,7 +77,7 @@ export function AppHeader() {
                         <Link href="/experiences" className="hover:text-primary transition-colors">Experiences</Link>
                     </SheetClose>
                     <SheetClose asChild>
-                         <Link href="/#loyalty" className="hover:text-primary transition-colors">Loyalty</Link>
+                         <Link href="/#why-us" className="hover:text-primary transition-colors">Loyalty</Link>
                     </SheetClose>
                 </nav>
                 <div className="flex flex-col gap-2 mt-8">
