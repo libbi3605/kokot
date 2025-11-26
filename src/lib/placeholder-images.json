@@ -171,7 +171,7 @@
     {
       "id": "indonesia-seminyak",
       "description": "A vibrant beach club scene on Seminyak Beach, Bali, at sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1631204072284-103bb3b1de4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxpJTIwYmVhY2hjbHVifGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib.rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1631204072284-103bb3b1de4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxpJTIwYmVhY2hjbHVifGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "bali beachclub"
     },
     {
@@ -201,13 +201,13 @@
     {
       "id": "uae-al-sahel",
       "description": "A herd of gazelles in the savannah of the wildlife reserve on Sir Bani Yas Island.",
-      "imageUrl": "https://images.unsplash.com/photo-1731355776006-9567df865d94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzYWZhcmklMjB3aWxkbGlmZXxlbnwwfHx8fDE3NjM3OTQyOTh8MA&ixlib.rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1731355776006-9567df865d94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzYWZhcmklMjB3aWxkbGlmZXxlbnwwfHx8fDE3NjM3OTQyOTh8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "safari wildlife"
     },
     {
       "id": "uae-al-yamm",
       "description": "A beachfront villa overlooking a serene mangrove lagoon on Sir Bani Yas Island.",
-      "imageUrl": "https://images.unsplash.com/photo-1745873321269-0745b39e122c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiZWFjaGZyb250JTIwbWFuZ3JvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib.rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1745873321269-0745b39e122c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiZWFjaGZyb250JTIwbWFuZ3JvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "beachfront mangrove"
     },
     {
@@ -249,7 +249,7 @@
     {
       "id": "seychelles-maia",
       "description": "Exquisite private hillside villas on Mahé island, offering unparalleled luxury and seclusion.",
-      "imageUrl": "https://images.unsplash.com/photo-1570774942241-8faa08e179e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZXljaGVsbGVzJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib.rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1570774942241-8faa08e179e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZXljaGVsbGVzJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "seychelles villa"
     },
     {
@@ -267,7 +267,7 @@
     {
       "id": "mozambique-medjumbe",
       "description": "An aerial view of the tiny, remote Medjumbe Island with its white sand and surrounding coral reef.",
-      "imageUrl": "https://images.unsplash.com/photo-1605537964076-3cb0ea2ff329?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcml2YXRlJTIwaXNsYW5kfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605537964076-3cb0ea2ff329?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcml2YXRlJTIwaXNsYW5kfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "private island"
     },
     {
