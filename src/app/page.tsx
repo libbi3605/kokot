@@ -7,7 +7,7 @@ import { getDestinations } from '@/lib/destinations';
 import { Hero } from '@/components/hero';
 import { DestinationCard } from '@/components/destination-card';
 import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import placeholderData from '@/lib/placeholder-images.json';
 import { getExperiences } from '@/lib/experiences';
 
@@ -16,6 +16,7 @@ export default function Home() {
   const destinations = getDestinations();
   const featuredDestinations = destinations.slice(0, 3);
   const quizImage = placeholderData.placeholderImages.find(p => p.id === 'ai-quiz-background');
+  const experiences = getExperiences();
   
   const countries = [
     "Thailand", "Maldives", "Vietnam", "Cambodia",
@@ -115,38 +116,16 @@ export default function Home() {
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <Card className="group overflow-hidden relative">
-                  <img src='https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop' alt='Sailing with Dolphins in the Maldives' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
-                  <div className="relative flex flex-col justify-end h-96 p-8 text-white">
-                    <h3 className="font-headline text-3xl font-bold mb-2">Sailing with Dolphins in the Maldives</h3>
-                    <p className="text-foreground/80">Charter a private yacht and glide alongside playful dolphins as the sun sets over the Indian Ocean. A magical encounter in a breathtaking setting.</p>
-                  </div>
-                </Card>
-                <Card className="group overflow-hidden relative">
-                  <img src='https://images.unsplash.com/photo-1601362840424-6993d7a8cb43?w=800&h=600&fit=crop' alt='Jungle Bubble Dome Escape in Thailand' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
-                  <div className="relative flex flex-col justify-end h-96 p-8 text-white">
-                    <h3 className="font-headline text-3xl font-bold mb-2">Jungle Bubble Dome Escape in Thailand</h3>
-                    <p className="text-foreground/80">Spend a night under the stars in a transparent Jungle Bubble Dome, observing rescued elephants in their natural habitat from the comfort of your luxury suite.</p>
-                  </div>
-                </Card>
-                <Card className="group overflow-hidden relative">
-                  <img src='https://images.unsplash.com/photo-1596205282570-a73b52453655?w=800&h=600&fit=crop' alt='Desert Dining Under the Stars in Abu Dhabi' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
-                  <div className="relative flex flex-col justify-end h-96 p-8 text-white">
-                    <h3 className="font-headline text-3xl font-bold mb-2">Desert Dining Under the Stars in Abu Dhabi</h3>
-                    <p className="text-foreground/80">Journey into the vast Empty Quarter desert for a private, torch-lit dinner. Experience authentic Bedouin hospitality and cuisine in a truly unforgettable location.</p>
-                  </div>
-                </Card>
-                <Card className="group overflow-hidden relative">
-                  <img src='https://images.unsplash.com/photo-1596706240212-03bf4755109b?w=800&h=600&fit=crop' alt='Zambezi River Royal Livingstone Express' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
-                  <div className="relative flex flex-col justify-end h-96 p-8 text-white">
-                    <h3 className="font-headline text-3xl font-bold mb-2">Zambezi River Royal Livingstone Express</h3>
-                    <p className="text-foreground/80">Step aboard a restored steam train for a journey of vintage elegance. Enjoy fine dining as you travel along the Zambezi River, with views of the spray from Victoria Falls.</p>
-                  </div>
-                </Card>
+                {experiences.map((experience) => (
+                  <Card key={experience.id} className="flex flex-col">
+                    <CardHeader>
+                      <CardTitle className="font-headline text-2xl text-primary">{experience.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent className="flex-grow">
+                      <p className="text-foreground/70">{experience.description}</p>
+                    </CardContent>
+                  </Card>
+                ))}
             </div>
           </div>
         </section>
