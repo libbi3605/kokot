@@ -9,13 +9,13 @@
     {
       "id": "bangkok-hotel",
       "description": "Elegant interior of a luxury hotel lobby in Bangkok with Thai design elements.",
-      "imageUrl": "https://images.unsplash.com/photo-1639647564912-651e29b8e6ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5na29rJTIwaG90ZWx8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1639647564912-651e29b8e6ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5na29rJTIwaG90ZWx8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "bangkok hotel"
     },
     {
       "id": "chao-phraya-cruise",
       "description": "A traditional rice barge cruising on the Chao Phraya River with Bangkok's skyline in the background.",
-      "imageUrl": "https://images.unsplash.com/photo-1541491992134-8c208090ea97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cml2ZXIlMjBjcnVpc2V8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1541491992134-8c208090ea97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cml2ZXIlMjBjcnVpc2V8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "river cruise"
     },
     {
@@ -27,7 +27,7 @@
     {
       "id": "golden-triangle-elephants",
       "description": "Elephants walking through a misty jungle at a sanctuary in the Golden Triangle region.",
-      "imageUrl": "https://images.unsplash.com/photo-1651774030820-947cf9d2455f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdW5nbGUlMjBlbGVwaGFudHN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651774030820-947cf9d2455f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdW5nbGUlMjBlbGVwaGFudHN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "jungle elephants"
     },
     {
@@ -39,7 +39,7 @@
     {
       "id": "phuket-cove",
       "description": "A secluded, romantic cove with turquoise water and white sand in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1759082105507-95d6cebbad87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZWNsdWRlZCUyMGNvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759082105507-95d6cebbad87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZWNsdWRlZCUyMGNvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "secluded cove"
     },
     {
@@ -51,7 +51,7 @@
     {
       "id": "koh-samui-bophut",
       "description": "Chic beachfront setting at Bophut beach on Koh Samui with sun loungers.",
-      "imageUrl": "https://picsum.photos/seed/ksb1/1080/720",
+      "imageUrl": "https://images.unsplash.com/photo-1590533423348-7d5e4a52a32c?w=1080&q=80",
       "imageHint": "bophut beach"
     },
     {
