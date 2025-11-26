@@ -60,7 +60,7 @@ export default function ExperiencesPage() {
                 </div>
               </Card>
               <Card className="group overflow-hidden relative">
-                <img src='https://images.unsplash.com/photo-1542401886-65d27afda266?w=800&h=600&fit=crop' alt='Jungle Bubble Dome Escape in Thailand' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
+                <img src='https://images.unsplash.com/photo-1601362840424-6993d7a8cb43?w=800&h=600&fit=crop' alt='Jungle Bubble Dome Escape in Thailand' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
                 <div className="relative flex flex-col justify-end h-96 p-8 text-white">
                   <h3 className="font-headline text-3xl font-bold mb-2">Jungle Bubble Dome Escape in Thailand</h3>
@@ -68,7 +68,7 @@ export default function ExperiencesPage() {
                 </div>
               </Card>
               <Card className="group overflow-hidden relative">
-                <img src='https://images.unsplash.com/photo-1504674944938-7b39bad00d2a?w=800&h=600&fit=crop' alt='Desert Dining Under the Stars in Abu Dhabi' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
+                <img src='https://images.unsplash.com/photo-1596205282570-a73b52453655?w=800&h=600&fit=crop' alt='Desert Dining Under the Stars in Abu Dhabi' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
                 <div className="relative flex flex-col justify-end h-96 p-8 text-white">
                   <h3 className="font-headline text-3xl font-bold mb-2">Desert Dining Under the Stars in Abu Dhabi</h3>
@@ -76,7 +76,7 @@ export default function ExperiencesPage() {
                 </div>
               </Card>
               <Card className="group overflow-hidden relative">
-                <img src='https://images.unsplash.com/photo-1590080874186-cdaa01e78b09?w=800&h=600&fit=crop' alt='Zambezi River Royal Livingstone Express' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
+                <img src='https://images.unsplash.com/photo-1596706240212-03bf4755109b?w=800&h=600&fit=crop' alt='Zambezi River Royal Livingstone Express' style={{width: '100%', height: '384px', objectFit: 'cover'}} className="transition-transform duration-500 group-hover:scale-105" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
                 <div className="relative flex flex-col justify-end h-96 p-8 text-white">
                   <h3 className="font-headline text-3xl font-bold mb-2">Zambezi River Royal Livingstone Express</h3>
