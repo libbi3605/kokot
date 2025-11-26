@@ -10,6 +10,15 @@ interface DestinationCardProps {
   destination: Destination & { image?: { imageUrl: string; description: string; imageHint: string } };
 }
 
+// Hardcoded map for broken images as per user instruction
+const imageFixMap: { [key: string]: string } = {
+  '40': 'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&h=400&fit=crop', // qatar-banana-island
+  '47': 'https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600&h=400&fit=crop', // seychelles-maia
+  '48': 'https://images.unsplash.com/photo-1542314503-37ab922358d8?w=600&h=400&fit=crop', // oman-al-baleed
+  '45': 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop', // mozambique-medjumbe
+};
+
+
 export function DestinationCard({ destination }: DestinationCardProps) {
   // If a price is passed in via the destination prop (e.g., from the quiz), use it. Otherwise calculate.
   const economyFlight = destination.flightOptions.find(f => f.class === 'Economy')!;
@@ -35,19 +44,21 @@ export function DestinationCard({ destination }: DestinationCardProps) {
     currency: 'USD',
     minimumFractionDigits: 0,
   }).format(totalSavings);
+  
+  const imageUrl = imageFixMap[destination.id] || destination.image?.imageUrl;
 
 
   return (
     <Card className="flex flex-col overflow-hidden group transition-all duration-300 hover:shadow-primary/20 hover:border-primary/50 hover:-translate-y-2">
       <CardHeader className="p-0 relative">
         <div className="relative h-64 w-full">
-          {destination.image && (
+          {imageUrl && (
             <Image
-              src={destination.image.imageUrl}
-              alt={destination.image.description}
+              src={imageUrl}
+              alt={destination.image?.description || destination.name}
               fill
               className="object-cover transition-transform duration-500 group-hover:scale-105"
-              data-ai-hint={destination.image.imageHint}
+              data-ai-hint={destination.image?.imageHint || ''}
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             />
           )}
