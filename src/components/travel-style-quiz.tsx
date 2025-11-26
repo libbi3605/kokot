@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState } from 'react';
@@ -7,7 +8,7 @@ import { Button } from '@/components/ui/button';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Label } from '@/components/ui/label';
 import { Progress } from '@/components/ui/progress';
-import { Loader2, Sparkles, PartyPopper } from 'lucide-react';
+import { Loader2, Sparkles, PartyPopper, ChevronLeft } from 'lucide-react';
 import { DestinationCard } from './destination-card';
 import { Alert, AlertDescription, AlertTitle } from './ui/alert';
 
@@ -76,6 +77,12 @@ export function TravelStyleQuiz() {
       setCurrentQuestionIndex(prev => prev + 1);
     }
   };
+  
+  const handleBack = () => {
+    if (currentQuestionIndex > 0) {
+      setCurrentQuestionIndex(prev => prev - 1);
+    }
+  };
 
   const handleSubmit = async () => {
     setQuizState('loading');
@@ -107,9 +114,8 @@ export function TravelStyleQuiz() {
       setPersonalizedDiscount(totalDiscount);
 
       const discountedDestinations = destinations.map(dest => {
-          // Combine the original discount with the new personalized discount
-          const combinedDiscountPercentage = (1 - (1 - dest.discount / 100) * (1 - totalDiscount / 100)) * 100;
-          const newPrice = Math.round(dest.originalPrice * (1 - combinedDiscountPercentage / 100));
+          const originalPackagePrice = dest.price;
+          const newPrice = Math.round(originalPackagePrice * (1 - totalDiscount / 100));
           return {
               ...dest,
               price: newPrice, // This new price includes the AI quiz discount
@@ -204,7 +210,13 @@ export function TravelStyleQuiz() {
           ))}
         </RadioGroup>
       </div>
-      <div className="mt-12 flex justify-end">
+      <div className="mt-12 flex justify-between items-center">
+        {currentQuestionIndex > 0 ? (
+          <Button onClick={handleBack} size="lg" variant="outline">
+            <ChevronLeft className="mr-2 h-5 w-5" />
+            Back
+          </Button>
+        ) : <div />}
         {currentQuestionIndex < questions.length - 1 ? (
           <Button onClick={handleNext} disabled={!answers[currentQuestion.id]} size="lg">
             Next
