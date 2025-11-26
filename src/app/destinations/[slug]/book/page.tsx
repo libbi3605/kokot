@@ -2,11 +2,11 @@
 
 import { notFound, useRouter, useParams } from 'next/navigation';
 import Image from 'next/image';
-import { getDestinationBySlug, type Destination } from '@/lib/destinations';
+import { getDestinationBySlug, type Destination, type FlightOption, type RoomOption } from '@/lib/destinations';
 import { BookingForm } from '@/components/booking-form';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useMemo } from 'react';
 import { Skeleton } from '@/components/ui/skeleton';
 
 function BookingPageSkeleton() {
@@ -60,11 +60,21 @@ export default function BookingPage() {
   const slug = params.slug as string;
   const [destination, setDestination] = useState<Destination | undefined>(undefined);
   const [loading, setLoading] = useState(true);
+  
+  // NOTE: In a real app, these would come from query params or state management
+  const [duration, setDuration] = useState(0); 
+  const [selectedFlight, setSelectedFlight] = useState<FlightOption | undefined>();
+  const [selectedRoom, setSelectedRoom] = useState<RoomOption | undefined>();
 
   useEffect(() => {
     if (slug) {
       const dest = getDestinationBySlug(slug);
       setDestination(dest);
+      if (dest) {
+        setDuration(dest.itinerary.length - 1);
+        setSelectedFlight(dest.flightOptions.find(f => f.class === 'Economy'));
+        setSelectedRoom(dest.roomOptions[0]);
+      }
     }
     setLoading(false);
   }, [slug]);
@@ -75,6 +85,20 @@ export default function BookingPage() {
     console.log('Booking submitted for:', destination?.name);
     router.push(`/destinations/${slug}/book/confirmation`);
   };
+  
+  const basePackagePrice = useMemo(() => {
+    if (!destination) return 0;
+    const nights = destination.itinerary.length - 1;
+    if (nights <= 0) return destination.price;
+    return destination.price / nights;
+  }, [destination]);
+
+  const totalPrice = useMemo(() => {
+    if (!destination || !selectedFlight || !selectedRoom) return 0;
+    const hotelPricePerNight = basePackagePrice + (selectedRoom.priceModifier || 0);
+    const totalHotelPrice = hotelPricePerNight * duration;
+    return totalHotelPrice + (selectedFlight?.price || 0);
+  }, [destination, selectedFlight, selectedRoom, duration, basePackagePrice]);
   
   if (loading) {
     return <BookingPageSkeleton />;
@@ -88,7 +112,7 @@ export default function BookingPage() {
     style: 'currency',
     currency: 'USD',
     minimumFractionDigits: 0,
-  }).format(destination.price);
+  }).format(totalPrice);
 
   return (
     <div className="container mx-auto px-4 py-24">
@@ -134,7 +158,7 @@ export default function BookingPage() {
                 </CardDescription>
               </CardHeader>
               <CardContent>
-                <BookingForm onFormSubmit={handleBookingSubmit} />
+                <BookingForm onFormSubmit={handleBookingSubmit} totalPrice={totalPrice} />
               </CardContent>
             </Card>
           </div>

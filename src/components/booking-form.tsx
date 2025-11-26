@@ -3,7 +3,7 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useForm } from 'react-hook-form';
 import { z } from 'zod';
-import { CalendarIcon, Users, CreditCard, Sparkles } from 'lucide-react';
+import { CalendarIcon, Users, CreditCard, Sparkles, Percent } from 'lucide-react';
 import { format } from 'date-fns';
 
 import { Button } from '@/components/ui/button';
@@ -35,9 +35,10 @@ const defaultValues: Partial<BookingFormValues> = {
 
 interface BookingFormProps {
   onFormSubmit: () => void;
+  totalPrice: number;
 }
 
-export function BookingForm({ onFormSubmit }: BookingFormProps) {
+export function BookingForm({ onFormSubmit, totalPrice }: BookingFormProps) {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const form = useForm<BookingFormValues>({
     resolver: zodResolver(bookingFormSchema),
@@ -53,6 +54,16 @@ export function BookingForm({ onFormSubmit }: BookingFormProps) {
       setIsSubmitting(false);
     }, 1000);
   };
+
+  const depositAmount = totalPrice * 0.5;
+  const finalPriceWithDiscount = totalPrice * 0.95;
+  const depositAfterDiscount = finalPriceWithDiscount * 0.5;
+
+  const formattedDeposit = new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: 'USD',
+    minimumFractionDigits: 0,
+  }).format(depositAfterDiscount);
   
   return (
     <Form {...form}>
@@ -139,13 +150,15 @@ export function BookingForm({ onFormSubmit }: BookingFormProps) {
         <Separator className="border-primary/20" />
         
         <div className="space-y-4">
-            <div className="rounded-md border border-primary/50 bg-primary/10 p-4 text-center">
-                <h3 className="font-bold text-primary flex items-center justify-center gap-2"><Sparkles className='h-5 w-5'/> Special Offer!</h3>
-                <p className="text-sm text-primary/90 mt-1">Pay a secure deposit now and get an **additional 5% discount** on your booking!</p>
+            <div className="rounded-md border border-primary/50 bg-primary/10 p-4">
+                <h3 className="font-bold text-primary flex items-center justify-center gap-2 text-lg"><Sparkles className='h-5 w-5'/> Pay Now & Save!</h3>
+                <p className="text-sm text-primary/90 mt-2 text-center">
+                    Pay a 50% deposit today to lock in your price and receive an <strong className='font-bold'>additional 5% discount</strong> on the total package price!
+                </p>
             </div>
             <div>
                 <h3 className="text-lg font-medium">Payment Information</h3>
-                <p className="text-sm text-muted-foreground">Pay a deposit today to lock in your price and receive an extra discount.</p>
+                <p className="text-sm text-muted-foreground">You will be charged a 50% deposit today.</p>
             </div>
             <FormField
               control={form.control}
@@ -192,9 +205,24 @@ export function BookingForm({ onFormSubmit }: BookingFormProps) {
                 />
             </div>
         </div>
+        <div className="p-4 rounded-lg bg-card border border-primary/20 space-y-2">
+            <div className="flex justify-between items-center text-sm">
+                <p>Total Package Price</p>
+                <p>{new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 0 }).format(totalPrice)}</p>
+            </div>
+            <div className="flex justify-between items-center text-sm text-primary font-semibold">
+                <p className='flex items-center gap-1'><Percent className='h-4 w-4' /> Additional Discount (5%)</p>
+                <p>-{new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 0 }).format(totalPrice * 0.05)}</p>
+            </div>
+             <Separator className="border-primary/10"/>
+             <div className="flex justify-between items-center font-bold">
+                <p>New Total Price</p>
+                <p>{new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 0 }).format(finalPriceWithDiscount)}</p>
+            </div>
+        </div>
 
         <Button type="submit" className="w-full text-lg font-bold tracking-wider" size="lg" disabled={isSubmitting}>
-          {isSubmitting ? 'Reserving...' : 'Confirm & Pay Deposit'}
+          {isSubmitting ? 'Reserving...' : `Confirm & Pay 50% Deposit (${formattedDeposit})`}
         </Button>
       </form>
     </Form>
