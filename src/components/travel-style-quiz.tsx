@@ -67,16 +67,9 @@ export function TravelStyleQuiz() {
   const [recommendedDestinations, setRecommendedDestinations] = useState<Destination[]>([]);
   const [personalizedDiscount, setPersonalizedDiscount] = useState(0);
   const [error, setError] = useState<string | null>(null);
-  const [isAnswerSelected, setIsAnswerSelected] = useState(false);
-
-  useEffect(() => {
-    // Every time the question changes, check if an answer already exists.
-    setIsAnswerSelected(!!answers[questions[currentQuestionIndex].id]);
-  }, [currentQuestionIndex, answers]);
 
   const handleAnswer = (questionId: number, answerValue: string) => {
     setAnswers(prev => ({ ...prev, [questionId]: answerValue }));
-    setIsAnswerSelected(true);
   };
 
   const handleNext = () => {
@@ -142,6 +135,7 @@ export function TravelStyleQuiz() {
 
   const progress = ((currentQuestionIndex + 1) / questions.length) * 100;
   const currentQuestion = questions[currentQuestionIndex];
+  const isAnswerSelected = !!answers[currentQuestion.id];
 
   if (quizState === 'loading') {
     return (
@@ -205,7 +199,7 @@ export function TravelStyleQuiz() {
         </h2>
         <RadioGroup
           onValueChange={(value) => handleAnswer(currentQuestion.id, value)}
-          value={answers[currentQuestion.id]}
+          value={answers[currentQuestion.id] || ''}
           className="space-y-4"
         >
           {currentQuestion.options.map(option => (
