@@ -28,9 +28,9 @@ export function AppFooter() {
                 <div className="flex flex-col space-y-3 text-sm">
                     <Link href="/why-choose-us" className="text-foreground/80 hover:text-primary transition-colors">Our Difference</Link>
                     <Link href="/why-choose-us" className="text-foreground/80 hover:text-primary transition-colors">Our Story</Link>
-                    <Link href="#" className="text-foreground/80 hover:text-primary transition-colors">Press</Link>
-                    <Link href="#" className="text-foreground/80 hover:text-primary transition-colors">Blog</Link>
-                    <Link href="#" className="text-foreground/80 hover:text-primary transition-colors">Careers</Link>
+                    <Link href="/press" className="text-foreground/80 hover:text-primary transition-colors">Press</Link>
+                    <Link href="/blog" className="text-foreground/80 hover:text-primary transition-colors">Blog</Link>
+                    <Link href="/careers" className="text-foreground/80 hover:text-primary transition-colors">Careers</Link>
                 </div>
             </div>
 
