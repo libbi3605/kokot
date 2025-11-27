@@ -14,35 +14,6 @@ export type BlogPost = {
 
 const blogPostsData: Omit<BlogPost, 'image'>[] = [
   {
-    id: '1',
-    slug: 'ultimate-guide-maldives-all-inclusive-resorts',
-    title: 'The Ultimate Guide to All-Inclusive Luxury in the Maldives',
-    author: 'Elena Schmidt',
-    date: '2024-07-28',
-    imageId: 'blog-maldives-guide',
-    excerpt: 'Dreaming of overwater bungalows and turquoise waters? Discover why an all-inclusive package is the only way to experience the Maldives and how to choose the perfect resort for your escape.',
-    content: `
-<p class="lead">The Maldives. The name alone conjures images of pristine white-sand beaches, crystal-clear turquoise lagoons, and luxurious overwater villas. It's the pinnacle of tropical paradise, a destination that consistently tops bucket lists for honeymooners, families, and solo travelers alike. But to truly unlock the effortless bliss this island nation offers, there's one phrase you need to know: <strong>all-inclusive</strong>.</p>
-
-<h3 class="font-headline text-2xl font-bold mt-8 mb-4">Why All-Inclusive is a Game-Changer in the Maldives</h3>
-<p>Unlike other destinations where you might explore local towns for meals, Maldivian resorts are typically situated on their own private islands. This means all dining, activities, and amenities are resort-based. An all-inclusive package from Exotic Escapes simplifies your journey by bundling everything into one transparent price.</p>
-<ul class="list-disc list-inside space-y-2 my-4">
-    <li><strong>No Hidden Costs:</strong> From gourmet meals and premium beverages to water sports and excursions, your costs are covered. No surprise bills at checkout.</li>
-    <li><strong>Ultimate Convenience:</strong> Leave your wallet in the villa. Everything you need is at your fingertips, allowing you to fully immerse yourself in the experience.</li>
-    <li><strong>Curated Experiences:</strong> Our packages often include exclusive perks like sunset dolphin cruises, guided snorkeling tours, and complimentary spa treatments.</li>
-</ul>
-
-<h3 class="font-headline text-2xl font-bold mt-8 mb-4">Choosing Your Perfect Maldivian Haven</h3>
-<p>With over 150 resorts, picking the right one can be daunting. At Exotic Escapes, we've done the hard work for you, handpicking only the most exceptional properties. Consider what matters most to you:</p>
-<ul class="list-disc list-inside space-y-2 my-4">
-    <li><strong>For Romance:</strong> Resorts like Anantara Veli are adult-only, offering intimate settings and unparalleled privacy.</li>
-    <li><strong>For Families:</strong> Anantara Dhigu provides spacious family villas and a fantastic kids' club to keep everyone entertained.</li>
-    <li><strong>For Ultimate Luxury:</strong> The Anantara Kihavah Villas, located in a UNESCO Biosphere Reserve, offer an underwater restaurant and some of the most spectacular villas in the world.</li>
-</ul>
-<p class="mt-4">Ready to find your personal paradise? <a href="/destinations#maldives" class="text-primary underline">Explore our curated collection of Maldives packages</a> and let your journey begin. With direct flights from Germany and all details handled, your dream vacation is just a click away.</p>
-`,
-  },
-  {
     id: '2',
     slug: 'how-ai-is-revolutionizing-luxury-travel-planning',
     title: 'No More Guesswork: How AI is Crafting Your Dream Vacation',
