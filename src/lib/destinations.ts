@@ -198,26 +198,6 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         ]
     },
     {
-        id: '12',
-        slug: 'anantara-bophut-koh-samui-resort',
-        name: 'Anantara Bophut Koh Samui Resort',
-        location: 'Koh Samui, Thailand',
-        description: 'A chic beachfront resort offering a wide array of water sports and easy access to Fisherman\'s Village.',
-        price: 6500,
-        originalPrice: 8125,
-        discount: 20,
-        hotel: { name: 'Anantara Bophut', description: 'Chic resort with water sports' },
-        imageId: 'koh-samui-bophut',
-        flightOptions: [
-            { class: 'Economy', price: 1150, originalPrice: 1450, features: ['Comfortable seating', 'In-flight meals'] },
-            { class: 'Business', price: 3400, originalPrice: 4200, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-        ],
-        roomOptions: [
-            { type: 'Garden View Suite', priceModifier: 0, description: 'Elegant suite with lush garden views.' },
-            { type: 'Beachfront Pool Suite', priceModifier: 400, description: 'Direct beach access and a private plunge pool.' },
-        ]
-    },
-    {
       id: '13',
       slug: 'anantara-lawana-koh-samui-resort',
       name: 'Anantara Lawana Koh Samui Resort',
