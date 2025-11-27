@@ -30,6 +30,7 @@ export function AppHeader() {
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium">
           <Link href="/destinations" className="text-foreground/80 hover:text-primary transition-colors duration-300">Destinations</Link>
           <Link href="/experiences" className="text-foreground/80 hover:text-primary transition-colors duration-300">Experiences</Link>
+          <Link href="/compare" className="text-foreground/80 hover:text-primary transition-colors duration-300">Compare</Link>
           <Link href="/#why-us" className="text-foreground/80 hover:text-primary transition-colors duration-300">Loyalty</Link>
           <Link href="/travel-style-quiz" className="text-foreground/80 hover:text-primary transition-colors duration-300">AI Travel Quiz</Link>
         </nav>
@@ -66,6 +67,9 @@ export function AppHeader() {
                     </SheetClose>
                      <SheetClose asChild>
                         <Link href="/experiences" className="hover:text-primary transition-colors">Experiences</Link>
+                    </SheetClose>
+                     <SheetClose asChild>
+                        <Link href="/compare" className="hover:text-primary transition-colors">Compare</Link>
                     </SheetClose>
                     <SheetClose asChild>
                          <Link href="/#why-us" className="hover:text-primary transition-colors">Loyalty</Link>
