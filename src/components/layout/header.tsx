@@ -27,23 +27,11 @@ export function AppHeader() {
         </Link>
         
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
-          <DropdownMenu>
-            <DropdownMenuTrigger className="flex items-center gap-1 text-foreground/80 hover:text-primary transition-colors duration-300 outline-none">
-              Destinations <ChevronDown className="w-4 h-4" />
-            </DropdownMenuTrigger>
-            <DropdownMenuContent>
-              <DropdownMenuItem asChild><Link href="/destinations#thailand">Thailand</Link></DropdownMenuItem>
-              <DropdownMenuItem asChild><Link href="/destinations#maldives">Maldives</Link></DropdownMenuItem>
-              <DropdownMenuItem asChild><Link href="/destinations#uae">UAE</Link></DropdownMenuItem>
-              <DropdownMenuItem asChild><Link href="/destinations">All Destinations</Link></DropdownMenuItem>
-            </DropdownMenuContent>
-          </DropdownMenu>
-
+        <nav className="hidden md:flex items-center gap-8 text-sm font-medium">
+          <Link href="/destinations" className="text-foreground/80 hover:text-primary transition-colors duration-300">Destinations</Link>
           <Link href="/experiences" className="text-foreground/80 hover:text-primary transition-colors duration-300">Experiences</Link>
           <Link href="/#why-us" className="text-foreground/80 hover:text-primary transition-colors duration-300">Loyalty</Link>
-          <Link href="/#private-jet" className="text-foreground/80 hover:text-primary transition-colors duration-300">Private Jet</Link>
-          <Link href="/#contact" className="text-foreground/80 hover:text-primary transition-colors duration-300">Contact Us</Link>
+          <Link href="/travel-style-quiz" className="text-foreground/80 hover:text-primary transition-colors duration-300">AI Travel Quiz</Link>
         </nav>
 
         {/* Desktop Auth Buttons */}
@@ -107,5 +95,3 @@ export function AppHeader() {
     </header>
   );
 }
-
-    
