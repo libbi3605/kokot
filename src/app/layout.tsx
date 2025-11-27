@@ -5,6 +5,7 @@ import { AppHeader } from '@/components/layout/header';
 import { AppFooter } from '@/components/layout/footer';
 import { Toaster } from "@/components/ui/toaster"
 import { ThemeProvider } from '@/components/theme-provider';
+import { ComparisonProvider } from '@/context/comparison-context';
 
 export const metadata: Metadata = {
   title: 'Exotic Escapes | Luxury All-Inclusive Travel Packages',
@@ -28,12 +29,13 @@ export default function RootLayout({
         <ThemeProvider
             attribute="class"
             defaultTheme="dark"
-            disableTransitionOnChange
           >
-          <AppHeader />
-          <main className="flex-grow">{children}</main>
-          <AppFooter />
-          <Toaster />
+          <ComparisonProvider>
+            <AppHeader />
+            <main className="flex-grow">{children}</main>
+            <AppFooter />
+            <Toaster />
+          </ComparisonProvider>
         </ThemeProvider>
       </body>
     </html>

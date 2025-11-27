@@ -1,24 +1,30 @@
 
+'use client';
+
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Destination } from '@/lib/destinations';
 import { Card, CardContent, CardFooter, CardHeader } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { MapPin } from 'lucide-react';
+import { MapPin, Plus, Check } from 'lucide-react';
+import { useComparison } from '@/context/comparison-context';
+import { useToast } from '@/hooks/use-toast';
+import { cn } from '@/lib/utils';
 
 interface DestinationCardProps {
   destination: Destination & { image?: { imageUrl: string; description: string; imageHint: string } };
 }
 
-// Hardcoded map for broken images as per user instruction
-const imageFixMap: { [key: string]: string } = {
-  'anantara-maia-seychelles-villas': 'https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600&h=400&fit=crop',
-  'anantara-medjumbe-island-resort': 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop',
-};
+const imageFixMap: { [key: string]: string } = {};
 
 
 export function DestinationCard({ destination }: DestinationCardProps) {
+  const { comparisonList, addToCompare, removeFromCompare } = useComparison();
+  const { toast } = useToast();
+  
+  const isCompared = comparisonList.includes(destination.id);
+
   // If a price is passed in via the destination prop (e.g., from the quiz), use it. Otherwise calculate.
   const economyFlight = destination.flightOptions.find(f => f.class === 'Economy')!;
   const totalPrice = destination.price + economyFlight.price;
@@ -45,6 +51,20 @@ export function DestinationCard({ destination }: DestinationCardProps) {
   }).format(totalSavings);
   
   const imageUrl = imageFixMap[destination.slug] || destination.image?.imageUrl;
+
+  const handleCompareClick = () => {
+    if (isCompared) {
+      removeFromCompare(destination.id);
+      toast({ title: "Removed from Compare", description: `${destination.name} has been removed from your comparison list.` });
+    } else {
+      try {
+        addToCompare(destination.id);
+        toast({ title: "Added to Compare", description: `${destination.name} has been added to your comparison list.` });
+      } catch (error: any) {
+        toast({ variant: "destructive", title: "Comparison Limit Reached", description: error.message });
+      }
+    }
+  };
 
 
   return (
@@ -75,8 +95,8 @@ export function DestinationCard({ destination }: DestinationCardProps) {
         </div>
         <p className="text-sm text-foreground/70 line-clamp-3">{destination.description}</p>
       </CardContent>
-      <CardFooter className="p-6 pt-4 flex-wrap justify-between items-center bg-card border-t border-primary/10">
-        <div className='mb-4 md:mb-0'>
+      <CardFooter className="p-6 pt-4 flex-col items-start bg-card border-t border-primary/10">
+        <div className='w-full'>
           <p className='text-sm text-foreground/60'>All-inclusive from</p>
           <div className="flex items-baseline gap-2">
             <p className="font-bold text-3xl text-primary">{formattedPrice}</p>
@@ -84,9 +104,20 @@ export function DestinationCard({ destination }: DestinationCardProps) {
           </div>
           <p className="text-sm text-primary/80 font-bold">You save {formattedSavings}!</p>
         </div>
-        <Button asChild className='font-bold w-full md:w-auto'>
-          <Link href={`/destinations/${destination.slug}?price=${totalPrice}`}>View Package</Link>
-        </Button>
+        <div className="flex w-full gap-2 mt-4">
+            <Button asChild className='font-bold flex-grow'>
+              <Link href={`/destinations/${destination.slug}?price=${totalPrice}`}>View Package</Link>
+            </Button>
+            <Button
+                variant="outline"
+                size="icon"
+                onClick={handleCompareClick}
+                className={cn("border-primary/50 text-primary hover:bg-primary/10", isCompared && "bg-primary text-primary-foreground hover:bg-primary/90")}
+                aria-label={isCompared ? 'Remove from comparison' : 'Add to comparison'}
+            >
+                {isCompared ? <Check className="h-5 w-5" /> : <Plus className="h-5 w-5" />}
+            </Button>
+        </div>
       </CardFooter>
     </Card>
   );
