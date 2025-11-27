@@ -69,31 +69,6 @@ const blogPostsData: Omit<BlogPost, 'image'>[] = [
 `,
   },
   {
-    id: '3',
-    slug: 'first-timers-safari-guide-zambia',
-    title: 'Beyond the Big Five: A First-Timer\'s Safari Guide to Zambia',
-    author: 'Valerie Dubois',
-    date: '2024-07-15',
-    imageId: 'blog-zambia-safari',
-    excerpt: 'An African safari is the trip of a lifetime. Forget the crowds and discover Zambia, the hidden gem of authentic, water-based safaris and home to the spectacular Victoria Falls. Here’s what you need to know.',
-    content: `
-<p class="lead">When you picture an African safari, you might imagine dusty jeeps traversing the plains of the Serengeti. But what if we told you there’s a place where luxury meets raw wilderness, where you can watch elephants from a river cruise and stand in awe of one of the world's seven natural wonders? Welcome to Zambia.</p>
-
-<h3 class="font-headline text-2xl font-bold mt-8 mb-4">Why Choose Zambia for Your First Safari?</h3>
-<p>Zambia offers a more intimate and authentic safari experience compared to its more famous neighbors. It's the birthplace of the walking safari and renowned for its pristine national parks and water-based game viewing along the mighty Zambezi River.</p>
-<p class="mt-4">Our premier destination in Zambia, <a href="/destinations/the-royal-livingstone-victoria-falls-zambia-hotel-by-anantara" class="text-primary underline">The Royal Livingstone Hotel by Anantara</a>, places you directly on the banks of the Zambezi, just steps away from the magnificent Victoria Falls. Here, luxury isn't just about fine dining; it's about giraffes grazing on the hotel lawn as you sip your morning coffee.</p>
-
-<h3 class="font-headline text-2xl font-bold mt-8 mb-4">Must-Do Experiences in Zambia</h3>
-<ul class="list-disc list-inside space-y-2 my-4">
-    <li><strong>Victoria Falls:</strong> Known locally as "Mosi-oa-Tunya" (The Smoke that Thunders), the sheer scale and power of the falls are breathtaking. Our packages include unlimited access.</li>
-    <li>-<strong>Zambezi River Cruise:</strong> A sunset cruise is non-negotiable. Watch hippos, crocodiles, and elephants as you enjoy cocktails and canapés.</li>
-    <li><strong>Livingstone Island:</strong> For the truly adventurous, take a trip to the island on the lip of the falls and swim in Devil's Pool (seasonal), a natural infinity pool on the edge of the abyss.</li>
-    <li><strong>Game Drives:</strong> Explore Mosi-oa-Tunya National Park to spot rhinos, buffalo, and a rich array of birdlife.</li>
-</ul>
-<p class="mt-4">An Exotic Escapes package to Zambia handles all the complex logistics, from your international flights from Europe to the local transfers and curated tours. All you need to do is pack your binoculars and prepare for an adventure you will never forget. It’s the perfect blend of high-end comfort and untamed nature.</p>
-`,
-  },
-  {
     id: '4',
     slug: 'true-value-of-all-inclusive-luxury',
     title: 'The True Value of All-Inclusive: Why It\'s More Than Just Food and Drink',
@@ -117,61 +92,6 @@ const blogPostsData: Omit<BlogPost, 'image'>[] = [
 <p class="mt-4">You know the total cost of your trip before you leave home, making budgeting simple. This approach eliminates the risk of unexpected expenses and allows you to relax completely, knowing that there won't be a hefty bill waiting for you at checkout. This peace of mind is, for many, the greatest luxury of all.</p>
 
 <p class="mt-4">When you book with Exotic Escapes, you're not just buying a trip; you're investing in the freedom to enjoy every moment. <a href="/destinations" class="text-primary underline">Browse our destinations</a> and discover the profound difference of a truly all-inclusive luxury journey.</p>
-`,
-  },
-  {
-    id: '5',
-    slug: 'luxury-travel-packing-guide',
-    title: 'The Art of Packing: A Luxury Traveler’s Guide to a Stress-Free Getaway',
-    author: 'Sofia Rossi',
-    date: '2024-07-05',
-    imageId: 'blog-packing-tips',
-    excerpt: 'You’ve booked your dream trip. Now what to pack? Our guide helps you curate the perfect wardrobe for a luxury escape, blending style, comfort, and practicality for any destination.',
-    content: `
-<p class="lead">Packing for a luxury vacation is an art form. It's about curating a selection of items that are stylish, versatile, and practical, ensuring you're perfectly attired for every moment, from a casual beach breakfast to an elegant evening dinner. Here's our guide to packing smart for your next Exotic Escape.</p>
-
-<h3 class="font-headline text-2xl font-bold mt-8 mb-4">The Foundation: Quality over Quantity</h3>
-<p>The key to luxury packing is to focus on high-quality, versatile pieces. Choose fabrics that travel well and feel great against the skin, like linen, silk blends, and high-quality cotton.</p>
-<ul class="list-disc list-inside space-y-2 my-4">
-    <li><strong>Resort Wear:</strong> For beach destinations like the Maldives or Seychelles, pack stylish swimwear, elegant cover-ups (kaftans or linen shirts), and comfortable sandals.</li>
-    <li><strong>Evening Attire:</strong> Most of our partner resorts have a "smart casual" dress code for dinner. For men, this means tailored trousers or chinos and a collared shirt. For women, a chic sundress, a stylish jumpsuit, or a silk top with wide-leg trousers works perfectly.</li>
-    <li><strong>Adventure Gear:</strong> If your trip includes activities like a safari in Zambia or hiking in Oman, pack neutral-colored, lightweight clothing, comfortable walking shoes, and a hat.</li>
-</ul>
-
-<h3 class="font-headline text-2xl font-bold mt-8 mb-4">The Essentials You Can't Forget</h3>
-<p>Beyond clothing, a few key items will elevate your travel experience.</p>
-<ul class="list-disc list-inside space-y-2 my-4">
-    <li><strong>Travel Documents:</strong> Keep your passport, visa, and travel confirmations in a stylish travel wallet.</li>
-    <li>-<strong>Sun Protection:</strong> A high-quality, broad-spectrum sunscreen, a chic pair of sunglasses, and a wide-brimmed hat are non-negotiable.</li>
-    <li>-<strong>A Good Book:</strong> Whether by the pool or on a long flight, a captivating book is the perfect travel companion.</li>
-    <li><strong>Portable Charger:</strong> Keep your devices powered up to capture all those unforgettable moments.</li>
-</ul>
-<p class="mt-4">Remember, our all-inclusive packages mean you don't have to worry about packing basic toiletries, as our partner resorts provide premium amenities. With a well-packed bag, you'll arrive ready to relax, explore, and indulge from the moment you land. Happy travels!</p>
-`,
-  },
-  {
-    id: '6',
-    slug: 'why-germany-is-perfect-hub-for-exotic-travel',
-    title: 'From Berlin to Bangkok: Why Germany is the Perfect Hub for Global Travel',
-    author: 'Klaus Mueller',
-    date: '2024-06-28',
-    imageId: 'blog-german-traveler',
-    excerpt: 'With world-class airports and direct connections, travelers from Germany are perfectly positioned to explore the globe. Discover how Exotic Escapes leverages this advantage to offer seamless, all-inclusive journeys.',
-    content: `
-<p class="lead">For the discerning traveler based in Germany, the world is remarkably accessible. With major international hubs like Frankfurt (FRA), Munich (MUC), and Berlin (BER), you are perfectly positioned to embark on journeys to the most remote and beautiful corners of the globe with unparalleled convenience. At Exotic Escapes, we've built our entire model around this strategic advantage.</p>
-
-<h3 class="font-headline text-2xl font-bold mt-8 mb-4">The Advantage of German Hubs</h3>
-<p>German airports are renowned for their efficiency, connectivity, and premium services. This allows us to create travel packages that minimize layovers and maximize your vacation time.</p>
-<ul class="list-disc list-inside space-y-2 my-4">
-    <li><strong>Direct Flights:</strong> We specialize in packages that include direct or one-stop flights to destinations like the Maldives, Thailand, and the UAE, turning a long journey into a comfortable and seamless experience.</li>
-    <li><strong>Lufthansa & Star Alliance:</strong> Leveraging our partnerships, we offer premium cabin experiences, lounge access, and streamlined connections, starting your luxury vacation before you even arrive.</li>
-    <li><strong>European Reach:</strong> While we are a German company, we extend our services to major nearby hubs like Vienna, Zurich, and Amsterdam, providing the same level of seamless service to our neighbors.</li>
-</ul>
-
-<h3 class="font-headline text-2xl font-bold mt-8 mb-4">A Truly End-to-End Service</h3>
-<p>Our commitment is to provide a complete "door-to-paradise" service. When you book an all-inclusive package with us, your journey from Germany is an integral part of the luxury experience. We handle the flight logistics, the airport transfers, and ensure every connection is smooth. You don't have to worry about coordinating different bookings or managing tight layovers.</p>
-
-<p class="mt-4">From your home in Europe to a private villa in the Seychelles, the journey should be as relaxing and enjoyable as the destination itself. That's the promise of Exotic Escapes. <a href="/" class="text-primary underline">Start planning your next adventure</a> and experience the difference of a journey perfected from the start.</p>
 `,
   },
 ];
