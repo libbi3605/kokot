@@ -23,8 +23,7 @@ const imageFixMap: { [key: string]: string } = {
   'anantara-medjumbe-island-resort': 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop',
   'anantara-veli-maldives-resort': 'https://images.unsplash.com/photo-1517431969055-62127e77a29e?w=600&h=400&fit=crop',
   'anantara-quy-nhon-villas': '/images/anantara-quy-nhon-villas.jpg',
-  'anantara-layan-phuket-resort': 'https://images.unsplash.com/photo-1549294413-55931c3c54a9?w=600&h=400&fit=crop',
-  'anantara-desaru-coast-resort-villas': '/images/anantara-desaru-coast-resort-villas.jpg'
+  'anantara-layan-phuket-resort': 'https://images.unsplash.com/photo-1549294413-55931c3c54a9?w=600&h=400&fit=crop'
 };
 
 function DestinationPageSkeleton() {

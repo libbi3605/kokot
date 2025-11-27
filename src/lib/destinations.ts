@@ -98,26 +98,6 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       ]
     },
     {
-      id: '4',
-      slug: 'anantara-chiang-mai-resort',
-      name: 'Anantara Chiang Mai Resort',
-      location: 'Chiang Mai, Thailand',
-      description: 'A central riverfront resort with 86 rooms perfect for historic and culinary adventures in Northern Thailand. Price range from $409-1095.',
-      price: 5500,
-      originalPrice: 6875,
-      discount: 20,
-      hotel: { name: 'Anantara Chiang Mai', description: 'Central riverfront luxury' },
-      imageId: 'chiang-mai-riverfront',
-      flightOptions: [
-        { class: 'Economy', price: 1050, originalPrice: 1300, features: ['Comfortable seating', 'In-flight meals'] },
-        { class: 'Business', price: 3200, originalPrice: 4000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-      ],
-      roomOptions: [
-        { type: 'Deluxe Garden View', priceModifier: 0, description: 'Comfortable room overlooking lush gardens.' },
-        { type: 'Kasara River View Suite', priceModifier: 300, description: 'Suite with river views and club benefits.' },
-      ]
-    },
-    {
       id: '5',
       slug: 'anantara-golden-triangle-elephant-camp',
       name: 'Anantara Golden Triangle Elephant Camp & Resort',
@@ -279,26 +259,6 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { type: 'Two Bedroom Residence', priceModifier: 5000, description: 'Expansive residence for groups or families.' },
         ]
     },
-    {
-      id: '18',
-      slug: 'anantara-veli-maldives-resort',
-      name: 'Anantara Veli Maldives Resort',
-      location: 'South Malé Atoll, Maldives',
-      description: 'An adults-only resort with 67 overwater bungalows, offering a romantic and serene escape. Price range from $748-1497.',
-      price: 9800,
-      originalPrice: 12250,
-      discount: 20,
-      hotel: { name: 'Anantara Veli', description: 'Adults-only overwater bungalows' },
-      imageId: 'maldives-veli',
-      flightOptions: [
-        { class: 'Economy', price: 1300, originalPrice: 1600, features: ['Comfortable seating', 'In-flight meals'] },
-        { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-      ],
-      roomOptions: [
-        { type: 'Over Water Bungalow', priceModifier: 0, description: 'Romantic bungalow with direct lagoon access.' },
-        { type: 'Superior Over Water Bungalow', priceModifier: 250, description: 'Extra space and premium location.' },
-      ]
-    },
     // Vietnam
     {
         id: '19',
@@ -359,27 +319,6 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         roomOptions: [
             { type: 'Deluxe Suite', priceModifier: 0, description: 'Spacious and elegantly designed suite.' },
             { type: 'Anantara Explorer Suite', priceModifier: 300, description: 'Includes a private driver for temple tours.' },
-        ]
-    },
-    // Malaysia
-    {
-        id: '25',
-        slug: 'anantara-desaru-coast-resort-villas',
-        name: 'Anantara Desaru Coast Resort & Villas',
-        location: 'Desaru, Malaysia',
-        description: 'Coastal luxury with rooms and villas nestled in lush tropical gardens, perfect for leisure and family getaways. Price range from $287-692.',
-        price: 5900,
-        originalPrice: 7375,
-        discount: 20,
-        hotel: { name: 'Anantara Desaru Coast', description: 'Coastal luxury in tropical gardens' },
-        imageId: 'malaysia-desaru',
-        flightOptions: [
-            { class: 'Economy', price: 900, originalPrice: 1125, features: ['Comfortable seating', 'In-flight meals'] },
-            { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-        ],
-        roomOptions: [
-            { type: 'Premier Lagoon View', priceModifier: 0, description: 'Room with views of the resort lagoon.' },
-            { type: 'Beachfront Residence', priceModifier: 1200, description: 'Multi-bedroom residence on the beach.' },
         ]
     },
     // Sri Lanka
@@ -466,27 +405,6 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { type: 'One Bedroom Pool Villa', priceModifier: 800, description: 'Expansive villa with a private plunge pool.' },
         ]
     },
-    // Qatar
-    {
-      id: '40',
-      slug: 'banana-island-resort-doha-by-anantara',
-      name: 'Banana Island Resort Doha by Anantara',
-      location: 'Doha, Qatar',
-      description: 'A crescent of golden beach and over-water villas on a private island paradise. Price range from $296-607.',
-      price: 7800,
-      originalPrice: 9750,
-      discount: 20,
-      hotel: { name: 'Banana Island Resort Doha', description: 'Private island with over-water villas' },
-      imageId: 'qatar-banana-island',
-      flightOptions: [
-        { class: 'Economy', price: 600, originalPrice: 750, features: ['Comfortable seating', 'In-flight meals'] },
-        { class: 'Business', price: 2300, originalPrice: 2875, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-      ],
-      roomOptions: [
-        { type: 'Premier Sea View Room', priceModifier: 0, description: 'Room with stunning views of the Arabian Sea.' },
-        { type: 'Over Water Villa', priceModifier: 900, description: 'Spacious villa perched above the turquoise waters.' },
-      ]
-    },
     // Oman
     {
         id: '41',
@@ -506,26 +424,6 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         roomOptions: [
             { type: 'Canyon View Room', priceModifier: 0, description: 'Room with a balcony overlooking the canyon.' },
             { type: 'Cliff Pool Villa', priceModifier: 1000, description: 'Private villa with a pool on the cliff edge.' },
-        ]
-    },
-    {
-        id: '48',
-        slug: 'al-baleed-resort-salalah-by-anantara',
-        name: 'Al Baleed Resort Salalah by Anantara',
-        location: 'Salalah, Oman',
-        description: 'A beachfront oasis with private pool villas and a spa renowned for its frankincense rituals.',
-        price: 7300,
-        originalPrice: 9125,
-        discount: 20,
-        hotel: { name: 'Al Baleed Resort Salalah', description: 'Pool villas with frankincense spa' },
-        imageId: 'oman-salalah',
-        flightOptions: [
-            { class: 'Economy', price: 700, originalPrice: 875, features: ['Comfortable seating', 'In-flight meals'] },
-            { class: 'Business', price: 2600, originalPrice: 3250, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-        ],
-        roomOptions: [
-            { type: 'Garden View Pool Villa', priceModifier: 0, description: 'Villa with a private garden and pool.' },
-            { type: 'Beach Pool Villa', priceModifier: 400, description: 'Direct beach access from your private villa.' },
         ]
     },
     // Africa
@@ -630,7 +528,7 @@ const itineraries: { [key: string]: { day: number; title: string; description: s
   ],
   '5': [
     { day: 1, title: 'Arrival & Jungle Welcome', description: 'Settle into your luxurious room and enjoy the stunning views of three countries.' },
-    { day: 2, title: 'Walking with Giants', description: 'Join the elephants and their mahouts for a walk through the jungle, learning about their lives.' },
+    { day: 2, title: 'Walking with Giants', description: 'Join the elephants and their mahouts for a walk through the jungle, a lesson in conservation and their lives.' },
     { day: 3, title: 'Golden Triangle Discovery', description: 'Take a longtail boat trip along the Mekong River to where Thailand, Myanmar, and Laos meet.' },
     { day: 4, title: 'Spa & Relaxation', description: 'Indulge in a traditional Thai spa treatment and relax by the infinity pool.' },
     { day: 5, title: 'Departure', description: 'Enjoy a final breakfast before your journey onwards.' }
