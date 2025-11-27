@@ -158,26 +158,6 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
       ]
     },
     {
-      id: '7',
-      slug: 'anantara-layan-phuket-resort',
-      name: 'Anantara Layan Phuket Resort',
-      location: 'Phuket, Thailand',
-      description: 'A tranquil hideaway on a secluded cove with luxurious pool villas and stunning Andaman Sea views.',
-      price: 7200,
-      originalPrice: 9000,
-      discount: 20,
-      hotel: { name: 'Anantara Layan Phuket', description: 'Secluded cove with pool villas' },
-      imageId: 'phuket-cove',
-      flightOptions: [
-        { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
-        { class: 'Business', price: 3000, originalPrice: 3800, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-      ],
-       roomOptions: [
-        { type: 'Layan Suite', priceModifier: 0, description: 'Elegant suite with modern amenities.' },
-        { type: 'Beachfront Pool Villa', priceModifier: 500, description: 'Direct beach access and private pool.' },
-      ]
-    },
-    {
         id: '8',
         slug: 'anantara-mai-khao-phuket-villas',
         name: 'Anantara Mai Khao Phuket Villas',
@@ -466,26 +446,6 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
     },
     // Middle East
     // UAE
-    {
-      id: '38',
-      slug: 'anantara-the-palm-dubai-resort',
-      name: 'Anantara The Palm Dubai Resort',
-      location: 'Dubai, UAE',
-      description: 'A luxurious Thai-style resort on the iconic Palm Jumeirah with over-water villas and a private beach. Price from $324+.',
-      price: 8500,
-      originalPrice: 10625,
-      discount: 20,
-      hotel: { name: 'Anantara The Palm Dubai', description: 'Thai-style over-water villas' },
-      imageId: 'uae-palm-dubai',
-      flightOptions: [
-        { class: 'Economy', price: 550, originalPrice: 687, features: ['Comfortable seating', 'In-flight meals'] },
-        { class: 'Business', price: 2100, originalPrice: 2625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-      ],
-      roomOptions: [
-        { type: 'Premier Lagoon View', priceModifier: 0, description: 'Room with views over the resort\'s lagoons.' },
-        { type: 'Over Water Villa', priceModifier: 1000, description: 'Iconic villa suspended over the Arabian Gulf.' },
-      ]
-    },
     {
         id: '39',
         slug: 'qasr-al-sarab-desert-resort-by-anantara',
