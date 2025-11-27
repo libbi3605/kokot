@@ -33,6 +33,7 @@ export function AppHeader() {
           <Link href="/compare" className="text-foreground/80 hover:text-primary transition-colors duration-300">Compare</Link>
           <Link href="/#why-us" className="text-foreground/80 hover:text-primary transition-colors duration-300">Loyalty</Link>
           <Link href="/travel-style-quiz" className="text-foreground/80 hover:text-primary transition-colors duration-300">AI Travel Quiz</Link>
+          <Link href="/faq" className="text-foreground/80 hover:text-primary transition-colors duration-300">FAQ</Link>
         </nav>
 
         {/* Desktop Auth Buttons */}
@@ -76,6 +77,9 @@ export function AppHeader() {
                     </SheetClose>
                     <SheetClose asChild>
                          <Link href="/travel-style-quiz" className="hover:text-primary transition-colors">AI Travel Quiz</Link>
+                    </SheetClose>
+                    <SheetClose asChild>
+                         <Link href="/faq" className="hover:text-primary transition-colors">FAQ</Link>
                     </SheetClose>
                 </nav>
                 <div className="flex flex-col gap-2 mt-8">
