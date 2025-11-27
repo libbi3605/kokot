@@ -7,7 +7,7 @@ import type { Destination } from '@/lib/destinations';
 import { Card, CardContent, CardFooter, CardHeader } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { MapPin, Plus, Check } from 'lucide-react';
+import { MapPin, Plus, Check, BadgeCheck } from 'lucide-react';
 import { useComparison } from '@/context/comparison-context';
 import { useToast } from '@/hooks/use-toast';
 import { cn } from '@/lib/utils';
@@ -89,9 +89,13 @@ export function DestinationCard({ destination }: DestinationCardProps) {
       </CardHeader>
       <CardContent className="flex-grow p-6 z-10 bg-card">
         <h3 className="font-headline text-2xl mb-2 text-primary">{destination.name}</h3>
-        <div className="flex items-center text-foreground/60 mb-4">
+        <div className="flex items-center text-foreground/60 mb-2">
           <MapPin className="w-4 h-4 mr-2" />
           <span>{destination.location}</span>
+        </div>
+        <div className="flex items-center text-accent-foreground/80 mb-4 text-sm font-semibold">
+          <BadgeCheck className="w-4 h-4 mr-2 text-primary" />
+          <span>Verified Stay</span>
         </div>
         <p className="text-sm text-foreground/70 line-clamp-3">{destination.description}</p>
       </CardContent>
