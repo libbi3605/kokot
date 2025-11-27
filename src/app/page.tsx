@@ -78,6 +78,24 @@ export default function Home() {
       location: "Zurich, Switzerland",
       avatar: "https://i.pravatar.cc/150?img=3"
     },
+    {
+      quote: "Our family trip to Thailand was a dream come true, thanks to Exotic Escapes. They found the perfect resort with activities for the kids and relaxation for us. A truly unforgettable experience, all arranged from Amsterdam.",
+      name: "The Janssen Family",
+      location: "Amsterdam, Netherlands",
+      avatar: "https://i.pravatar.cc/150?img=4"
+    },
+    {
+      quote: "I booked a solo trip to Sri Lanka through Exotic Escapes. The itinerary was a perfect blend of culture, wellness, and beach time. I felt safe, supported, and completely pampered. Highly recommend for solo female travelers.",
+      name: "Sofia Rossi",
+      location: "Rome, Italy",
+      avatar: "https://i.pravatar.cc/150?img=5"
+    },
+    {
+      quote: "The Royal Livingstone in Zambia was pure magic. Waking up to giraffes grazing outside our window was surreal. Exotic Escapes organized everything, including our direct flights from Berlin. Worth every penny.",
+      name: "Jakob Schmidt",
+      location: "Berlin, Germany",
+      avatar: "https://i.pravatar.cc/150?img=6"
+    }
   ];
 
 
