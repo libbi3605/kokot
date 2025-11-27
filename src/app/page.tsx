@@ -1,7 +1,7 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight, Search, Handshake, Plane, Star, Award, Gift } from 'lucide-react';
+import { ArrowRight, Search, Handshake, Plane, Star, Award, Gift, Quote } from 'lucide-react';
 
 import { getDestinations } from '@/lib/destinations';
 import { Hero } from '@/components/hero';
@@ -10,6 +10,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import placeholderData from '@/lib/placeholder-images.json';
 import { getExperiences } from '@/lib/experiences';
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 
 
 export default function Home() {
@@ -56,6 +57,27 @@ export default function Home() {
       title: 'Exclusive Partnerships',
       description: 'We leverage our global partnerships to provide you with privileged access to private events, exclusive tours, and bespoke activities.'
     }
+  ];
+
+  const testimonials = [
+    {
+      quote: "Exotic Escapes handled everything for our trip to the Maldives flawlessly. The direct flight from Frankfurt was so convenient, and the resort was paradise on Earth. The attention to detail was impeccable.",
+      name: "Hans & Ingrid",
+      location: "Munich, Germany",
+      avatar: "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      quote: "As a seasoned traveler, I'm usually skeptical of package deals. But Exotic Escapes exceeded all expectations. Our trip to Zambia was perfectly curated, combining luxury with authentic adventure. Truly a five-star experience from Vienna.",
+      name: "Valerie Dubois",
+      location: "Vienna, Austria",
+      avatar: "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      quote: "We used the AI Travel Quiz and it recommended a desert resort in Abu Dhabi. It was a perfect match! We would have never picked it ourselves. The entire process, from booking in Zurich to the experience itself, was seamless.",
+      name: "Lars Meier",
+      location: "Zurich, Switzerland",
+      avatar: "https://i.pravatar.cc/150?img=3"
+    },
   ];
 
 
@@ -110,19 +132,29 @@ export default function Home() {
         <section className="py-20 md:py-32">
           <div className="container mx-auto px-4">
             <div className="text-center max-w-3xl mx-auto mb-16">
-              <h2 className="font-headline text-4xl md:text-5xl font-bold mb-4 text-primary tracking-wide">Signature Experiences</h2>
-              <p className="text-lg text-foreground/70">
-                Beyond destinations, we craft moments that last a lifetime. These are a few of the unique experiences that await you.
+              <h2 className="font-headline text-4xl md:text-5xl font-bold mb-4 text-primary tracking-wide">Journeys Our Travelers Love</h2>
+               <p className="text-lg text-foreground/70">
+                Hear from our clients across Europe about their seamless, luxury travel experiences.
               </p>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                {experiences.map((experience) => (
-                  <Card key={experience.id} className="flex flex-col transition-all duration-300 hover:scale-105 hover:bg-card/90 hover:shadow-primary/20 cursor-pointer">
-                    <CardHeader>
-                      <CardTitle className="font-headline text-2xl text-primary">{experience.title}</CardTitle>
+             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {testimonials.map((testimonial) => (
+                  <Card key={testimonial.name} className="flex flex-col justify-between">
+                    <CardHeader className="flex-row gap-4 items-center">
+                        <Quote className="w-12 h-12 text-primary/30" />
+                        <p className="text-foreground/80 flex-1">"{testimonial.quote}"</p>
                     </CardHeader>
-                    <CardContent className="flex-grow">
-                      <p className="text-foreground/70">{experience.description}</p>
+                    <CardContent>
+                       <div className="flex items-center gap-4">
+                          <Avatar>
+                            <AvatarImage src={testimonial.avatar} alt={testimonial.name} />
+                            <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
+                          </Avatar>
+                          <div>
+                            <p className="font-bold">{testimonial.name}</p>
+                            <p className="text-sm text-muted-foreground">{testimonial.location}</p>
+                          </div>
+                        </div>
                     </CardContent>
                   </Card>
                 ))}
