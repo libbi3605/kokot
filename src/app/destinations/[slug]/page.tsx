@@ -21,6 +21,9 @@ const imageFixMap: { [key: string]: string } = {
   'al-baleed-resort-salalah-by-anantara': 'https://images.unsplash.com/photo-1542314503-37ab922358d8?w=600&h=400&fit=crop',
   'anantara-medjumbe-island-resort': 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop',
   'anantara-veli-maldives-resort': '/images/anantara-veli-maldives-resort.webp',
+  'anantara-quy-nhon-villas': '/images/anantara-quy-nhon-villas.jpg',
+  'anantara-layan-phuket-resort': '/images/anantara-layan-phuket-resort.jpg',
+  'anantara-desaru-coast-resort-villas': '/images/anantara-desaru-coast-resort-villas.jpg'
 };
 
 function DestinationPageSkeleton() {
