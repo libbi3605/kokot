@@ -407,25 +407,6 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { type: 'Sea View Pool Villa', priceModifier: 500, description: 'Private pool and panoramic ocean views.' },
         ]
     },
-    {
-      id: '45',
-      slug: 'anantara-medjumbe-island-resort',
-      name: 'Anantara Medjumbe Island Resort',
-      location: 'Quirimbas Archipelago, Mozambique',
-      description: 'An intimate collection of 12 private pool villas on a remote island, offering the ultimate romantic escape.',
-      price: 11000,
-      originalPrice: 13750,
-      discount: 20,
-      hotel: { name: 'Anantara Medjumbe Island', description: '12 private pool villas on remote island' },
-      imageId: 'mozambique-medjumbe',
-      flightOptions: [
-        { class: 'Economy', price: 1400, originalPrice: 1750, features: ['Comfortable seating', 'In-flight meals'] },
-        { class: 'Business', price: 5200, originalPrice: 6500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-      ],
-      roomOptions: [
-        { type: 'Beach Pool Villa', priceModifier: 0, description: 'The only room type, ensuring exclusivity and privacy.' },
-      ]
-    },
     // Zambia
     {
         id: '46',
@@ -446,27 +427,6 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { type: 'Luxury King Room', priceModifier: 0, description: 'Elegant room with Victorian-style decor.' },
             { type: 'Livingstone Suite', priceModifier: 600, description: 'Spacious suite with a separate lounge and river views.' },
         ]
-    },
-    // Seychelles
-    {
-      id: '47',
-      slug: 'anantara-maia-seychelles-villas',
-      name: 'Anantara Maia Seychelles Villas',
-      location: 'Mahé, Seychelles',
-      description: 'Exclusive private villas with dedicated butlers, set on a pristine, secluded peninsula. Price range from $2102-2915+.',
-      price: 12500,
-      originalPrice: 15625,
-      discount: 20,
-      hotel: { name: 'Anantara Maia Seychelles', description: 'Private peninsula villas with butlers' },
-      imageId: 'seychelles-maia',
-      flightOptions: [
-        { class: 'Economy', price: 1250, originalPrice: 1562, features: ['Comfortable seating', 'In-flight meals'] },
-        { class: 'Business', price: 4700, originalPrice: 5875, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-      ],
-      roomOptions: [
-        { type: 'Ocean View Pool Villa', priceModifier: 0, description: 'Villa with stunning ocean views and private pool.' },
-        { type: 'Maia Signature Villa', priceModifier: 2000, description: 'Ultimate privacy and personalized service.' },
-      ]
     }
 ];
 
