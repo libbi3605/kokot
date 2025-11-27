@@ -1,3 +1,4 @@
+
 import Link from 'next/link';
 import { MountainSnow, Facebook, Twitter, Instagram, Youtube, ArrowRight } from 'lucide-react';
 import { Input } from '../ui/input';
@@ -13,7 +14,7 @@ export function AppFooter() {
                   <MountainSnow className="text-primary h-8 w-8" />
                   <span className="font-headline text-2xl font-bold">Exotic Escapes</span>
                 </div>
-                <p className="text-sm text-foreground/60 mb-6">Curated luxury travel packages from Europe to the world's most breathtaking destinations.</p>
+                <p className="text-sm text-foreground/60 mb-6">A family-owned legacy from Germany, crafting bespoke luxury travel packages to the world's most breathtaking destinations.</p>
                 <div className="flex space-x-4">
                   <Link href="#" className="text-foreground/70 hover:text-primary"><Facebook size={20} /></Link>
                   <Link href="#" className="text-foreground/70 hover:text-primary"><Twitter size={20} /></Link>
@@ -26,7 +27,7 @@ export function AppFooter() {
                 <h4 className="font-semibold mb-4 text-primary tracking-wider uppercase text-sm">About Us</h4>
                 <div className="flex flex-col space-y-3 text-sm">
                     <Link href="/why-choose-us" className="text-foreground/80 hover:text-primary transition-colors">Our Difference</Link>
-                    <Link href="#" className="text-foreground/80 hover:text-primary transition-colors">Our Story</Link>
+                    <Link href="/why-choose-us" className="text-foreground/80 hover:text-primary transition-colors">Our Story</Link>
                     <Link href="#" className="text-foreground/80 hover:text-primary transition-colors">Press</Link>
                     <Link href="#" className="text-foreground/80 hover:text-primary transition-colors">Blog</Link>
                     <Link href="#" className="text-foreground/80 hover:text-primary transition-colors">Careers</Link>

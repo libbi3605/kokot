@@ -1,4 +1,5 @@
-import { Award, Gift, Globe, HeartHandshake, Plane, Sparkles } from 'lucide-react';
+
+import { Award, Gift, Globe, HeartHandshake, Plane, Sparkles, Trophy } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Hero } from '@/components/hero';
 
@@ -19,10 +20,10 @@ export default function WhyChooseUsPage() {
       title: 'Expertly Curated Experiences',
       description: 'Our itineraries are more than just a schedule. They are handcrafted journeys designed by travel experts to immerse you in the local culture and create lifelong memories.'
     },
-    {
-      icon: <Gift className="w-8 h-8 text-primary" />,
-      title: 'Incredible Value',
-      description: 'By bundling flights and accommodations, we offer exclusive rates and early-bird discounts you won\'t find anywhere else, ensuring your luxury experience is also a smart investment.'
+     {
+      icon: <Trophy className="w-8 h-8 text-primary" />,
+      title: 'A Legacy of Trust',
+      description: 'As a multi-award-winning agency, we hold a Certificate of Excellence for our unwavering commitment to reliability, quality, and customer satisfaction.'
     },
     {
       icon: <Sparkles className="w-8 h-8 text-primary" />,
@@ -54,7 +55,7 @@ export default function WhyChooseUsPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <p className="text-center text-xl text-muted-foreground mb-16">
-              At Exotic Escapes, we believe that luxury travel should be effortless, immersive, and deeply personal. We go beyond booking hotels and flights; we craft complete, end-to-end experiences that begin the moment you decide to explore the world. Here’s what sets us apart.
+              Born from a passion for exploration and a commitment to quality, Exotic Escapes is a proud family-owned company from Germany. We believe luxury travel should be effortless and deeply personal. We go beyond just booking hotels and flights; we craft complete, end-to-end experiences that begin the moment you decide to explore the world. Here’s what sets us apart.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {features.map((feature, index) => (
