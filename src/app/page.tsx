@@ -19,12 +19,7 @@ export default function Home() {
   const quizImage = placeholderData.placeholderImages.find(p => p.id === 'ai-quiz-background');
   const experiences = getExperiences();
   
-  const countries = [
-    "Thailand", "Maldives", "Vietnam", "Cambodia",
-    "Sri Lanka", "Indonesia", "Malaysia", "UAE",
-    "Qatar", "Oman", "Seychelles", "Mauritius",
-    "Mozambique", "Zambia", "China", "India"
-  ];
+  const countries = [...new Set(destinations.map(dest => dest.location.split(', ').pop() || ''))].filter(Boolean);
 
   const whyUsFeatures = [
     {
