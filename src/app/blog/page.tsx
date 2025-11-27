@@ -42,7 +42,7 @@ export default function BlogPage() {
                 </Link>
               </Button>
             </div>
-            <div className="order-1 md:order-2 h-64 md:h-full relative min-h-[300px]">
+            <div className="order-1 md:order-2 h-64 md:h-[450px] relative">
               {featuredPost.image && (
                 <Image 
                   src={featuredPost.image.imageUrl}
