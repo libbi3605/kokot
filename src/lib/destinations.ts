@@ -259,47 +259,6 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { type: 'Two Bedroom Residence', priceModifier: 5000, description: 'Expansive residence for groups or families.' },
         ]
     },
-    // Vietnam
-    {
-        id: '19',
-        slug: 'anantara-quy-nhon-villas',
-        name: 'Anantara Quy Nhon Villas',
-        location: 'Quy Nhon, Vietnam',
-        description: 'Secluded seaside villas, each with a private pool, offering unparalleled peace and tranquility on the Vietnamese coast.',
-        price: 5800,
-        originalPrice: 7250,
-        discount: 20,
-        hotel: { name: 'Anantara Quy Nhon', description: 'Seaside private pool villas' },
-        imageId: 'vietnam-quy-nhon',
-        flightOptions: [
-            { class: 'Economy', price: 1000, originalPrice: 1250, features: ['Comfortable seating', 'In-flight meals'] },
-            { class: 'Business', price: 3100, originalPrice: 3900, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-        ],
-        roomOptions: [
-            { type: 'Ocean View Pool Villa', priceModifier: 0, description: 'Villa with ocean vistas and private pool.' },
-            { type: 'Beachfront Pool Villa', priceModifier: 300, description: 'Direct beach access and ultimate privacy.' },
-        ]
-    },
-    {
-      id: '20',
-      slug: 'anantara-hoi-an-resort',
-      name: 'Anantara Hoi An Resort',
-      location: 'Hoi An, Vietnam',
-      description: 'A boutique resort on the Thu Bon River, offering a charming blend of French colonial style and Vietnamese tradition. Price range from $251-291.',
-      price: 5600,
-      originalPrice: 7000,
-      discount: 20,
-      hotel: { name: 'Anantara Hoi An', description: 'Riverside French-colonial charm' },
-      imageId: 'vietnam-hoi-an',
-      flightOptions: [
-        { class: 'Economy', price: 1020, originalPrice: 1275, features: ['Comfortable seating', 'In-flight meals'] },
-        { class: 'Business', price: 3150, originalPrice: 3950, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
-      ],
-      roomOptions: [
-        { type: 'Deluxe Garden View Suite', priceModifier: 0, description: 'Suite with a balcony overlooking the gardens.' },
-        { type: 'Premium River View Suite', priceModifier: 150, description: 'Prime views of the Thu Bon River.' },
-      ]
-    },
     // Cambodia
     {
         id: '22',

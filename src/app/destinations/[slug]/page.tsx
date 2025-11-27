@@ -17,13 +17,8 @@ import { RoomOptions } from '@/components/room-options';
 import { Button } from '@/components/ui/button';
 
 const imageFixMap: { [key: string]: string } = {
-  'banana-island-resort-doha-by-anantara': 'https://images.unsplash.com/photo-1601777497148-de65780645c1?w=600&h=400&fit=crop',
   'anantara-maia-seychelles-villas': 'https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600&h=400&fit=crop',
-  'al-baleed-resort-salalah-by-anantara': 'https://images.unsplash.com/photo-1542314503-37ab922358d8?w=600&h=400&fit=crop',
   'anantara-medjumbe-island-resort': 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop',
-  'anantara-veli-maldives-resort': 'https://images.unsplash.com/photo-1517431969055-62127e77a29e?w=600&h=400&fit=crop',
-  'anantara-quy-nhon-villas': '/images/anantara-quy-nhon-villas.jpg',
-  'anantara-layan-phuket-resort': 'https://images.unsplash.com/photo-1549294413-55931c3c54a9?w=600&h=400&fit=crop'
 };
 
 function DestinationPageSkeleton() {
