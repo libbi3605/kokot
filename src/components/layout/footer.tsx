@@ -43,13 +43,13 @@ export function AppFooter() {
                     <Link href="/destinations" className="text-foreground/80 hover:text-primary transition-colors">All Destinations</Link>
                 </div>
             </div>
-
+            
             <div>
-                <h4 className="font-semibold mb-4 text-primary tracking-wider uppercase text-sm">For Professionals</h4>
+                <h4 className="font-semibold mb-4 text-primary tracking-wider uppercase text-sm">Legal</h4>
                 <div className="flex flex-col space-y-3 text-sm">
-                    <Link href="#" className="text-foreground/80 hover:text-primary transition-colors">Travel Agents</Link>
-                    <Link href="#" className="text-foreground/80 hover:text-primary transition-colors">Corporate Travel</Link>
-                    <Link href="#" className="text-foreground/80 hover:text-primary transition-colors">Gift Cards</Link>
+                    <Link href="/terms" className="text-foreground/80 hover:text-primary transition-colors">Terms & Conditions</Link>
+                    <Link href="/privacy" className="text-foreground/80 hover:text-primary transition-colors">Privacy Policy</Link>
+                    <Link href="/imprint" className="text-foreground/80 hover:text-primary transition-colors">Imprint</Link>
                 </div>
             </div>
 
