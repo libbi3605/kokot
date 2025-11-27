@@ -26,7 +26,6 @@ export function AppFooter() {
             <div>
                 <h4 className="font-semibold mb-4 text-primary tracking-wider uppercase text-sm">About Us</h4>
                 <div className="flex flex-col space-y-3 text-sm">
-                    <Link href="/why-choose-us" className="text-foreground/80 hover:text-primary transition-colors">Our Difference</Link>
                     <Link href="/why-choose-us" className="text-foreground/80 hover:text-primary transition-colors">Our Story</Link>
                     <Link href="/press" className="text-foreground/80 hover:text-primary transition-colors">Press</Link>
                     <Link href="/blog" className="text-foreground/80 hover:text-primary transition-colors">Blog</Link>
