@@ -3,7 +3,7 @@
     {
       "id": "bangkok-riverside",
       "description": "Luxury hotel pool overlooking the Chao Phraya River in Bangkok at dusk.",
-      "imageUrl": "https://images.unsplash.com/photo-1672555321340-d205d12b7a06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYW5na29rJTIwcml2ZXJzaWRlfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1672555321340-d205d12b7a06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYW5na29rJTIwcml2ZXJzaWRlfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "bangkok riverside"
     },
     {
@@ -19,12 +19,6 @@
       "imageHint": "river cruise"
     },
     {
-      "id": "chiang-mai-riverfront",
-      "description": "Serene view of a resort by the Ping River in Chiang Mai, Thailand.",
-      "imageUrl": "https://images.unsplash.com/photo-1565039235397-9934c9f13f1e?w=1080&q=80",
-      "imageHint": "chiangmai riverfront"
-    },
-    {
       "id": "golden-triangle-elephants",
       "description": "Elephants walking through a misty jungle at a sanctuary in the Golden Triangle region.",
       "imageUrl": "https://images.unsplash.com/photo-1651774030820-947cf9d2455f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdW5nbGUlMjBlbGVwaGFudHN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
@@ -37,22 +31,10 @@
       "imageHint": "beach resort"
     },
     {
-      "id": "phuket-cove",
-      "description": "A secluded, romantic cove with turquoise water and white sand in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1759082105507-95d6cebbad87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZWNsdWRlZCUyMGNvdmV8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "secluded cove"
-    },
-    {
       "id": "phuket-villas",
       "description": "A private infinity pool villa overlooking the Andaman Sea in Phuket.",
       "imageUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb29sJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "pool villa"
-    },
-    {
-      "id": "koh-samui-bophut",
-      "description": "Chic beachfront setting at Bophut beach on Koh Samui with sun loungers.",
-      "imageUrl": "https://images.unsplash.com/photo-1590533423348-7d5e4a52a32c?w=1080&q=80",
-      "imageHint": "bophut beach"
     },
     {
       "id": "koh-samui-lawana",
@@ -85,34 +67,10 @@
       "imageHint": "private island"
     },
     {
-      "id": "maldives-veli",
-      "description": "An overwater bungalow for two, with a private deck and direct lagoon access in the Maldives.",
-      "imageUrl": "https://images.unsplash.com/photo-1542352840-e2746c0514a3?w=1080&q=80",
-      "imageHint": "overwater bungalow"
-    },
-    {
-      "id": "vietnam-quy-nhon",
-      "description": "A serene seaside villa with a private infinity pool overlooking the ocean in Quy Nhon, Vietnam.",
-      "imageUrl": "https://images.unsplash.com/photo-1610610822995-752bc7117dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWV0bmFtJTIwc2Vhc2lkZXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "vietnam seaside"
-    },
-    {
-      "id": "vietnam-hoi-an",
-      "description": "A charming street in Hoi An, Vietnam, with yellow buildings and lanterns at dusk.",
-      "imageUrl": "https://images.unsplash.com/photo-1533908851737-243731a34125?w=1080&q=80",
-      "imageHint": "hoi an"
-    },
-    {
       "id": "cambodia-angkor",
       "description": "The iconic Angkor Wat temple complex at sunrise in Siem Reap, Cambodia.",
       "imageUrl": "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbmdrb3IlMjB3YXR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "angkor wat"
-    },
-    {
-      "id": "malaysia-desaru",
-      "description": "A beautiful, sandy beach on the Desaru Coast of Malaysia with clear blue water.",
-      "imageUrl": "https://images.unsplash.com/photo-1670848030011-c6813c77bfd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWxheXNpYSUyMGNvYXN0fGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "malaysia coast"
     },
     {
       "id": "sri-lanka-tangalle",
@@ -133,34 +91,16 @@
       "imageHint": "bali cliffs"
     },
     {
-      "id": "uae-palm-dubai",
-      "description": "Over-water villas branching off the main resort on Palm Jumeirah, Dubai.",
-      "imageUrl": "https://images.unsplash.com/photo-1598952402924-2c099317b96e?w=1080&q=80",
-      "imageHint": "dubai palm"
-    },
-    {
       "id": "uae-qasr-al-sarab",
       "description": "The quintessential desert luxury experience, with camel riding across majestic dunes.",
       "imageUrl": "https://images.unsplash.com/photo-1641049950555-b379b0bb4f62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNlcnQlMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "desert resort"
     },
     {
-      "id": "qatar-banana-island",
-      "description": "An aerial view of the crescent-shaped Banana Island in Doha, Qatar, with over-water villas.",
-      "imageUrl": "https://images.unsplash.com/photo-1601777497148-de65780645c1?w=1080&q=80",
-      "imageHint": "doha island"
-    },
-    {
       "id": "oman-jabal-akhdar",
       "description": "A luxury resort perched on the edge of a dramatic canyon in Jabal Akhdar, Oman.",
       "imageUrl": "https://images.unsplash.com/photo-1702356740094-9ab385e04e48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxvbWFuJTIwY2FueW9ufGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "oman canyon"
-    },
-    {
-      "id": "oman-salalah",
-      "description": "Lush greenery and a waterfall in Salalah, Oman, during the Khareef monsoon season.",
-      "imageUrl": "https://images.unsplash.com/photo-1631215354926-758955f17a94?w=800&q=80",
-      "imageHint": "oman greenery"
     },
     {
       "id": "mozambique-bazaruto",
@@ -221,6 +161,42 @@
       "description": "A vintage steam train crossing a bridge over a river in Zambia at sunset.",
       "imageUrl": "https://images.unsplash.com/photo-1590080876260-da0e5f2e2e10?w=800&h=600&fit=crop",
       "imageHint": "vintage train"
+    },
+    {
+      "id": "blog-maldives-guide",
+      "description": "Overwater bungalows on a turquoise lagoon in the Maldives.",
+      "imageUrl": "https://images.unsplash.com/photo-1516406742912-6490102631a7?w=1080&q=80",
+      "imageHint": "maldives overwater"
+    },
+    {
+      "id": "blog-ai-quiz",
+      "description": "A person using a laptop with a creative, glowing AI interface.",
+      "imageUrl": "https://images.unsplash.com/photo-1677756119517-756a188d2d94?w=1080&q=80",
+      "imageHint": "ai travel"
+    },
+    {
+      "id": "blog-zambia-safari",
+      "description": "A giraffe silhouetted against a dramatic sunset on an African safari.",
+      "imageUrl": "https://images.unsplash.com/photo-1524492412937-b28074a5371b?w=1080&q=80",
+      "imageHint": "safari sunset"
+    },
+    {
+      "id": "blog-all-inclusive-value",
+      "description": "A couple enjoying a cocktail on a beautiful beach at a luxury resort.",
+      "imageUrl": "https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1080&q=80",
+      "imageHint": "luxury resort"
+    },
+    {
+      "id": "blog-packing-tips",
+      "description": "An open suitcase with neatly packed clothes and travel essentials for a luxury vacation.",
+      "imageUrl": "https://images.unsplash.com/photo-1566431693826-288e154a1936?w=1080&q=80",
+      "imageHint": "travel packing"
+    },
+    {
+      "id": "blog-german-traveler",
+      "description": "A scenic view of the Bavarian Alps in Germany, representing travel from home.",
+      "imageUrl": "https://images.unsplash.com/photo-1534341753448-4a5f6a0149aa?w=1080&q=80",
+      "imageHint": "german alps"
     }
   ]
 }
