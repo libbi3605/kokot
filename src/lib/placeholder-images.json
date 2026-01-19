@@ -117,31 +117,31 @@
     {
       "id": "hero-1",
       "description": "A pristine tropical beach with white sand, turquoise water, and palm trees leaning over the sea.",
-      "imageUrl": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1920&h=1080&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1672841828271-54340a6fbcd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cm9waWNhbCUyMGJlYWNofGVufDB8fHx8MTc2ODc2MjM3OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "tropical beach"
     },
     {
       "id": "hero-2",
       "description": "Luxurious overwater bungalows extending into a calm, crystal-clear turquoise lagoon.",
-      "imageUrl": "https://images.unsplash.com/photo-1542352829-e2645b002476?w=1920&h=1080&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1692417045306-bb61bfe7afd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvdmVyd2F0ZXIlMjBidW5nYWxvd3N8ZW58MHx8fHwxNzY4ODA2NjUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "overwater bungalows"
     },
     {
       "id": "hero-3",
       "description": "An aerial view of a small tropical island with a white sand beach surrounded by a coral reef.",
-      "imageUrl": "https://images.unsplash.com/photo-1515238152791-8216bfdf89a7?w=1920&h=1080&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1576475510454-b0af18970e6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dHJvcGljYWwlMjBpc2xhbmR8ZW58MHx8fHwxNzY4ODA2NjUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "tropical island"
     },
     {
       "id": "hero-4",
       "description": "A beautiful sunset over the ocean, with palm tree silhouettes on a tropical island.",
-      "imageUrl": "https://images.unsplash.com/photo-1439902319203-368f5539cb32?w=1920&h=1080&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1647962431451-d0fdaf1cf21c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWFjaCUyMHN1bnNldHxlbnwwfHx8fDE3Njg3NDQyMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "beach sunset"
     },
     {
       "id": "hero-5",
       "description": "Clear shallow water reveals the sandy bottom of a beach on a sunny day.",
-      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&h=1080&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1562016600-ece13e8ba570?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjbGVhciUyMHdhdGVyfGVufDB8fHx8MTc2ODgwNjY1MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "clear water"
     },
     {

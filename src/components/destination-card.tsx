@@ -16,9 +16,6 @@ interface DestinationCardProps {
   destination: Destination & { image?: { imageUrl: string; description: string; imageHint: string } };
 }
 
-const imageFixMap: { [key: string]: string } = {};
-
-
 export function DestinationCard({ destination }: DestinationCardProps) {
   const { comparisonList, addToCompare, removeFromCompare } = useComparison();
   const { toast } = useToast();
@@ -50,7 +47,7 @@ export function DestinationCard({ destination }: DestinationCardProps) {
     minimumFractionDigits: 0,
   }).format(totalSavings);
   
-  const imageUrl = imageFixMap[destination.slug] || destination.image?.imageUrl;
+  const imageUrl = destination.image?.imageUrl;
 
   const handleCompareClick = () => {
     if (isCompared) {
