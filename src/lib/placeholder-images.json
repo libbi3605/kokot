@@ -81,7 +81,7 @@
     {
       "id": "sri-lanka-kalutara",
       "description": "A view where the Kalu Ganga river meets the Indian Ocean in Kalutara, Sri Lanka.",
-      "imageUrl": "https://images.unsplash.com/photo-1709926474736-d11e0b3fbd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcmlsYW5rYSUyMHJpdmVyfGVufDB8fHx8MTc2Mzc5NDI5OHww&ixlib.rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1709926474736-d11e0b3fbd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcmlsYW5rYSUyMHJpdmVyfGVufDB8fHx8fDE3NjM3OTQyOTh8MA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "srilanka river"
     },
     {
@@ -109,33 +109,45 @@
       "imageHint": "mozambique boat"
     },
     {
-      "id": "mozambique-medjumbe",
-      "description": "A secluded white sand beach with a single palm tree on Medjumbe Island, Mozambique.",
-      "imageUrl": "https://images.unsplash.com/photo-1540483862363-217469055890?w=1080&q=80",
-      "imageHint": "remote island"
-    },
-    {
       "id": "zambia-victoria-falls",
       "description": "The immense and powerful Victoria Falls on the Zambezi River, seen from the Zambian side.",
-      "imageUrl": "https://images.unsplash.com/photo-1696652697930-6c9b0a91174c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2aWN0b3JpYSUyMGZhbGxzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1696652697930-6c9b0a91174c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2aWN0b3JpYSUyMGZhbGxzfGVufDB8fHx8fDE3NjM3OTQyOTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "victoria falls"
     },
     {
-      "id": "seychelles-maia",
-      "description": "A private villa with an infinity pool overlooking the turquoise ocean in Seychelles.",
-      "imageUrl": "https://images.unsplash.com/photo-1528659613-5491f83495f?w=1080&q=80",
-      "imageHint": "seychelles villa"
+      "id": "hero-1",
+      "description": "A pristine tropical beach with white sand, turquoise water, and palm trees leaning over the sea.",
+      "imageUrl": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1920&h=1080&fit=crop",
+      "imageHint": "tropical beach"
     },
     {
-      "id": "hero-background",
-      "description": "A beautiful infinity pool overlooking a tropical ocean sunset.",
+      "id": "hero-2",
+      "description": "Luxurious overwater bungalows extending into a calm, crystal-clear turquoise lagoon.",
+      "imageUrl": "https://images.unsplash.com/photo-1542352829-e2645b002476?w=1920&h=1080&fit=crop",
+      "imageHint": "overwater bungalows"
+    },
+    {
+      "id": "hero-3",
+      "description": "An aerial view of a small tropical island with a white sand beach surrounded by a coral reef.",
+      "imageUrl": "https://images.unsplash.com/photo-1515238152791-8216bfdf89a7?w=1920&h=1080&fit=crop",
+      "imageHint": "tropical island"
+    },
+    {
+      "id": "hero-4",
+      "description": "A beautiful sunset over the ocean, with palm tree silhouettes on a tropical island.",
+      "imageUrl": "https://images.unsplash.com/photo-1439902319203-368f5539cb32?w=1920&h=1080&fit=crop",
+      "imageHint": "beach sunset"
+    },
+    {
+      "id": "hero-5",
+      "description": "Clear shallow water reveals the sandy bottom of a beach on a sunny day.",
       "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&h=1080&fit=crop",
-      "imageHint": "luxury travel"
+      "imageHint": "clear water"
     },
     {
       "id": "ai-quiz-background",
       "description": "A stylish collage of travel images including a map, passport, and exotic locations.",
-      "imageUrl": "https://images.unsplash.com/photo-1737251008549-326023f7aa3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBjb2xsYWdlfGVufDB8fHx8MTc2Mzc5NDczN3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1737251008549-326023f7aa3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBjb2xsYWdlfGVufDB8fHx8fDE3NjM3OTQ3MzJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "travel collage"
     },
     {
@@ -161,12 +173,6 @@
       "description": "A vintage steam train crossing a bridge over a river in Zambia at sunset.",
       "imageUrl": "https://images.unsplash.com/photo-1590080876260-da0e5f2e2e10?w=800&h=600&fit=crop",
       "imageHint": "vintage train"
-    },
-    {
-      "id": "blog-maldives-guide",
-      "description": "Overwater bungalows on a turquoise lagoon in the Maldives.",
-      "imageUrl": "https://images.unsplash.com/photo-1516406742912-6490102631a7?w=1080&q=80",
-      "imageHint": "maldives overwater"
     },
     {
       "id": "blog-ai-quiz",

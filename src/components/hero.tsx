@@ -1,25 +1,53 @@
+'use client';
+
+import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowDown } from 'lucide-react';
+import Autoplay from 'embla-carousel-autoplay';
 
 import { Button } from '@/components/ui/button';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+} from '@/components/ui/carousel';
 import placeholderData from '@/lib/placeholder-images.json';
 
 export function Hero() {
-  const heroImage = placeholderData.placeholderImages.find(p => p.id === 'hero-background');
+  const plugin = React.useRef(
+    Autoplay({ delay: 3000, stopOnInteraction: true })
+  );
+
+  const heroImages = placeholderData.placeholderImages.filter(p => 
+    ['hero-1', 'hero-2', 'hero-3', 'hero-4', 'hero-5'].includes(p.id)
+  );
 
   return (
-    <section className="relative min-h-screen w-full flex flex-col items-center justify-center text-white">
-      {heroImage && (
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          fill
-          className="object-cover"
-          priority
-          data-ai-hint={heroImage.imageHint}
-        />
-      )}
+    <section className="relative min-h-screen w-full flex flex-col items-center justify-center text-white overflow-hidden">
+      <Carousel
+        plugins={[plugin.current]}
+        className="absolute inset-0 w-full h-full"
+        onMouseEnter={plugin.current.stop}
+        onMouseLeave={plugin.current.reset}
+      >
+        <CarouselContent>
+          {heroImages.map((image, index) => (
+            <CarouselItem key={image.id}>
+              <div className="relative h-screen w-full">
+                <Image
+                  src={image.imageUrl}
+                  alt={image.description}
+                  fill
+                  className="object-cover"
+                  priority={index === 0}
+                  data-ai-hint={image.imageHint}
+                />
+              </div>
+            </CarouselItem>
+          ))}
+        </CarouselContent>
+      </Carousel>
       <div className="absolute inset-0 bg-black/40" />
       <div className="relative z-10 text-center p-4">
         <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-bold mb-4 drop-shadow-2xl">
