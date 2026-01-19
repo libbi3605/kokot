@@ -18,7 +18,7 @@ export default {
     extend: {
       fontFamily: {
         body: ['Montserrat', 'sans-serif'],
-        headline: ['Playfair Display', 'serif'],
+        headline: ['Jost', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
