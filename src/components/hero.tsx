@@ -50,7 +50,7 @@ export function Hero() {
       </Carousel>
       <div className="absolute inset-0 bg-black/40" />
       <div className="relative z-10 text-center p-4">
-        <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-bold mb-4 drop-shadow-2xl">
+        <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl mb-4 drop-shadow-2xl">
           Your Journey, Perfected.
         </h1>
         <p className="max-w-3xl mx-auto text-lg md:text-xl text-foreground/80 dark:text-foreground/80 mb-8 drop-shadow-lg [text-shadow:_0_0_8px_white] dark:[text-shadow:none]">
