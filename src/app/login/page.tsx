@@ -9,7 +9,7 @@ export default function LoginPage() {
     <div className="flex items-center justify-center py-12 px-4 min-h-[calc(100vh-12rem)]">
       <Card className="w-full max-w-sm">
         <CardHeader>
-          <CardTitle className="font-headline text-2xl">Welcome Back</CardTitle>
+          <CardTitle className="font-headline text-2xl font-normal">Welcome Back</CardTitle>
           <CardDescription>Enter your credentials to access your account.</CardDescription>
         </CardHeader>
         <CardContent>

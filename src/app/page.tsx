@@ -102,7 +102,7 @@ export default function Home() {
         <section className="py-20 md:py-32">
           <div className="container mx-auto px-4">
             <div className="text-center max-w-3xl mx-auto mb-16">
-              <h2 className="font-headline text-4xl md:text-5xl font-bold mb-4 text-primary tracking-wide">Featured Early-Bird Deals</h2>
+              <h2 className="font-headline text-4xl md:text-5xl mb-4 text-primary tracking-wide">Featured Early-Bird Deals</h2>
               <p className="text-lg text-foreground/70">
               Secure your spot in paradise and save. Here's a glimpse of our hand-picked luxury packages available at a special price for a limited time.
               </p>
@@ -125,7 +125,7 @@ export default function Home() {
         <section className="py-20 md:py-24 bg-card/50">
           <div className="container mx-auto px-4">
               <div className="text-center max-w-3xl mx-auto mb-16">
-                  <h2 className="font-headline text-4xl md:text-5xl font-bold mb-4 text-primary tracking-wide">Begin Your Journey</h2>
+                  <h2 className="font-headline text-4xl md:text-5xl mb-4 text-primary tracking-wide">Begin Your Journey</h2>
                   <p className="text-lg text-foreground/70">
                       Select a country to discover our exclusive, all-inclusive packages and start planning your next unforgettable escape.
                   </p>
@@ -145,7 +145,7 @@ export default function Home() {
         <section className="py-20 md:py-32">
           <div className="container mx-auto px-4">
             <div className="text-center max-w-3xl mx-auto mb-16">
-              <h2 className="font-headline text-4xl md:text-5xl font-bold mb-4 text-primary tracking-wide">Journeys Our Travelers Love</h2>
+              <h2 className="font-headline text-4xl md:text-5xl mb-4 text-primary tracking-wide">Journeys Our Travelers Love</h2>
                <p className="text-lg text-foreground/70">
                 Hear from our clients across Europe about their seamless, luxury travel experiences.
               </p>
@@ -210,7 +210,7 @@ export default function Home() {
         <section id="why-us" className="py-20 md:py-32">
           <div className="container mx-auto px-4">
             <div className="text-center max-w-3xl mx-auto mb-16">
-              <h2 className="font-headline text-4xl md:text-5xl font-bold mb-4 text-primary tracking-wide">The Exotic Escapes Difference</h2>
+              <h2 className="font-headline text-4xl md:text-5xl mb-4 text-primary tracking-wide">The Exotic Escapes Difference</h2>
               <p className="text-lg text-foreground/70">
                 We believe true luxury is found in the details. It's more than just a trip; it's a perfectly crafted experience designed just for you. From effortless planning to exclusive access, here's what sets us apart.
               </p>

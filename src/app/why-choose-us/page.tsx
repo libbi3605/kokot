@@ -42,7 +42,7 @@ export default function WhyChooseUsPage() {
         <div className="relative h-[40vh] w-full flex items-center justify-center text-white">
              <div className="absolute inset-0 bg-primary/80" />
             <div className="relative z-10 text-center p-4">
-                <h1 className="font-headline text-4xl md:text-6xl font-bold drop-shadow-lg">
+                <h1 className="font-headline text-4xl md:text-6xl drop-shadow-lg">
                 Why Choose Exotic Escapes?
                 </h1>
                 <p className="max-w-2xl mx-auto text-lg md:text-xl mt-4 drop-shadow-md">

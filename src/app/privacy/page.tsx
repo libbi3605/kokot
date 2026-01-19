@@ -6,7 +6,7 @@ export default function PrivacyPolicyPage() {
     <div className="container mx-auto px-4 py-24">
       <div className="text-center max-w-3xl mx-auto">
         <ShieldCheck className="mx-auto h-16 w-16 text-primary mb-6" />
-        <h1 className="font-headline text-5xl md:text-6xl font-bold text-primary">Privacy Policy</h1>
+        <h1 className="font-headline text-5xl md:text-6xl text-primary">Privacy Policy</h1>
         <p className="text-lg text-foreground/70 mt-4">
           Your privacy is important to us. This policy outlines how we collect, use, and protect your data.
         </p>

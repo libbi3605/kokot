@@ -6,7 +6,7 @@ export default function PressPage() {
     <div className="container mx-auto px-4 py-24">
       <div className="text-center max-w-3xl mx-auto">
         <Newspaper className="mx-auto h-16 w-16 text-primary mb-6" />
-        <h1 className="font-headline text-5xl md:text-6xl font-bold text-primary">Press & Media</h1>
+        <h1 className="font-headline text-5xl md:text-6xl text-primary">Press & Media</h1>
         <p className="text-lg text-foreground/70 mt-4">
           Welcome to the Exotic Escapes press room. For media inquiries, please contact our public relations team.
         </p>

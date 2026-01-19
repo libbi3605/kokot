@@ -33,7 +33,7 @@ export default function DestinationsPage() {
   return (
     <div className="container mx-auto px-4 py-24">
       <div className="text-center mb-16">
-        <h1 className="font-headline text-5xl md:text-6xl font-bold text-primary">Our All-Inclusive Packages</h1>
+        <h1 className="font-headline text-5xl md:text-6xl text-primary">Our All-Inclusive Packages</h1>
         <p className="text-lg text-foreground/70 mt-4 max-w-3xl mx-auto">
           From tranquil beaches to vibrant jungles, each package includes flights from Germany, luxury stays, and curated experiences for a seamless journey. Book in advance to secure the best deals.
         </p>

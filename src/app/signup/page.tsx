@@ -9,7 +9,7 @@ export default function SignupPage() {
     <div className="flex items-center justify-center py-12 px-4 min-h-[calc(100vh-12rem)]">
       <Card className="w-full max-w-sm">
         <CardHeader>
-          <CardTitle className="font-headline text-2xl">Create an Account</CardTitle>
+          <CardTitle className="font-headline text-2xl font-normal">Create an Account</CardTitle>
           <CardDescription>Enter your information to start your journey with us.</CardDescription>
         </CardHeader>
         <CardContent>

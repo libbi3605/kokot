@@ -6,7 +6,7 @@ import { Separator } from '@/components/ui/separator';
 export default function AccountPage() {
   return (
     <div className="container mx-auto px-4 py-12">
-      <h1 className="font-headline text-4xl md:text-5xl font-bold mb-8">My Account</h1>
+      <h1 className="font-headline text-4xl md:text-5xl mb-8">My Account</h1>
       <div className="grid gap-8 md:grid-cols-3">
         <div className="md:col-span-1">
           <Card>

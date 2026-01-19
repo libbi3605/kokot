@@ -158,7 +158,7 @@ export default function DestinationPage() {
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-background/70 to-black/30 flex items-end">
           <div className="container mx-auto px-4 py-12 text-white">
-            <h1 className="font-headline text-5xl md:text-7xl font-bold drop-shadow-lg">{destination.name}</h1>
+            <h1 className="font-headline text-5xl md:text-7xl drop-shadow-lg">{destination.name}</h1>
             <div className="flex items-center text-xl mt-2 drop-shadow-md">
               <MapPin className="w-6 h-6 mr-2 text-primary" />
               <span>{destination.location}</span>

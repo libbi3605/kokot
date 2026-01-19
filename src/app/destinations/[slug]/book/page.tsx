@@ -117,7 +117,7 @@ export default function BookingPage() {
   return (
     <div className="container mx-auto px-4 py-24">
       <div className="max-w-5xl mx-auto">
-        <h1 className="font-headline text-4xl md:text-5xl font-bold text-center mb-4 text-primary">
+        <h1 className="font-headline text-4xl md:text-5xl text-center mb-4 text-primary">
           Secure Your All-Inclusive German Escape
         </h1>
         <p className="text-center text-lg text-foreground/70 mb-12">Finalize your details to lock in your exclusive rate for this extraordinary journey.</p>

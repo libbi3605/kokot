@@ -31,7 +31,7 @@ export default function BlogPostPage() {
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-background/70 to-black/30 flex items-end">
           <div className="container mx-auto px-4 py-12 text-white">
-            <h1 className="font-headline text-4xl md:text-6xl font-bold drop-shadow-lg">{post.title}</h1>
+            <h1 className="font-headline text-4xl md:text-6xl drop-shadow-lg">{post.title}</h1>
             <div className="flex items-center text-lg mt-4 space-x-6 drop-shadow-md">
                 <div className='flex items-center gap-2'>
                     <User className="w-5 h-5 text-primary" />

@@ -11,7 +11,7 @@ export default function ConfirmationPage() {
           <div className="mx-auto bg-primary/10 rounded-full p-4 w-fit">
             <CheckCircle2 className="w-12 h-12 text-primary" />
           </div>
-          <CardTitle className="font-headline text-3xl pt-4">Reservation Confirmed!</CardTitle>
+          <CardTitle className="font-headline text-3xl pt-4 font-normal">Reservation Confirmed!</CardTitle>
           <CardDescription className="text-base">
             Thank you for booking with Exotic Escapes.
           </CardDescription>
