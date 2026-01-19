@@ -16,11 +16,6 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { RoomOptions } from '@/components/room-options';
 import { Button } from '@/components/ui/button';
 
-const imageFixMap: { [key: string]: string } = {
-  'anantara-maia-seychelles-villas': 'https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600&h=400&fit=crop',
-  'anantara-medjumbe-island-resort': 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop',
-};
-
 function DestinationPageSkeleton() {
   return (
     <div>
@@ -146,7 +141,7 @@ export default function DestinationPage() {
     minimumFractionDigits: 0,
   }).format(totalSavings);
 
-  const imageUrl = imageFixMap[destination.slug] || destination.image?.imageUrl;
+  const imageUrl = destination.image?.imageUrl;
 
   return (
     <div>
