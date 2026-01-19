@@ -1,3 +1,4 @@
+
 'use client';
 
 import React from 'react';
@@ -75,13 +76,13 @@ export function Hero() {
       </Carousel>
       <div className="absolute inset-0 bg-black/40" />
       <div className="relative z-10 text-center p-4">
-        <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl mb-4 drop-shadow-2xl">
+        <h1 className="font-display text-5xl md:text-7xl lg:text-8xl mb-4 drop-shadow-2xl font-normal">
           Your Journey, Perfected.
         </h1>
         <p className="max-w-3xl mx-auto text-lg md:text-xl text-white mb-8 drop-shadow-2xl">
           Unforgettable destinations. Unparalleled service. All-inclusive luxury packages designed to create memories that last a lifetime.
         </p>
-        <Button asChild size="lg" className="font-bold tracking-wider text-lg text-primary-foreground bg-gradient-to-r from-primary via-secondary to-primary [background-size:200%] animate-background-pan border-0 hover:shadow-2xl hover:shadow-primary/20 transition-shadow duration-300">
+        <Button asChild size="lg" className="font-display font-light uppercase tracking-[0.2em] text-sm border-0">
           <Link href="/destinations">Explore Destinations</Link>
         </Button>
       </div>
