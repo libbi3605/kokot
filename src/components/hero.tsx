@@ -78,7 +78,7 @@ export function Hero() {
         <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl mb-4 drop-shadow-2xl">
           Your Journey, Perfected.
         </h1>
-        <p className="max-w-3xl mx-auto text-lg md:text-xl text-foreground/80 dark:text-foreground/80 mb-8 drop-shadow-lg [text-shadow:_0_0_8px_white] dark:[text-shadow:none]">
+        <p className="max-w-3xl mx-auto text-lg md:text-xl text-white mb-8 drop-shadow-2xl">
           Unforgettable destinations. Unparalleled service. All-inclusive luxury packages designed to create memories that last a lifetime.
         </p>
         <Button asChild size="lg" className="font-bold tracking-wider text-lg">
