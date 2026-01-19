@@ -5,19 +5,40 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowDown } from 'lucide-react';
 import Autoplay from 'embla-carousel-autoplay';
+import { cn } from '@/lib/utils';
 
 import { Button } from '@/components/ui/button';
 import {
   Carousel,
   CarouselContent,
   CarouselItem,
+  type CarouselApi,
 } from '@/components/ui/carousel';
 import placeholderData from '@/lib/placeholder-images.json';
 
 export function Hero() {
   const plugin = React.useRef(
-    Autoplay({ delay: 3000, stopOnInteraction: true })
+    Autoplay({ delay: 5000, stopOnInteraction: true })
   );
+
+  const [api, setApi] = React.useState<CarouselApi>();
+  const [current, setCurrent] = React.useState(0);
+
+  React.useEffect(() => {
+    if (!api) {
+      return;
+    }
+
+    setCurrent(api.selectedScrollSnap());
+    const onSelect = (api: CarouselApi) => {
+      setCurrent(api.selectedScrollSnap());
+    };
+    api.on('select', onSelect);
+
+    return () => {
+      api.off('select', onSelect);
+    };
+  }, [api]);
 
   const heroImages = placeholderData.placeholderImages.filter(p => 
     ['hero-1', 'hero-2', 'hero-3', 'hero-4', 'hero-5'].includes(p.id)
@@ -26,6 +47,7 @@ export function Hero() {
   return (
     <section className="relative min-h-screen w-full flex flex-col items-center justify-center text-white overflow-hidden">
       <Carousel
+        setApi={setApi}
         plugins={[plugin.current]}
         className="absolute inset-0 w-full h-full"
         onMouseEnter={plugin.current.stop}
@@ -39,7 +61,10 @@ export function Hero() {
                   src={image.imageUrl}
                   alt={image.description}
                   fill
-                  className="object-cover"
+                  className={cn(
+                    'object-cover',
+                    index === current && 'animate-kenburns'
+                  )}
                   priority={index === 0}
                   data-ai-hint={image.imageHint}
                 />

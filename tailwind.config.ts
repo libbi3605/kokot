@@ -95,10 +95,19 @@ export default {
             height: '0',
           },
         },
+        'kenburns': {
+          '0%': {
+            transform: 'scale(1) translate(0, 0)',
+          },
+          '100%': {
+            transform: 'scale(1.1) translate(-1%, -1%)',
+          },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.3s ease-out',
         'accordion-up': 'accordion-up 0.3s ease-out',
+        'kenburns': 'kenburns 10s ease-out forwards',
       },
     },
   },
