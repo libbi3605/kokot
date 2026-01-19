@@ -103,11 +103,17 @@ export default {
             transform: 'scale(1.1) translate(-1%, -1%)',
           },
         },
+        'background-pan': {
+          '0%': { 'background-position': '0% 50%' },
+          '50%': { 'background-position': '100% 50%' },
+          '100%': { 'background-position': '0% 50%' },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.3s ease-out',
         'accordion-up': 'accordion-up 0.3s ease-out',
         'kenburns': 'kenburns 10s ease-out forwards',
+        'background-pan': 'background-pan 6s ease-in-out infinite',
       },
     },
   },

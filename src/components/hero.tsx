@@ -81,7 +81,7 @@ export function Hero() {
         <p className="max-w-3xl mx-auto text-lg md:text-xl text-white mb-8 drop-shadow-2xl">
           Unforgettable destinations. Unparalleled service. All-inclusive luxury packages designed to create memories that last a lifetime.
         </p>
-        <Button asChild size="lg" className="font-bold tracking-wider text-lg">
+        <Button asChild size="lg" className="font-bold tracking-wider text-lg text-primary-foreground bg-gradient-to-r from-primary via-secondary to-primary [background-size:200%] animate-background-pan border-0 hover:shadow-2xl hover:shadow-primary/20 transition-shadow duration-300">
           <Link href="/destinations">Explore Destinations</Link>
         </Button>
       </div>
