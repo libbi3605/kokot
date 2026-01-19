@@ -145,20 +145,20 @@ export default function DestinationPage() {
 
   return (
     <div>
-      <div className="relative h-[60vh] w-full">
+      <div className="relative h-[60vh] w-full overflow-hidden">
         {imageUrl && (
           <Image
             src={imageUrl}
             alt={destination.image?.description || destination.name}
             fill
-            className="object-cover"
+            className="object-cover animate-kenburns"
             priority
             data-ai-hint={destination.image?.imageHint}
           />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-background/70 to-black/30 flex items-end">
           <div className="container mx-auto px-4 py-12 text-white">
-            <h1 className="font-headline text-5xl md:text-7xl drop-shadow-lg">{destination.name}</h1>
+            <h1 className="font-headline text-5xl md:text-7xl drop-shadow-lg font-light">{destination.name}</h1>
             <div className="flex items-center text-xl mt-2 drop-shadow-md">
               <MapPin className="w-6 h-6 mr-2 text-primary" />
               <span>{destination.location}</span>

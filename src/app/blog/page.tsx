@@ -15,7 +15,7 @@ export default function BlogPage() {
     <div className="container mx-auto px-4 py-24">
       <div className="text-center max-w-3xl mx-auto">
         <Rss className="mx-auto h-16 w-16 text-primary mb-6" />
-        <h1 className="font-headline text-5xl md:text-6xl text-primary">Travel Journeys: The Blog</h1>
+        <h1 className="font-headline text-5xl md:text-6xl text-primary font-light">Travel Journeys: The Blog</h1>
         <p className="text-lg text-foreground/70 mt-4">
           Stories, tips, and inspiration from the world of luxury travel, curated by the experts at Exotic Escapes.
         </p>
@@ -48,7 +48,7 @@ export default function BlogPage() {
                   src={featuredPost.image.imageUrl}
                   alt={featuredPost.image.description}
                   fill
-                  className="object-cover"
+                  className="object-cover animate-kenburns"
                 />
               )}
             </div>
@@ -67,7 +67,7 @@ export default function BlogPage() {
                     src={post.image.imageUrl}
                     alt={post.image.description}
                     fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="object-cover animate-kenburns"
                   />
                 </Link>
               )}

@@ -196,7 +196,7 @@ export default function Home() {
                               src={quizImage.imageUrl}
                               alt={quizImage.description}
                               fill
-                              className="object-cover"
+                              className="object-cover animate-kenburns"
                               data-ai-hint={quizImage.imageHint}
                           />
                       )}

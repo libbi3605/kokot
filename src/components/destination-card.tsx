@@ -73,7 +73,7 @@ export function DestinationCard({ destination }: DestinationCardProps) {
               src={imageUrl}
               alt={destination.image?.description || destination.name}
               fill
-              className="object-cover transition-transform duration-500 group-hover:scale-105"
+              className="object-cover animate-kenburns"
               data-ai-hint={destination.image?.imageHint || ''}
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             />
