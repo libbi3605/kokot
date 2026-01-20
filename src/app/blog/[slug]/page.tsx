@@ -29,7 +29,7 @@ export default function BlogPostPage() {
             data-ai-hint={post.image.imageHint}
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-background/70 to-black/30 flex items-end">
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end">
           <div className="container mx-auto px-4 py-12 text-white">
             <h1 className="font-headline text-4xl md:text-6xl drop-shadow-lg font-light">{post.title}</h1>
             <div className="flex items-center text-lg mt-4 space-x-6 drop-shadow-md">

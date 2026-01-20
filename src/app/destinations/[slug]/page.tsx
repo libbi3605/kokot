@@ -156,7 +156,7 @@ export default function DestinationPage() {
             data-ai-hint={destination.image?.imageHint}
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-background/70 to-black/30 flex items-end">
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end">
           <div className="container mx-auto px-4 py-12 text-white">
             <h1 className="font-headline text-5xl md:text-7xl drop-shadow-lg font-light">{destination.name}</h1>
             <div className="flex items-center text-xl mt-2 drop-shadow-md">
