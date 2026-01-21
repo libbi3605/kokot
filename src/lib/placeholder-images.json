@@ -3,37 +3,37 @@
     {
       "id": "bangkok-riverside",
       "description": "Luxury hotel pool overlooking the Chao Phraya River in Bangkok at dusk.",
-      "imageUrl": "https://images.unsplash.com/photo-1672555321340-d205d12b7a06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYW5na29rJTIwcml2ZXJzaWRlfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1672555321340-d205d12b7a06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYW5na29rJTIwcml2ZXJzaWRlfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bangkok riverside"
     },
     {
       "id": "bangkok-hotel",
       "description": "Elegant interior of a luxury hotel lobby in Bangkok with Thai design elements.",
-      "imageUrl": "https://images.unsplash.com/photo-1639647564912-651e29b8e6ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5na29rJTIwaG90ZWx8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1639647564912-651e29b8e6ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5na29rJTIwaG90ZWx8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bangkok hotel"
     },
     {
       "id": "chao-phraya-cruise",
       "description": "A traditional rice barge cruising on the Chao Phraya River with Bangkok's skyline in the background.",
-      "imageUrl": "https://images.unsplash.com/photo-1541491992134-8c208090ea97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cml2ZXIlMjBjcnVpc2V8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1541491992134-8c208090ea97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cml2ZXIlMjBjcnVpc2V8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "river cruise"
     },
     {
       "id": "golden-triangle-elephants",
       "description": "Elephants walking through a misty jungle at a sanctuary in the Golden Triangle region.",
-      "imageUrl": "https://images.unsplash.com/photo-1651774030820-947cf9d2455f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdW5nbGUlMjBlbGVwaGFudHN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651774030820-947cf9d2455f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdW5nbGUlMjBlbGVwaGFudHN8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jungle elephants"
     },
     {
       "id": "hua-hin-beach",
       "description": "A tranquil beach in Hua Hin, Thailand, with calm waters and a resort in the background.",
-      "imageUrl": "https://images.unsplash.com/photo-1540541338287-41700207dee6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWFjaCUyMHJlc29ydHxlbnwwfHx8fDE3NjM3MjI0MTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1540541338287-41700207dee6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWFjaCUyMHJlc29ydHxlbnwwfHx8fDE3NjM3MjI0MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "beach resort"
     },
     {
       "id": "phuket-villas",
       "description": "A private infinity pool villa overlooking the Andaman Sea in Phuket.",
-      "imageUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb29sJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb29sJTIwdmlsbGF8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "pool villa"
     },
     {
@@ -51,67 +51,67 @@
     {
       "id": "maldives-dhigu",
       "description": "A family walking on a wooden jetty towards their overwater villa in the Maldives.",
-      "imageUrl": "https://images.unsplash.com/photo-1646641678792-3298f941d55c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYWxkaXZlcyUyMGZhbWlseXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1646641678792-3298f941d55c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYWxkaXZlcyUyMGZhbWlseXxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "maldives family"
     },
     {
       "id": "maldives-kihavah",
       "description": "An overwater villa in a UNESCO Biosphere Reserve in the Maldives, with crystal-clear water.",
-      "imageUrl": "https://images.unsplash.com/photo-1602572878641-973c1b8679e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYWxkaXZlcyUyMHVuZXNjb3xlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1602572878641-973c1b8679e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYWxkaXZlcyUyMHVuZXNjb3xlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "maldives unesco"
     },
     {
       "id": "maldives-naladhu",
       "description": "An exclusive private villa with a pool opening directly onto a secluded white sand beach in the Maldives.",
-      "imageUrl": "https://images.unsplash.com/photo-1585911735226-1c39d1df845b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcml2YXRlJTIwaXNsYW5kfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1585911735226-1c39d1df845b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcml2YXRlJTIwaXNsYW5kfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "private island"
     },
     {
       "id": "cambodia-angkor",
       "description": "The iconic Angkor Wat temple complex at sunrise in Siem Reap, Cambodia.",
-      "imageUrl": "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbmdrb3IlMjB3YXR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbmdrb3IlMjB3YXR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "angkor wat"
     },
     {
       "id": "sri-lanka-tangalle",
       "description": "A clifftop view of the Indian Ocean from a luxury resort in Tangalle, Sri Lanka.",
-      "imageUrl": "https://images.unsplash.com/photo-1762104197915-088ef89e3ecf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcmlsYW5rYSUyMGNsaWZmdG9wfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1762104197915-088ef89e3ecf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcmlsYW5rYSUyMGNsaWZmdG9wfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "srilanka clifftop"
     },
     {
       "id": "sri-lanka-kalutara",
       "description": "A view where the Kalu Ganga river meets the Indian Ocean in Kalutara, Sri Lanka.",
-      "imageUrl": "https://images.unsplash.com/photo-1709926474736-d11e0b3fbd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcmlsYW5rYSUyMHJpdmVyfGVufDB8fHx8fDE3NjM3OTQyOTh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1709926474736-d11e0b3fbd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcmlsYW5rYSUyMHJpdmVyfGVufDB8fHx8fDE3NjM3OTQyOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "srilanka river"
     },
     {
       "id": "indonesia-uluwatu",
       "description": "Surfers catching waves below the dramatic cliffs of Uluwatu, Bali.",
-      "imageUrl": "https://images.unsplash.com/photo-1697900122920-db03eda15e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxpJTIwY2xpZmZzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1697900122920-db03eda15e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxpJTIwY2xpZmZzfGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bali cliffs"
     },
     {
       "id": "uae-qasr-al-sarab",
       "description": "The quintessential desert luxury experience, with camel riding across majestic dunes.",
-      "imageUrl": "https://images.unsplash.com/photo-1641049950555-b379b0bb4f62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNlcnQlMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1641049950555-b379b0bb4f62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNlcnQlMjByZXNvcnR8ZW58MHx8fHwxNzYzNzk0Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "desert resort"
     },
     {
       "id": "oman-jabal-akhdar",
       "description": "A luxury resort perched on the edge of a dramatic canyon in Jabal Akhdar, Oman.",
-      "imageUrl": "https://images.unsplash.com/photo-1702356740094-9ab385e04e48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxvbWFuJTIwY2FueW9ufGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1702356740094-9ab385e04e48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxvbWFuJTIwY2FueW9ufGVufDB8fHx8MTc2Mzc5NDI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "oman canyon"
     },
     {
       "id": "mozambique-bazaruto",
       "description": "A traditional dhow boat sailing on the clear turquoise waters of the Bazaruto Archipelago.",
-      "imageUrl": "https://images.unsplash.com/photo-1694124087978-de0233d0ead7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3phbWJpcXVlJTIwYm9hdHxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1694124087978-de0233d0ead7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3phbWJpcXVlJTIwYm9hdHxlbnwwfHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mozambique boat"
     },
     {
       "id": "zambia-victoria-falls",
       "description": "The immense and powerful Victoria Falls on the Zambezi River, seen from the Zambian side.",
-      "imageUrl": "https://images.unsplash.com/photo-1696652697930-6c9b0a91174c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2aWN0b3JpYSUyMGZhbGxzfGVufDB8fHx8fDE3NjM3OTQyOTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1696652697930-6c9b0a91174c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2aWN0b3JpYSUyMGZhbGxzfGVufDB8fHx8fDE3NjM3OTQyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "victoria falls"
     },
     {
@@ -147,7 +147,7 @@
     {
       "id": "ai-quiz-background",
       "description": "A stylish collage of travel images including a map, passport, and exotic locations.",
-      "imageUrl": "https://images.unsplash.com/photo-1737251008549-326023f7aa3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBjb2xsYWdlfGVufDB8fHx8fDE3NjM3OTQ3MzJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1737251008549-326023f7aa3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBjb2xsYWdlfGVufDB8fHx8fDE3NjM3OTQ3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "travel collage"
     },
     {
@@ -185,6 +185,108 @@
       "description": "A couple enjoying a cocktail on a beautiful beach at a luxury resort.",
       "imageUrl": "https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1080&q=80",
       "imageHint": "luxury resort"
+    },
+    {
+      "id": "room-deluxe-city",
+      "description": "A stylish, modern hotel room with a large window showing a city view.",
+      "imageUrl": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80",
+      "imageHint": "hotel room"
+    },
+    {
+      "id": "room-suite-river",
+      "description": "A luxurious suite with a balcony overlooking a wide river.",
+      "imageUrl": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80",
+      "imageHint": "river view"
+    },
+    {
+      "id": "room-suite-family",
+      "description": "A spacious hotel suite with multiple beds and a living area.",
+      "imageUrl": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80",
+      "imageHint": "family room"
+    },
+    {
+      "id": "room-club",
+      "description": "An elegant hotel room with premium amenities.",
+      "imageUrl": "https://images.unsplash.com/photo-1596436889106-be35e843f974?w=800&q=80",
+      "imageHint": "luxury room"
+    },
+    {
+      "id": "room-stateroom",
+      "description": "A luxurious cabin on a cruise ship with a view of the water.",
+      "imageUrl": "https://images.unsplash.com/photo-1604014237800-1c9102c219da?w=800&q=80",
+      "imageHint": "luxury cabin"
+    },
+    {
+      "id": "room-suite-jungle",
+      "description": "A suite with a balcony looking out over a dense jungle canopy.",
+      "imageUrl": "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800&q=80",
+      "imageHint": "jungle view"
+    },
+    {
+      "id": "room-bubble",
+      "description": "A transparent bubble lodge at night, with stars visible.",
+      "imageUrl": "https://images.unsplash.com/photo-1542401886-65d27afda266?w=800&q=80",
+      "imageHint": "bubble lodge"
+    },
+    {
+      "id": "room-garden-view",
+      "description": "A hotel room with a terrace opening into a lush tropical garden.",
+      "imageUrl": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=80",
+      "imageHint": "garden view"
+    },
+    {
+      "id": "room-lagoon-access",
+      "description": "A room with a deck that leads directly into a swimming pool lagoon.",
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80",
+      "imageHint": "pool access"
+    },
+    {
+      "id": "room-pool-villa",
+      "description": "A beautiful private villa with its own plunge pool and outdoor seating area.",
+      "imageUrl": "https://images.unsplash.com/photo-1613977257365-aaae5a9817ff?w=800&q=80",
+      "imageHint": "pool villa"
+    },
+    {
+      "id": "room-beach-villa",
+      "description": "A villa located directly on white sands, with a view of the ocean.",
+      "imageUrl": "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800&q=80",
+      "imageHint": "beach villa"
+    },
+    {
+      "id": "room-overwater-villa",
+      "description": "An iconic overwater bungalow with a deck and steps leading into turquoise water.",
+      "imageUrl": "https://images.unsplash.com/photo-1543385552-6a5839460013?w=800&q=80",
+      "imageHint": "overwater villa"
+    },
+    {
+      "id": "room-underwater",
+      "description": "An surreal underwater hotel room with fish swimming past the window.",
+      "imageUrl": "https://images.unsplash.com/photo-1534570115335-91144383a8c5?w=800&q=80",
+      "imageHint": "underwater room"
+    },
+    {
+      "id": "room-ocean-house",
+      "description": "A large, luxurious house on a private beach.",
+      "imageUrl": "https://images.unsplash.com/photo-1574367157818-a35f0c4d8722?w=800&q=80",
+      "imageHint": "ocean house"
+    },
+    {
+      "id": "room-residence",
+      "description": "A very large, opulent two-bedroom residence in a luxury resort.",
+      "imageUrl": "https://images.unsplash.com/photo-1611048264355-24b5c7e63414?w=800&q=80",
+      "imageHint": "luxury residence"
+    },
+    {
+      "id": "room-canyon-view",
+      "description": "A room with a balcony offering a spectacular view of a vast canyon.",
+      "imageUrl": "https://images.unsplash.com/photo-1568213813933-f5255c657685?w=800&q=80",
+      "imageHint": "canyon view"
+    },
+    {
+      "id": "room-desert-garden",
+      "description": "A room with a private garden patio in a desert setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1598539268297-76b940939d89?w=800&q=80",
+      "imageHint": "desert garden"
     }
   ]
 }

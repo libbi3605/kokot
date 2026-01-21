@@ -12,6 +12,7 @@ export type RoomOption = {
   type: string;
   priceModifier: number; // This will be an addition to the base price per night
   description: string;
+  imageId: string;
 };
 
 
@@ -51,9 +52,9 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
       ],
       roomOptions: [
-        { type: 'Deluxe Room', priceModifier: 0, description: 'Standard luxury with city views.' },
-        { type: 'River View Suite', priceModifier: 150, description: 'Spacious suite with stunning river views.' },
-        { type: 'Family Suite', priceModifier: 250, description: 'Two-bedroom suite perfect for families.' },
+        { type: 'Deluxe Room', priceModifier: 0, description: 'Standard luxury with city views.', imageId: 'room-deluxe-city' },
+        { type: 'River View Suite', priceModifier: 150, description: 'Spacious suite with stunning river views.', imageId: 'room-suite-river' },
+        { type: 'Family Suite', priceModifier: 250, description: 'Two-bedroom suite perfect for families.', imageId: 'room-suite-family' },
       ]
     },
     {
@@ -72,9 +73,9 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
       ],
       roomOptions: [
-        { type: 'Premier Room', priceModifier: 0, description: 'Elegant room with city views.' },
-        { type: 'Kasara Club Room', priceModifier: 200, description: 'Exclusive club lounge access and benefits.' },
-        { type: 'One-Bedroom Suite', priceModifier: 400, description: 'Spacious living area and premium amenities.' },
+        { type: 'Premier Room', priceModifier: 0, description: 'Elegant room with city views.', imageId: 'room-deluxe-city' },
+        { type: 'Kasara Club Room', priceModifier: 200, description: 'Exclusive club lounge access and benefits.', imageId: 'room-club' },
+        { type: 'One-Bedroom Suite', priceModifier: 400, description: 'Spacious living area and premium amenities.', imageId: 'room-suite-river' },
       ]
     },
     {
@@ -93,8 +94,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         { class: 'Business', price: 2800, originalPrice: 3500, features: ['Lie-flat-seats', 'Gourmet dining', 'Lounge access'] }
       ],
       roomOptions: [
-        { type: 'Dream Stateroom', priceModifier: 0, description: 'Luxurious cabin with full amenities.' },
-        { type: 'Grand Stateroom', priceModifier: 500, description: 'Larger cabin with private balcony.' },
+        { type: 'Dream Stateroom', priceModifier: 0, description: 'Luxurious cabin with full amenities.', imageId: 'room-stateroom' },
+        { type: 'Grand Stateroom', priceModifier: 500, description: 'Larger cabin with private balcony.', imageId: 'room-stateroom' },
       ]
     },
     {
@@ -113,8 +114,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         { class: 'Business', price: 3500, originalPrice: 4400, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
       ],
       roomOptions: [
-        { type: 'Three Country View Suite', priceModifier: 0, description: 'Suite with views of three countries.' },
-        { type: 'Jungle Bubble Lodge', priceModifier: 1000, description: 'Unique transparent bubble for stargazing.' },
+        { type: 'Three Country View Suite', priceModifier: 0, description: 'Suite with views of three countries.', imageId: 'room-suite-jungle' },
+        { type: 'Jungle Bubble Lodge', priceModifier: 1000, description: 'Unique transparent bubble for stargazing.', imageId: 'room-bubble' },
       ]
     },
     {
@@ -133,8 +134,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         { class: 'Business', price: 2900, originalPrice: 3625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
       ],
        roomOptions: [
-        { type: 'Premium Garden View', priceModifier: 0, description: 'Spacious room with garden views.' },
-        { type: 'Lagoon Access Suite', priceModifier: 200, description: 'Direct access to the resort\'s lagoon pool.' },
+        { type: 'Premium Garden View', priceModifier: 0, description: 'Spacious room with garden views.', imageId: 'room-garden-view' },
+        { type: 'Lagoon Access Suite', priceModifier: 200, description: 'Direct access to the resort\'s lagoon pool.', imageId: 'room-lagoon-access' },
       ]
     },
     {
@@ -153,8 +154,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 3000, originalPrice: 3800, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ],
         roomOptions: [
-            { type: 'Pool Villa', priceModifier: 0, description: 'Luxurious villa with a private pool.' },
-            { type: 'Lagoon Pool Villa', priceModifier: 200, description: 'Villa with direct access to the lagoon.' },
+            { type: 'Pool Villa', priceModifier: 0, description: 'Luxurious villa with a private pool.', imageId: 'room-pool-villa' },
+            { type: 'Lagoon Pool Villa', priceModifier: 200, description: 'Villa with direct access to the lagoon.', imageId: 'room-lagoon-access' },
         ]
     },
     {
@@ -173,8 +174,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         { class: 'Business', price: 3400, originalPrice: 4200, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
       ],
       roomOptions: [
-        { type: 'Deluxe Lawana', priceModifier: 0, description: 'Spacious room with a large balcony.' },
-        { type: 'Anantara Pool Villa', priceModifier: 350, description: 'Private pool villa with luxury amenities.' },
+        { type: 'Deluxe Lawana', priceModifier: 0, description: 'Spacious room with a large balcony.', imageId: 'room-deluxe-city' },
+        { type: 'Anantara Pool Villa', priceModifier: 350, description: 'Private pool villa with luxury amenities.', imageId: 'room-pool-villa' },
       ]
     },
     {
@@ -193,8 +194,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
         { class: 'Business', price: 3600, originalPrice: 4500, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
       ],
        roomOptions: [
-        { type: 'Pool Suite', priceModifier: 0, description: 'Luxurious suite with a private plunge pool.' },
-        { type: 'Ocean Garden Pool Suite', priceModifier: 400, description: 'Direct beach access and a larger private pool.' },
+        { type: 'Pool Suite', priceModifier: 0, description: 'Luxurious suite with a private plunge pool.', imageId: 'room-pool-villa' },
+        { type: 'Ocean Garden Pool Suite', priceModifier: 400, description: 'Direct beach access and a larger private pool.', imageId: 'room-beach-villa' },
       ]
     },
     // Maldives
@@ -214,8 +215,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ],
          roomOptions: [
-            { type: 'Sunrise Over Water Villa', priceModifier: 0, description: 'Wake up to stunning sunrises over the lagoon.' },
-            { type: 'Sunset Pool Villa', priceModifier: 300, description: 'Private pool and perfect sunset views.' },
+            { type: 'Sunrise Over Water Villa', priceModifier: 0, description: 'Wake up to stunning sunrises over the lagoon.', imageId: 'room-overwater-villa' },
+            { type: 'Sunset Pool Villa', priceModifier: 300, description: 'Private pool and perfect sunset views.', imageId: 'room-pool-villa' },
         ]
     },
     {
@@ -234,9 +235,9 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ],
         roomOptions: [
-            { type: 'Beach Pool Villa', priceModifier: 0, description: 'Private villa nestled on a pristine beach.' },
-            { type: 'Over Water Pool Villa', priceModifier: 500, description: 'Iconic villa with direct lagoon access.' },
-            { type: 'Underwater Residence', priceModifier: 20000, description: 'Sleep beneath the ocean surface.' },
+            { type: 'Beach Pool Villa', priceModifier: 0, description: 'Private villa nestled on a pristine beach.', imageId: 'room-beach-villa' },
+            { type: 'Over Water Pool Villa', priceModifier: 500, description: 'Iconic villa with direct lagoon access.', imageId: 'room-overwater-villa' },
+            { type: 'Underwater Residence', priceModifier: 20000, description: 'Sleep beneath the ocean surface.', imageId: 'room-underwater' },
         ]
     },
     {
@@ -255,8 +256,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 4500, originalPrice: 5600, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ],
         roomOptions: [
-            { type: 'Ocean House', priceModifier: 0, description: 'Stunning house with private pool and ocean views.' },
-            { type: 'Two Bedroom Residence', priceModifier: 5000, description: 'Expansive residence for groups or families.' },
+            { type: 'Ocean House', priceModifier: 0, description: 'Stunning house with private pool and ocean views.', imageId: 'room-ocean-house' },
+            { type: 'Two Bedroom Residence', priceModifier: 5000, description: 'Expansive residence for groups or families.', imageId: 'room-residence' },
         ]
     },
     // Cambodia
@@ -276,8 +277,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 2900, originalPrice: 3625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ],
         roomOptions: [
-            { type: 'Deluxe Suite', priceModifier: 0, description: 'Spacious and elegantly designed suite.' },
-            { type: 'Anantara Explorer Suite', priceModifier: 300, description: 'Includes a private driver for temple tours.' },
+            { type: 'Deluxe Suite', priceModifier: 0, description: 'Spacious and elegantly designed suite.', imageId: 'room-club' },
+            { type: 'Anantara Explorer Suite', priceModifier: 300, description: 'Includes a private driver for temple tours.', imageId: 'room-residence' },
         ]
     },
     // Sri Lanka
@@ -297,8 +298,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 3800, originalPrice: 4750, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ],
         roomOptions: [
-            { type: 'Premier Ocean View', priceModifier: 0, description: 'Room with beautiful ocean vistas.' },
-            { type: 'Garden Pool Villa', priceModifier: 300, description: 'Private villa with its own garden and pool.' },
+            { type: 'Premier Ocean View', priceModifier: 0, description: 'Room with beautiful ocean vistas.', imageId: 'room-ocean-house' },
+            { type: 'Garden Pool Villa', priceModifier: 300, description: 'Private villa with its own garden and pool.', imageId: 'room-pool-villa' },
         ]
     },
     {
@@ -317,8 +318,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 3800, originalPrice: 4750, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ],
         roomOptions: [
-            { type: 'Lagoon View Room', priceModifier: 0, description: 'Views of the serene Kalu Ganga lagoon.' },
-            { type: 'Ocean View Pool Suite', priceModifier: 250, description: 'Suite with ocean views and a plunge pool.' },
+            { type: 'Lagoon View Room', priceModifier: 0, description: 'Views of the serene Kalu Ganga lagoon.', imageId: 'room-suite-river' },
+            { type: 'Ocean View Pool Suite', priceModifier: 250, description: 'Suite with ocean views and a plunge pool.', imageId: 'room-pool-villa' },
         ]
     },
     // Indonesia
@@ -338,8 +339,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 3200, originalPrice: 4000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ],
         roomOptions: [
-            { type: 'Ocean View Suite', priceModifier: 0, description: 'Spacious suite with views of the Indian Ocean.' },
-            { type: 'Cliff Edge Oceanfront Suite', priceModifier: 200, description: 'Dramatic views from the edge of the cliff.' },
+            { type: 'Ocean View Suite', priceModifier: 0, description: 'Spacious suite with views of the Indian Ocean.', imageId: 'room-ocean-house' },
+            { type: 'Cliff Edge Oceanfront Suite', priceModifier: 200, description: 'Dramatic views from the edge of the cliff.', imageId: 'room-canyon-view' },
         ]
     },
     // Middle East
@@ -360,8 +361,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 2100, originalPrice: 2625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ],
         roomOptions: [
-            { type: 'Deluxe Garden Room', priceModifier: 0, description: 'Room with a private garden terrace.' },
-            { type: 'One Bedroom Pool Villa', priceModifier: 800, description: 'Expansive villa with a private plunge pool.' },
+            { type: 'Deluxe Garden Room', priceModifier: 0, description: 'Room with a private garden terrace.', imageId: 'room-desert-garden' },
+            { type: 'One Bedroom Pool Villa', priceModifier: 800, description: 'Expansive villa with a private plunge pool.', imageId: 'room-pool-villa' },
         ]
     },
     // Oman
@@ -381,8 +382,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 2400, originalPrice: 3000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ],
         roomOptions: [
-            { type: 'Canyon View Room', priceModifier: 0, description: 'Room with a balcony overlooking the canyon.' },
-            { type: 'Cliff Pool Villa', priceModifier: 1000, description: 'Private villa with a pool on the cliff edge.' },
+            { type: 'Canyon View Room', priceModifier: 0, description: 'Room with a balcony overlooking the canyon.', imageId: 'room-canyon-view' },
+            { type: 'Cliff Pool Villa', priceModifier: 1000, description: 'Private villa with a pool on the cliff edge.', imageId: 'room-pool-villa' },
         ]
     },
     // Africa
@@ -403,8 +404,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 4800, originalPrice: 6000, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ],
         roomOptions: [
-            { type: 'Beach Villa', priceModifier: 0, description: 'Charming villa with direct access to the beach.' },
-            { type: 'Sea View Pool Villa', priceModifier: 500, description: 'Private pool and panoramic ocean views.' },
+            { type: 'Beach Villa', priceModifier: 0, description: 'Charming villa with direct access to the beach.', imageId: 'room-beach-villa' },
+            { type: 'Sea View Pool Villa', priceModifier: 500, description: 'Private pool and panoramic ocean views.', imageId: 'room-pool-villa' },
         ]
     },
     // Zambia
@@ -424,8 +425,8 @@ const destinationsData: Omit<Destination, 'itinerary' | 'image'>[] = [
             { class: 'Business', price: 4500, originalPrice: 5625, features: ['Lie-flat seats', 'Gourmet dining', 'Lounge access'] }
         ],
         roomOptions: [
-            { type: 'Luxury King Room', priceModifier: 0, description: 'Elegant room with Victorian-style decor.' },
-            { type: 'Livingstone Suite', priceModifier: 600, description: 'Spacious suite with a separate lounge and river views.' },
+            { type: 'Luxury King Room', priceModifier: 0, description: 'Elegant room with Victorian-style decor.', imageId: 'room-club' },
+            { type: 'Livingstone Suite', priceModifier: 600, description: 'Spacious suite with a separate lounge and river views.', imageId: 'room-residence' },
         ]
     }
 ];
