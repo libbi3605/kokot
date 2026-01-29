@@ -287,6 +287,30 @@
       "description": "A room with a private garden patio in a desert setting.",
       "imageUrl": "https://images.unsplash.com/photo-1598539268297-76b940939d89?w=800&q=80",
       "imageHint": "desert garden"
+    },
+    {
+      "id": "merch-gift-card",
+      "description": "A beautifully designed travel gift card held in hand.",
+      "imageUrl": "https://images.unsplash.com/photo-1556742502-ec7c0e2f34b1?w=800&q=80",
+      "imageHint": "gift card"
+    },
+    {
+      "id": "merch-t-shirt",
+      "description": "A black t-shirt hanging on a rack with a plain background.",
+      "imageUrl": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+      "imageHint": "t-shirt mockup"
+    },
+    {
+      "id": "merch-cap",
+      "description": "A stylish black baseball cap on a clean background.",
+      "imageUrl": "https://images.unsplash.com/photo-1588850561407-ed27b385e97b?w=800&q=80",
+      "imageHint": "cap mockup"
+    },
+    {
+      "id": "merch-tote-bag",
+      "description": "A person holding a blank canvas tote bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1594495894542-a46cc73e081a?w=800&q=80",
+      "imageHint": "tote bag"
     }
   ]
 }

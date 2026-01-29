@@ -1,0 +1,122 @@
+'use client';
+
+import { useState } from 'react';
+import Image from 'next/image';
+import { getMerchItems, voucherOptions, type MerchItem } from '@/lib/merch';
+import placeholderData from '@/lib/placeholder-images.json';
+import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
+import { ShoppingBag, Ticket } from 'lucide-react';
+import { useToast } from '@/hooks/use-toast';
+
+function MerchCard({ item }: { item: MerchItem }) {
+  const { toast } = useToast();
+
+  const handleAddToCart = () => {
+    toast({
+      title: 'Added to Cart',
+      description: `${item.name} has been added to your cart.`,
+    });
+  };
+
+  return (
+    <Card className="flex flex-col overflow-hidden group transition-all duration-300 hover:shadow-primary/20 hover:border-primary/50 hover:-translate-y-2">
+      <CardHeader className="p-0 relative">
+        <div className="relative h-72 w-full">
+          {item.image && (
+            <Image
+              src={item.image.imageUrl}
+              alt={item.image.description}
+              fill
+              className="object-cover animate-kenburns"
+              data-ai-hint={item.image.imageHint}
+            />
+          )}
+        </div>
+      </CardHeader>
+      <CardContent className="flex-grow p-6 bg-card">
+        <h3 className="font-headline text-xl font-bold mb-2 text-primary">{item.name}</h3>
+        <p className="text-sm text-foreground/70 line-clamp-2">{item.description}</p>
+      </CardContent>
+      <CardFooter className="p-6 pt-0 flex justify-between items-center bg-card border-t border-primary/10">
+        <p className="font-bold text-2xl text-primary">€{item.price.toFixed(2)}</p>
+        <Button onClick={handleAddToCart}>Add to Cart</Button>
+      </CardFooter>
+    </Card>
+  );
+}
+
+export default function MerchPage() {
+  const merchItems = getMerchItems();
+  const giftCardImage = placeholderData.placeholderImages.find(p => p.id === 'merch-gift-card');
+  const [voucherAmount, setVoucherAmount] = useState(voucherOptions[3].toString());
+  const { toast } = useToast();
+
+  const handleBuyVoucher = () => {
+    toast({
+      title: 'Voucher Added',
+      description: `A €${voucherAmount} gift voucher has been added to your cart.`,
+    });
+  };
+
+  return (
+    <div>
+        <div className="container mx-auto px-4 py-24">
+            <div className="text-center max-w-3xl mx-auto">
+                <ShoppingBag className="mx-auto h-16 w-16 text-primary mb-6" />
+                <h1 className="font-headline text-5xl md:text-6xl text-primary">Merchandise & Gift Vouchers</h1>
+                <p className="text-lg text-foreground/70 mt-4">
+                Take a piece of your journey home with you. Explore our exclusive merchandise or give the gift of travel with a voucher.
+                </p>
+            </div>
+
+            <section className="mt-20">
+                 <h2 className="font-headline text-4xl font-bold mb-8 border-b-2 border-primary/20 pb-4 text-primary/90 flex items-center gap-4"><Ticket/> Gift Vouchers</h2>
+                <Card className="overflow-hidden md:shadow-2xl border-primary/20 grid md:grid-cols-2 items-center">
+                    <div className="order-1 md:order-2 h-64 md:h-[450px] relative">
+                    {giftCardImage && (
+                        <Image 
+                        src={giftCardImage.imageUrl}
+                        alt={giftCardImage.description}
+                        fill
+                        className="object-cover animate-kenburns"
+                        data-ai-hint={giftCardImage.imageHint}
+                        />
+                    )}
+                    </div>
+                     <div className="p-8 md:p-12 order-2 md:order-1">
+                        <CardTitle className="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">Give the Gift of Adventure</CardTitle>
+                        <CardDescription className="text-lg text-foreground/70 mb-8">
+                            Perfect for any occasion, an Exotic Escapes gift voucher is a passport to unforgettable memories. Choose an amount and send your loved one on their next dream journey.
+                        </CardDescription>
+
+                        <div className="flex flex-col sm:flex-row gap-4 items-center">
+                            <Select value={voucherAmount} onValueChange={setVoucherAmount}>
+                                <SelectTrigger className="w-full sm:w-[180px] h-12 text-lg">
+                                    <SelectValue placeholder="Amount" />
+                                </SelectTrigger>
+                                <SelectContent>
+                                    {voucherOptions.map(amount => (
+                                    <SelectItem key={amount} value={amount.toString()}>€{amount}</SelectItem>
+                                    ))}
+                                </SelectContent>
+                            </Select>
+                            <Button onClick={handleBuyVoucher} size="lg" className="w-full sm:w-auto h-12 text-base">Buy Voucher</Button>
+                        </div>
+                    </div>
+                </Card>
+            </section>
+
+            <section className="mt-24">
+                <h2 className="font-headline text-4xl font-bold mb-8 border-b-2 border-primary/20 pb-4 text-primary/90">Exclusive Merchandise</h2>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    {merchItems.map(item => (
+                    <MerchCard key={item.id} item={item} />
+                    ))}
+                </div>
+            </section>
+        </div>
+    </div>
+  );
+}
