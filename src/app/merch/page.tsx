@@ -86,24 +86,27 @@ export default function MerchPage() {
                     )}
                     </div>
                      <div className="p-8 md:p-12 order-2 md:order-1">
-                        <CardTitle className="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">Give the Gift of Adventure</CardTitle>
-                        <CardDescription className="text-lg text-foreground/70 mb-8">
-                            Perfect for any occasion, an Exotic Escapes gift voucher is a passport to unforgettable memories. Choose an amount and send your loved one on their next dream journey.
-                        </CardDescription>
-
-                        <div className="flex flex-col sm:flex-row gap-4 items-center">
-                            <Select value={voucherAmount} onValueChange={setVoucherAmount}>
-                                <SelectTrigger className="w-full sm:w-[180px] h-12 text-lg">
-                                    <SelectValue placeholder="Amount" />
-                                </SelectTrigger>
-                                <SelectContent>
-                                    {voucherOptions.map(amount => (
-                                    <SelectItem key={amount} value={amount.toString()}>€{amount}</SelectItem>
-                                    ))}
-                                </SelectContent>
-                            </Select>
-                            <Button onClick={handleBuyVoucher} size="lg" className="w-full sm:w-auto h-12 text-base">Buy Voucher</Button>
-                        </div>
+                        <CardHeader className="p-0">
+                            <CardTitle className="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">Give the Gift of Adventure</CardTitle>
+                            <CardDescription className="text-lg text-foreground/70 mb-8">
+                                Perfect for any occasion, an Exotic Escapes gift voucher is a passport to unforgettable memories. Choose an amount and send your loved one on their next dream journey.
+                            </CardDescription>
+                        </CardHeader>
+                        <CardContent className="p-0">
+                            <div className="flex flex-col sm:flex-row gap-4 items-center">
+                                <Select value={voucherAmount} onValueChange={setVoucherAmount}>
+                                    <SelectTrigger className="w-full sm:w-[180px] h-12 text-lg">
+                                        <SelectValue placeholder="Amount" />
+                                    </SelectTrigger>
+                                    <SelectContent>
+                                        {voucherOptions.map(amount => (
+                                        <SelectItem key={amount} value={amount.toString()}>€{amount}</SelectItem>
+                                        ))}
+                                    </SelectContent>
+                                </Select>
+                                <Button onClick={handleBuyVoucher} size="lg" className="w-full sm:w-auto h-12 text-base">Buy Voucher</Button>
+                            </div>
+                        </CardContent>
                     </div>
                 </Card>
             </section>
