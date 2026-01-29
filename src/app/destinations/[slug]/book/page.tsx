@@ -8,6 +8,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Separator } from '@/components/ui/separator';
 import { useEffect, useState, useMemo } from 'react';
 import { Skeleton } from '@/components/ui/skeleton';
+import { loadStripe } from '@stripe/stripe-js';
+import { Elements } from '@stripe/react-stripe-js';
 
 function BookingPageSkeleton() {
   return (
@@ -53,6 +55,7 @@ function BookingPageSkeleton() {
   );
 }
 
+const stripePromise = loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY!);
 
 export default function BookingPage() {
   const router = useRouter();
@@ -158,7 +161,11 @@ export default function BookingPage() {
                 </CardDescription>
               </CardHeader>
               <CardContent>
-                <BookingForm onFormSubmit={handleBookingSubmit} totalPrice={totalPrice} />
+                <Elements stripe={stripePromise} options={{
+                    // You can pass options here, e.g., to customize appearance
+                  }}>
+                  <BookingForm onFormSubmit={handleBookingSubmit} totalPrice={totalPrice} />
+                </Elements>
               </CardContent>
             </Card>
           </div>
