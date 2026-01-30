@@ -3,11 +3,10 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { getMerchItems, voucherOptions, type MerchItem } from '@/lib/merch';
-import placeholderData from '@/lib/placeholder-images.json';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
-import { ShoppingBag, Ticket } from 'lucide-react';
+import { ShoppingBag, Ticket, MountainSnow } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 
 function MerchCard({ item }: { item: MerchItem }) {
@@ -49,7 +48,6 @@ function MerchCard({ item }: { item: MerchItem }) {
 
 export default function MerchPage() {
   const merchItems = getMerchItems();
-  const giftCardImage = placeholderData.placeholderImages.find(p => p.id === 'merch-gift-card');
   const [voucherAmount, setVoucherAmount] = useState(voucherOptions[3].toString());
   const { toast } = useToast();
 
@@ -74,16 +72,8 @@ export default function MerchPage() {
             <section className="mt-20">
                  <h2 className="font-headline text-4xl font-bold mb-8 border-b-2 border-primary/20 pb-4 text-primary/90 flex items-center gap-4"><Ticket/> Gift Vouchers</h2>
                 <Card className="overflow-hidden md:shadow-2xl border-primary/20 grid md:grid-cols-2 items-center">
-                    <div className="order-1 md:order-2 h-64 md:h-[450px] relative">
-                    {giftCardImage && (
-                        <Image 
-                        src={giftCardImage.imageUrl}
-                        alt={giftCardImage.description}
-                        fill
-                        className="object-cover animate-kenburns"
-                        data-ai-hint={giftCardImage.imageHint}
-                        />
-                    )}
+                    <div className="order-1 md:order-2 h-64 md:h-[450px] relative bg-primary/5 flex items-center justify-center">
+                      <MountainSnow className="w-32 h-32 text-primary/20" />
                     </div>
                      <div className="p-8 md:p-12 order-2 md:order-1">
                         <CardHeader className="p-0">

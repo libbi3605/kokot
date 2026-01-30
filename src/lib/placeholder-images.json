@@ -283,12 +283,6 @@
       "imageHint": "desert garden"
     },
     {
-      "id": "merch-gift-card",
-      "description": "An airline ticket and passport, representing a travel voucher.",
-      "imageUrl": "https://images.unsplash.com/photo-1502945015378-d92942b5f52b?w=1080&q=80",
-      "imageHint": "travel voucher"
-    },
-    {
       "id": "merch-t-shirt",
       "description": "A black t-shirt hanging on a rack with a plain background.",
       "imageUrl": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
@@ -297,7 +291,7 @@
     {
       "id": "merch-cap",
       "description": "A stylish black baseball cap on a textured surface.",
-      "imageUrl": "https://images.unsplash.com/photo-1529958030586-3aae4ca485ff?w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1628149154928-b8045a13c9c9?w=1080&q=80",
       "imageHint": "black cap"
     },
     {
