@@ -108,12 +108,17 @@ export default {
           '50%': { 'background-position': '100% 50%' },
           '100%': { 'background-position': '0% 50%' },
         },
+        'color-change': {
+          '0%, 100%': { color: 'hsl(180, 100%, 50%)' }, // cyan
+          '50%': { color: 'hsl(280, 100%, 65%)' }, // purple/magenta-ish
+        }
       },
       animation: {
         'accordion-down': 'accordion-down 0.3s ease-out',
         'accordion-up': 'accordion-up 0.3s ease-out',
         'kenburns': 'kenburns 10s ease-out forwards',
         'background-pan': 'background-pan 6s ease-in-out infinite',
+        'color-change': 'color-change 10s ease-in-out infinite',
       },
     },
   },

@@ -101,15 +101,9 @@ export default function MerchPage() {
                         <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-primary/20 opacity-30"></div>
                         <div className="relative">
                             <MountainSnow 
-                                className="w-40 h-40 text-cyan-300"
-                                style={{ filter: 'drop-shadow(0 0 5px currentColor) drop-shadow(0 0 15px currentColor)'}}
+                                className="w-40 h-40 animate-color-change"
+                                style={{ filter: 'drop-shadow(0 0 10px currentColor) drop-shadow(0 0 25px currentColor)'}}
                             />
-                            <div className="absolute inset-0 animate-pulse duration-1000">
-                                <MountainSnow 
-                                    className="w-40 h-40 text-cyan-300 opacity-75"
-                                    style={{ filter: 'drop-shadow(0 0 10px currentColor) drop-shadow(0 0 25px currentColor)'}}
-                                />
-                            </div>
                         </div>
                     </div>
                      <div className="p-8 md:p-12 order-2 md:order-1">
