@@ -145,12 +145,6 @@
       "imageHint": "clear water"
     },
     {
-      "id": "ai-quiz-background",
-      "description": "A stylish collage of travel images including a map, passport, and exotic locations.",
-      "imageUrl": "https://images.unsplash.com/photo-1737251008549-326023f7aa3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBjb2xsYWdlfGVufDB8fHx8fDE3NjM3OTQ3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "travel collage"
-    },
-    {
       "id": "maldives-dolphins",
       "description": "Dolphins jumping out of the water next to a sailboat at sunset in the Maldives.",
       "imageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
@@ -267,7 +261,7 @@
     {
       "id": "room-ocean-house",
       "description": "A large, luxurious house on a private beach.",
-      "imageUrl": "https://images.unsplash.com/photo-1574367157818-a35f0c4d8722?w=800&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1574367157818-a43f0c4d8722?w=800&q=80",
       "imageHint": "ocean house"
     },
     {
@@ -290,9 +284,9 @@
     },
     {
       "id": "merch-gift-card",
-      "description": "A beautifully designed travel gift card held in hand.",
-      "imageUrl": "https://images.unsplash.com/photo-1556742502-ec7c0e2f34b1?w=800&q=80",
-      "imageHint": "gift card"
+      "description": "An airline ticket and passport, representing a travel voucher.",
+      "imageUrl": "https://images.unsplash.com/photo-1502945015378-d92942b5f52b?w=1080&q=80",
+      "imageHint": "travel voucher"
     },
     {
       "id": "merch-t-shirt",
@@ -302,9 +296,9 @@
     },
     {
       "id": "merch-cap",
-      "description": "A stylish black baseball cap on a clean background.",
-      "imageUrl": "https://images.unsplash.com/photo-1588850561407-ed27b385e97b?w=800&q=80",
-      "imageHint": "cap mockup"
+      "description": "A stylish black baseball cap on a textured surface.",
+      "imageUrl": "https://images.unsplash.com/photo-1529958030586-3aae4ca485ff?w=1080&q=80",
+      "imageHint": "black cap"
     },
     {
       "id": "merch-tote-bag",
