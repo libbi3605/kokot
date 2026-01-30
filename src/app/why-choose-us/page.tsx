@@ -26,11 +26,6 @@ export default function WhyChooseUsPage() {
       description: 'As a multi-award-winning agency, we hold a Certificate of Excellence for our unwavering commitment to reliability, quality, and customer satisfaction.'
     },
     {
-      icon: <Sparkles className="w-8 h-8 text-primary" />,
-      title: 'AI-Personalized Planning',
-      description: 'Our unique AI Travel Style Quiz analyzes your preferences to recommend the perfect destination and craft a bespoke itinerary, complete with a personalized discount.'
-    },
-    {
       icon: <HeartHandshake className="w-8 h-8 text-primary" />,
       title: 'Dedicated Support',
       description: 'From your first click to your flight home, our dedicated support team is here to ensure your travel is seamless, safe, and absolutely unforgettable.'

@@ -30,13 +30,10 @@ export default function TermsPage() {
         <h2>3. Travel Documents</h2>
         <p>It is the traveler's responsibility to ensure they have a valid passport, any necessary visas, and have met all health requirements for their destination. Exotic Escapes is not liable for any costs incurred due to failure to comply with these requirements.</p>
 
-        <h2>4. Use of AI Tools</h2>
-        <p>Our AI-powered tools, such as the Travel Style Quiz, are provided as a guide to help you find suitable travel packages. The recommendations are based on the data you provide and our available packages. While we strive for accuracy, the final choice and responsibility for the booking rests with you. Discounts offered through these tools are subject to their own specific terms.</p>
-
-        <h2>5. Limitation of Liability</h2>
+        <h2>4. Limitation of Liability</h2>
         <p>Exotic Escapes acts as an agent for hotels, airlines, and other service providers. We are not liable for any injury, damage, loss, accident, delay, or irregularity which may be occasioned by reason of any defect in any vehicle, or through the acts or default of any company or person engaged in conveying the passenger or in carrying out the arrangements of the tour. We accept no responsibility for losses or additional expenses due to delay or changes in air or other services, sickness, weather, strike, war, quarantine, or other causes.</p>
         
-        <h2>6. Changes to these Terms</h2>
+        <h2>5. Changes to these Terms</h2>
         <p>We reserve the right to amend these terms and conditions at any time. The latest version will always be posted on our website, and we encourage you to review it before booking.</p>
       </div>
     </div>

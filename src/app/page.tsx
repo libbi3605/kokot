@@ -16,7 +16,6 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 export default function Home() {
   const destinations = getDestinations();
   const featuredDestinations = destinations.filter(d => ['16', '46', '44'].includes(d.id));
-  const quizImage = placeholderData.placeholderImages.find(p => p.id === 'ai-quiz-background');
   const experiences = getExperiences();
   
   const countries = [...new Set(destinations.map(dest => dest.location.split(', ').pop() || ''))].filter(Boolean);
@@ -172,38 +171,6 @@ export default function Home() {
                   </Card>
                 ))}
             </div>
-          </div>
-        </section>
-
-        <section className="py-20 md:py-32 bg-card/50">
-          <div className="container mx-auto px-4">
-              <Card className="overflow-hidden bg-card md:shadow-2xl border-primary/20">
-                <div className="grid md:grid-cols-2 items-center">
-                    <div className="p-8 md:p-16 text-center md:text-left">
-                      <h3 className="font-headline text-3xl md:text-4xl font-bold mb-4 text-primary">Don't Know Where to Go?</h3>
-                      <p className="text-foreground/70 mb-8 text-lg">
-                          Let our AI Travel Stylist design your perfect holiday. Take our quick quiz to discover your ideal destination and unlock an exclusive, personalized discount on your dream package.
-                      </p>
-                      <Button asChild size="lg" className="font-bold tracking-wider">
-                          <Link href="/travel-style-quiz">
-                            Take the AI Travel Style Quiz <ArrowRight className="ml-2" />
-                          </Link>
-                      </Button>
-                    </div>
-                    <div className="hidden md:block h-80 md:h-full relative">
-                      {quizImage && (
-                          <Image
-                              src={quizImage.imageUrl}
-                              alt={quizImage.description}
-                              fill
-                              className="object-cover animate-kenburns"
-                              data-ai-hint={quizImage.imageHint}
-                          />
-                      )}
-                      <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent md:bg-gradient-to-l"></div>
-                    </div>
-                </div>
-              </Card>
           </div>
         </section>
 

@@ -22,10 +22,6 @@ export default function FAQPage() {
       answer: "Yes, to an extent. While our packages are curated for the best experience, we can often accommodate requests for longer stays, room upgrades, or special arrangements for occasions like anniversaries or birthdays. For fully bespoke travel, please use our AI Travel Quiz or contact our support team."
     },
     {
-      question: "What is the AI Travel Style Quiz?",
-      answer: "Our AI Travel Style Quiz is a short, fun questionnaire that analyzes your travel preferences to recommend the perfect destinations for you. Upon completion, you also unlock a special personalized discount for your recommended packages."
-    },
-    {
       question: "How does the 'Compare Packages' feature work?",
       answer: "You can add up to three different travel packages to your comparison list by clicking the 'plus' icon on any destination card. Then, navigate to the 'Compare' page to see a side-by-side breakdown of their features, pricing, and itineraries."
     },

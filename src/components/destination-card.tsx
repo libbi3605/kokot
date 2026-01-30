@@ -107,7 +107,7 @@ export function DestinationCard({ destination }: DestinationCardProps) {
         </div>
         <div className="flex w-full gap-2 mt-4">
             <Button asChild className='font-bold flex-grow'>
-              <Link href={`/destinations/${destination.slug}?price=${totalPrice}`}>View Package</Link>
+              <Link href={`/destinations/${destination.slug}`}>View Package</Link>
             </Button>
             <Button
                 variant="outline"

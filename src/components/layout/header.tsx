@@ -33,7 +33,6 @@ export function AppHeader() {
           <Link href="/merch" className="text-foreground/80 hover:text-primary transition-colors duration-300">Merch</Link>
           <Link href="/compare" className="text-foreground/80 hover:text-primary transition-colors duration-300">Compare</Link>
           <Link href="/#why-us" className="text-foreground/80 hover:text-primary transition-colors duration-300">Loyalty</Link>
-          <Link href="/travel-style-quiz" className="text-foreground/80 hover:text-primary transition-colors duration-300">AI Travel Quiz</Link>
           <Link href="/faq" className="text-foreground/80 hover:text-primary transition-colors duration-300">FAQ</Link>
         </nav>
 
@@ -78,9 +77,6 @@ export function AppHeader() {
                     </SheetClose>
                     <SheetClose asChild>
                          <Link href="/#why-us" className="hover:text-primary transition-colors">Loyalty</Link>
-                    </SheetClose>
-                    <SheetClose asChild>
-                         <Link href="/travel-style-quiz" className="hover:text-primary transition-colors">AI Travel Quiz</Link>
                     </SheetClose>
                     <SheetClose asChild>
                          <Link href="/faq" className="hover:text-primary transition-colors">FAQ</Link>
