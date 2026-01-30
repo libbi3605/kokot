@@ -11,7 +11,7 @@ export function AppFooter() {
         <div className="grid grid-cols-2 md:grid-cols-6 gap-12">
             <div className='col-span-2 md:col-span-2'>
                 <div className="flex items-center gap-2 mb-4">
-                  <MountainSnow className="text-primary h-8 w-8" />
+                  <MountainSnow className="h-8 w-8 animate-color-change" style={{ filter: 'drop-shadow(0 0 8px currentColor)' }} />
                   <span className="font-headline text-2xl font-bold">Exotic Escapes</span>
                 </div>
                 <p className="text-sm text-foreground/60 mb-6">A family-owned legacy from Germany, crafting bespoke luxury travel packages to the world's most breathtaking destinations.</p>

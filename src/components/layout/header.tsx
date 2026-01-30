@@ -1,3 +1,4 @@
+
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { MountainSnow, Menu, ChevronDown } from 'lucide-react';
@@ -22,7 +23,7 @@ export function AppHeader() {
     <header className="bg-background/30 backdrop-blur-lg sticky top-0 left-0 right-0 z-40 border-b border-primary/10">
       <div className="container mx-auto px-4 flex items-center justify-between h-20">
         <Link href="/" className="flex items-center gap-2 group">
-          <MountainSnow className="text-primary group-hover:animate-pulse" />
+          <MountainSnow className="h-8 w-8 animate-color-change" style={{ filter: 'drop-shadow(0 0 8px currentColor)' }} />
           <span className="font-headline text-2xl font-bold tracking-wider text-foreground">Exotic Escapes</span>
         </Link>
         
