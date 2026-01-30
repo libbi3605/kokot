@@ -72,13 +72,25 @@ export default function MerchPage() {
             <section className="mt-20">
                  <h2 className="font-headline text-4xl font-bold mb-8 border-b-2 border-primary/20 pb-4 text-primary/90 flex items-center gap-4"><Ticket/> Gift Vouchers</h2>
                 <Card className="overflow-hidden md:shadow-2xl border-primary/20 grid md:grid-cols-2 items-center">
-                    <div className="order-1 md:order-2 h-64 md:h-[450px] relative bg-primary/5 flex items-center justify-center">
-                      <MountainSnow className="w-32 h-32 text-primary/20" />
+                    <div className="order-1 md:order-2 h-64 md:h-[450px] relative bg-black/90 flex items-center justify-center overflow-hidden">
+                        <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-primary/20 opacity-30"></div>
+                        <div className="relative">
+                            <MountainSnow 
+                                className="w-40 h-40 text-cyan-300"
+                                style={{ filter: 'drop-shadow(0 0 5px currentColor) drop-shadow(0 0 15px currentColor)'}}
+                            />
+                            <div className="absolute inset-0 animate-pulse duration-1000">
+                                <MountainSnow 
+                                    className="w-40 h-40 text-cyan-300 opacity-75"
+                                    style={{ filter: 'drop-shadow(0 0 10px currentColor) drop-shadow(0 0 25px currentColor)'}}
+                                />
+                            </div>
+                        </div>
                     </div>
                      <div className="p-8 md:p-12 order-2 md:order-1">
-                        <CardHeader className="p-0">
+                        <CardHeader className="p-0 mb-8">
                             <CardTitle className="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">Give the Gift of Adventure</CardTitle>
-                            <CardDescription className="text-lg text-foreground/70 mb-8">
+                            <CardDescription className="text-lg text-foreground/70">
                                 Perfect for any occasion, an Exotic Escapes gift voucher is a passport to unforgettable memories. Choose an amount and send your loved one on their next dream journey.
                             </CardDescription>
                         </CardHeader>
