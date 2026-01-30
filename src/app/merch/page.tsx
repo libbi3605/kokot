@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { ShoppingBag, Ticket, MountainSnow } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
+import { createCheckoutSession } from '@/app/actions/create-checkout-session';
 
 function MerchCard({ item }: { item: MerchItem }) {
   const { toast } = useToast();
@@ -50,12 +51,36 @@ export default function MerchPage() {
   const merchItems = getMerchItems();
   const [voucherAmount, setVoucherAmount] = useState(voucherOptions[3].toString());
   const { toast } = useToast();
+  const [isCreatingCheckout, setIsCreatingCheckout] = useState(false);
 
-  const handleBuyVoucher = () => {
-    toast({
-      title: 'Voucher Added',
-      description: `A €${voucherAmount} gift voucher has been added to your cart.`,
-    });
+  const handleBuyVoucher = async () => {
+    setIsCreatingCheckout(true);
+    try {
+      const response = await createCheckoutSession({
+        amount: Number(voucherAmount),
+        currency: 'eur',
+        name: `Exotic Escapes Gift Voucher €${voucherAmount}`,
+      });
+
+      if (response.error || !response.url) {
+        toast({
+          variant: 'destructive',
+          title: 'Error',
+          description: response.error || 'Could not create payment session. Please try again.',
+        });
+        setIsCreatingCheckout(false);
+        return;
+      }
+      
+      window.location.href = response.url;
+    } catch (error) {
+        toast({
+          variant: 'destructive',
+          title: 'Error',
+          description: 'An unexpected error occurred. Please try again.',
+        });
+        setIsCreatingCheckout(false);
+    }
   };
 
   return (
@@ -106,7 +131,9 @@ export default function MerchPage() {
                                         ))}
                                     </SelectContent>
                                 </Select>
-                                <Button onClick={handleBuyVoucher} size="lg" className="w-full sm:w-auto h-12 text-base">Buy Voucher</Button>
+                                <Button onClick={handleBuyVoucher} size="lg" className="w-full sm:w-auto h-12 text-base" disabled={isCreatingCheckout}>
+                                    {isCreatingCheckout ? 'Processing...' : 'Buy Voucher'}
+                                </Button>
                             </div>
                         </CardContent>
                     </div>
