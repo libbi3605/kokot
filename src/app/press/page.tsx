@@ -1,4 +1,3 @@
-
 import { Newspaper } from "lucide-react";
 
 export default function PressPage() {

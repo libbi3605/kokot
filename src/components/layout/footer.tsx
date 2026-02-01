@@ -1,4 +1,3 @@
-
 import Link from 'next/link';
 import { MountainSnow, Facebook, Twitter, Instagram, Youtube, ArrowRight } from 'lucide-react';
 import { Input } from '../ui/input';

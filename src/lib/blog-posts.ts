@@ -14,32 +14,6 @@ export type BlogPost = {
 
 const blogPostsData: Omit<BlogPost, 'image'>[] = [
   {
-    id: '2',
-    slug: 'how-ai-is-revolutionizing-luxury-travel-planning',
-    title: 'No More Guesswork: How AI is Crafting Your Dream Vacation',
-    author: 'Lars Meier',
-    date: '2024-07-22',
-    imageId: 'blog-ai-quiz',
-    excerpt: 'Tired of endless scrolling for vacation ideas? Learn how Exotic Escapes\' AI Travel Style Quiz analyzes your unique preferences to recommend the perfect destination, saving you time and unlocking exclusive discounts.',
-    content: `
-<p class="lead">In the age of information overload, planning a vacation can feel less like an exciting prelude and more like a full-time research project. We scroll through countless blogs, reviews, and travel sites, often ending up more confused than when we started. What if you could skip the guesswork and get straight to your perfect, personalized travel recommendation? That's exactly what our <strong>AI Travel Style Quiz</strong> is designed to do.</p>
-
-<h3 class="font-headline text-2xl font-bold mt-8 mb-4">The Magic Behind the Machine</h3>
-<p>Our proprietary AI quiz is more than just a simple questionnaire. It's a sophisticated tool that acts as your personal travel consultant. By answering a few simple, intuitive questions about your ideal vacation pace, preferred scenery, and travel priorities, you provide our AI with the data it needs to work its magic.</p>
-<p class="mt-4">The algorithm analyzes your responses against our entire portfolio of curated destinations and experiences. It doesn't just match keywords; it understands nuances. It knows that a desire for "relaxation" and "culture" might point to a serene riverside resort in Chiang Mai, while a love for "adventure" and "wildlife" could lead you to the majestic Victoria Falls in Zambia.</p>
-
-<h3 class="font-headline text-2xl font-bold mt-8 mb-4">Benefits of an AI-Powered Approach</h3>
-<ul class="list-disc list-inside space-y-2 my-4">
-    <li><strong>Hyper-Personalization:</strong> Receive recommendations that genuinely align with your travel DNA, not just popular trends.</li>
-    <li><strong>Discover Hidden Gems:</strong> Our AI might suggest a destination you'd never considered, opening up a world of new possibilities.</li>
-    <li><strong>Save Time & Reduce Stress:</strong> Condense hours of research into a 2-minute quiz.</li>
-    <li><strong>Unlock Exclusive Discounts:</strong> As a thank you for using the quiz, we offer a special, personalized discount on your AI-recommended packages.</li>
-</ul>
-
-<p class="mt-4">The future of travel planning is here. It's smarter, faster, and more personal than ever before. Stop scrolling and start dreaming. <a href="/travel-style-quiz" class="text-primary underline">Take the AI Travel Style Quiz today</a> and let us find your perfect escape.</p>
-`,
-  },
-  {
     id: '4',
     slug: 'true-value-of-all-inclusive-luxury',
     title: 'The True Value of All-Inclusive: Why It\'s More Than Just Food and Drink',

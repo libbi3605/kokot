@@ -1,4 +1,3 @@
-
 import { ShieldCheck } from "lucide-react";
 
 export default function PrivacyPolicyPage() {
@@ -22,14 +21,14 @@ export default function PrivacyPolicyPage() {
           <li><strong>Booking Information:</strong> Details of the travel packages you book, including destinations, dates, and preferences.</li>
           <li><strong>Payment Information:</strong> Credit/debit card details, which are processed securely by our payment partners. We do not store full card details.</li>
           <li><strong>Technical Data:</strong> IP address, browser type, and version, time zone setting and location, operating system and platform, and other technology on the devices you use to access this website.</li>
-          <li><strong>Usage Data:</strong> Information about how you use our website, products, and services, including responses to our AI Travel Style Quiz.</li>
+          <li><strong>Usage Data:</strong> Information about how you use our website, products, and services.</li>
         </ul>
 
         <h2>2. How We Use Your Information</h2>
         <p>We use your information for the following purposes:</p>
         <ul>
           <li>To process and manage your bookings and to provide you with the services you have requested.</li>
-          <li>To personalize your experience on our website, including using our AI tools to provide tailored travel recommendations.</li>
+          <li>To personalize your experience on our website.</li>
           <li>To communicate with you about your booking, and to send you marketing communications if you have opted in.</li>
           <li>To improve our website, services, and marketing efforts.</li>
           <li>For security purposes and to prevent fraud.</li>

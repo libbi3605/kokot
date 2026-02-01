@@ -169,12 +169,6 @@
       "imageHint": "vintage train"
     },
     {
-      "id": "blog-ai-quiz",
-      "description": "A person using a laptop with a creative, glowing AI interface.",
-      "imageUrl": "https://images.unsplash.com/photo-1677756119517-756a188d2d94?w=1080&q=80",
-      "imageHint": "ai travel"
-    },
-    {
       "id": "blog-all-inclusive-value",
       "description": "A couple enjoying a cocktail on a beautiful beach at a luxury resort.",
       "imageUrl": "https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1080&q=80",
@@ -291,7 +285,7 @@
     {
       "id": "merch-cap",
       "description": "A stylish black baseball cap on a textured surface.",
-      "imageUrl": "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1621947231263-d3434237190b?w=1080&q=80",
       "imageHint": "black cap"
     },
     {

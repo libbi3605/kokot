@@ -1,4 +1,3 @@
-
 import { Award, Gift, Globe, HeartHandshake, Plane, Sparkles, Trophy } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Hero } from '@/components/hero';

@@ -9,8 +9,8 @@ import { ComparisonProvider } from '@/context/comparison-context';
 
 export const metadata: Metadata = {
   title: 'Exotic Escapes | Luxury All-Inclusive Travel Packages',
-  description: 'Discover and book curated, all-inclusive luxury travel packages to the world\'s most breathtaking destinations. Get personalized AI recommendations and exclusive early-bird discounts.',
-  keywords: 'luxury travel, all-inclusive packages, exotic destinations, travel deals, AI travel planner, vacation packages',
+  description: 'Discover and book curated, all-inclusive luxury travel packages to the world\'s most breathtaking destinations. Get personalized recommendations and exclusive early-bird discounts.',
+  keywords: 'luxury travel, all-inclusive packages, exotic destinations, travel deals, vacation packages',
 };
 
 export default function RootLayout({

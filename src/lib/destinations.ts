@@ -1,4 +1,3 @@
-
 import placeholderData from './placeholder-images.json';
 
 export type FlightOption = {

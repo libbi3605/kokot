@@ -1,4 +1,3 @@
-
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Search, Handshake, Plane, Star, Award, Gift, Quote } from 'lucide-react';
@@ -67,7 +66,7 @@ export default function Home() {
       avatar: "https://i.pravatar.cc/150?img=2"
     },
     {
-      quote: "We used the AI Travel Quiz and it recommended a desert resort in Abu Dhabi. It was a perfect match! We would have never picked it ourselves. The entire process, from booking in Zurich to the experience itself, was seamless.",
+      quote: "We used to spend hours researching, but Exotic Escapes' recommendations are always spot on. Our last trip to Abu Dhabi was a perfect match! The entire process, from booking in Zurich to the experience itself, was seamless.",
       name: "Lars Meier",
       location: "Zurich, Switzerland",
       avatar: "https://i.pravatar.cc/150?img=3"

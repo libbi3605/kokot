@@ -1,4 +1,3 @@
-
 import {
   Accordion,
   AccordionContent,
@@ -19,7 +18,7 @@ export default function FAQPage() {
     },
     {
       question: "Can I customize an itinerary?",
-      answer: "Yes, to an extent. While our packages are curated for the best experience, we can often accommodate requests for longer stays, room upgrades, or special arrangements for occasions like anniversaries or birthdays. For fully bespoke travel, please use our AI Travel Quiz or contact our support team."
+      answer: "Yes, to an extent. While our packages are curated for the best experience, we can often accommodate requests for longer stays, room upgrades, or special arrangements for occasions like anniversaries or birthdays. Please contact our support team for bespoke travel inquiries."
     },
     {
       question: "How does the 'Compare Packages' feature work?",
